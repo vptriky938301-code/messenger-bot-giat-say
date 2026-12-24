@@ -484,12 +484,12 @@ def webhook():
                 if len(PROCESSED_MSGS) > 500:
                     PROCESSED_MSGS.clear()
 
-                text = event["message"]["text"].strip().lower()
-                safe_print(f"📩 Nhận: '{text}' từ {sender_id}")
+                raw_text = event["message"]["text"].strip()
+                safe_print(f"📩 Nhận: '{raw_text}' từ {sender_id}")
                 # Xử lý trong background thread → không block webhook
                 threading.Thread(
                     target=handle_message,
-                    args=(sender_id, text),
+                    args=(sender_id, raw_text),
                     daemon=True
                 ).start()
 
@@ -505,17 +505,14 @@ def webhook():
 # XỬ LÝ TIN NHẮN
 # ============================================
 
-def handle_message(sender_id, text):
-    """Gõ 1/2/3 → gửi link. Mọi thứ khác → Gemini AI trả lời (kèm fallback Knowledge Base khi AI lỗi)."""
+def handle_message(sender_id, raw_text):
+    """Mọi tin nhắn đều đi thẳng vào Bộ não AI v2.1 (trừ phím tắt 1/2/3)."""
 
     cancel_reminder(sender_id)
     if is_paused(sender_id):
         return
 
-    # Khách bấm từ quảng cáo "nước xả mất mùi" → mở bộ hội thoại 1
-    if any(w in text for w in AD_TRIGGER_WORDS) and not any(k in text for k in KEYWORDS_CAM_NANG):
-        flow_b1_start(sender_id)
-        return
+    text = raw_text.strip().lower()
 
     # Gõ số 1, 2, 3 → gửi link cẩm nang
     if text in ("1",):
@@ -528,21 +525,8 @@ def handle_message(sender_id, text):
         send_text(sender_id, MSG_GUI_CA_HAI)
         return
 
-    # Khách xin cẩm nang/tài liệu → gửi ngay (Tin 2), không chờ AI
-    if any(kw in text for kw in ("cẩm nang", "cam nang", "tài liệu", "tai lieu")):
-        t2 = text.replace("giặt sấy", "").replace("giat say", "")  # "giặt sấy" là tên chung, không phải "nước giặt"
-        co_giat = any(kw in t2 for kw in KEYWORDS_NUOC_GIAT)
-        co_xa = any(kw in t2 for kw in KEYWORDS_NUOC_XA)
-        if co_giat and not co_xa:
-            send_text(sender_id, MSG_GUI_NUOC_GIAT)
-        elif co_xa and not co_giat:
-            send_text(sender_id, MSG_GUI_NUOC_XA)
-        else:
-            send_text(sender_id, MSG_GUI_CA_HAI)
-        return
-
-    # 🤖 ƯU TIÊN GỌI BỘ NÃO AI v2.1 (Phân tích sâu + Smart Retrieval + Tách đoạn ngắn)
-    v2_result = _run_ai_v2(sender_id, text)
+    # 🤖 ƯU TIÊN TUYỆT ĐỐI GỌI BỘ NÃO AI v2.1 (Phân tích sâu + Smart Retrieval + Tách đoạn ngắn)
+    v2_result = _run_ai_v2(sender_id, raw_text)
     if v2_result and v2_result.get("messages"):
         parts = v2_result["messages"]
         for i, part in enumerate(parts):
