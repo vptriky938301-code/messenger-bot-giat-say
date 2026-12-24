@@ -3,6 +3,11 @@ __pycache__/
 *.pyc
 .env
 .DS_Store
-bot.log
-bot_output.log
+*.log
+*.bak*
 nohup.out
+data/*.db
+data/*.log
+data/*.jsonl
+data/*state*.json
+data/*SDT*.csv
