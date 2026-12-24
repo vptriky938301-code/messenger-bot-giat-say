@@ -52,7 +52,7 @@ def safe_print(msg):
 # Đọc từ .env hoặc đặt trực tiếp
 PAGE_ACCESS_TOKEN = os.environ.get("PAGE_ACCESS_TOKEN", "")
 VERIFY_TOKEN = os.environ.get("VERIFY_TOKEN", "biquyetgiatsay_verify_2026")
-BOT_ENABLED = os.environ.get("BOT_ENABLED", "false").lower() == "true"
+BOT_ENABLED = os.environ.get("BOT_ENABLED", "true").lower() == "true"
 
 # Chống trùng message (Facebook retry khi webhook chậm)
 PROCESSED_MSGS = set()
