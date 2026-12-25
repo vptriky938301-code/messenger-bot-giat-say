@@ -443,6 +443,8 @@ Bạn không cần nhớ định nghĩa hóa học phức tạp của pH — ch�
 
 ## 3.2. Nhóm 1 — Tẩy Clo / Javen (*Sodium Hypochlorite*, NaOCl, pH 11–13)
 
+![Phân tích Nhóm 1: Tẩy Clo / Javen (NaOCl)](hinh_anh/c3_nhom1_tay_clo.jpg)
+
 - **Cơ chế hoạt động:** Trong nước, NaOCl tạo ion hypochlorite (ClO⁻) có tính oxy hóa cực mạnh, phá vỡ liên kết hóa học của các phân tử mang màu (sắc tố nấm mốc, vết ố hữu cơ) và tiêu diệt vi khuẩn, bào tử mốc nhanh chóng.
 - **Nồng độ thường gặp:** Javen gia dụng thường chứa 3–5% Clo hoạt tính; Javen công nghiệp can 30kg có thể lên tới 8–12% (cực kỳ nguy hiểm nếu nhân viên quên pha loãng!).
 - **Nhiệt độ tối ưu:** **Nước lạnh đến mát (20–35°C).** Không cần đun nóng — nước nóng > 50°C làm Clo phân hủy nhanh, bốc hơi mùi hắc độc hại và tăng tốc độ ăn mục sợi Cotton gấp nhiều lần.
@@ -455,6 +457,8 @@ Bạn không cần nhớ định nghĩa hóa học phức tạp của pH — ch�
 ---
 
 ## 3.3. Nhóm 2 — Tẩy Oxy (*Hydrogen Peroxide* H₂O₂ & *Sodium Percarbonate* 2Na₂CO₃·3H₂O₂)
+
+![Phân tích Nhóm 2: Tẩy Oxy (H₂O₂ & Percarbonate)](hinh_anh/c3_nhom2_tay_oxy.jpg)
 
 Đây là **nhóm tẩy chủ lực, an toàn và đáng đầu tư nhất** cho mọi tiệm giặt dân sinh hiện đại. Tẩy Oxy có 2 dạng chính cần phân biệt rõ:
 
@@ -474,6 +478,8 @@ Bạn không cần nhớ định nghĩa hóa học phức tạp của pH — ch�
 
 ## 3.4. Nhóm 3 — Nhóm Axit (*Axit Oxalic, Axit Citric, Axit Acetic, Tẩy rỉ sắt*, pH 1–4)
 
+![Phân tích Nhóm 3: Nhóm Axit & Tẩy rỉ sắt](hinh_anh/c3_nhom3_axit_ri_sat.jpg)
+
 - **Cơ chế hoạt động:** Axit không "tẩy trắng" vết bẩn hữu cơ mà chuyên **hòa tan và tạo phức (chelation) với các hợp chất kim loại & cặn khoáng không tan** bám trong sợi vải.
 - **3 đại diện chủ lực tại tiệm:**
   1. **Axit Oxalic (H₂C₂O₄):** "Vua tẩy rỉ sắt" và ố phèn nước giếng khoan. Biến oxit sắt không tan thành phức sắt-oxalat tan trong nước trong 2–5 phút. (Lưu ý: độc nếu nuốt phải, cần đeo găng tay và để xa tầm tay trẻ em).
@@ -484,6 +490,8 @@ Bạn không cần nhớ định nghĩa hóa học phức tạp của pH — ch�
 ---
 
 ## 3.5. Nhóm 4 — Nhóm Kiềm mạnh & Chất bóc dầu mỡ (*Soda Ash, NaOH loãng, Surfactant bóc mỡ*, pH 10.5–13)
+
+![Phân tích Nhóm 4: Kiềm mạnh & Bóc dầu mỡ](hinh_anh/c3_nhom4_kiem_boc_mo.jpg)
 
 - **Cơ chế hoạt động:**
   1. **Biến dầu thành dạng tan trong nước (xà phòng hóa):** Biến dầu ăn, mỡ động vật, bã nhờn cổ áo (vốn không tan trong nước) thành muối béo tan được trong nước.
@@ -496,6 +504,8 @@ Bạn không cần nhớ định nghĩa hóa học phức tạp của pH — ch�
 ---
 
 ## 3.6. Nhóm 5 — Nhóm Enzyme sinh học (pH tối ưu 7–9, nhiệt độ tối ưu 30–45°C)
+
+![Phân tích Nhóm 5: Enzyme sinh học](hinh_anh/c3_nhom5_enzyme.jpg)
 
 Enzyme không phải hóa chất ăn mòn mà là các **protein xúc tác sinh học** hoạt động như "chiếc kéo chuyên dụng" — mỗi loại Enzyme chỉ cắt đúng một loại vết bẩn mà nó được lập trình:
 
@@ -512,6 +522,8 @@ Enzyme không phải hóa chất ăn mòn mà là các **protein xúc tác sinh 
 
 ## 3.7. Nhóm 6 — Nhóm Dung môi hữu cơ (*Cồn 70–90°, Isopropanol, Acetone, Dầu thông, Dung môi tẩy mực/keo*)
 
+![Phân tích Nhóm 6: Dung môi hữu cơ](hinh_anh/c3_nhom6_dung_moi.jpg)
+
 - **Cơ chế hoạt động:** Theo quy tắc hóa học kinh điển *"Tương tự hòa tan tương tự"* (*Like dissolves like*). Mực bút bi, sơn dầu, nhựa cây, keo dán, sáp nến, nhựa đường hoàn toàn không tan trong nước — phải dùng dung môi hữu cơ để làm mềm và hòa tan chúng.
 - **Phân biệt nhanh 3 loại dung môi hay dùng:**
   1. **Cồn y tế / Isopropanol (IPA 70–99%):** An toàn nhất cho người mới, bay hơi nhanh, xử lý tốt mực bút bi, mực dấu, keo băng dính nhẹ. (Cẩn thận trên vải lụa và vải nhuộm đậm màu vì dễ tạo quầng loang).
@@ -521,6 +533,8 @@ Enzyme không phải hóa chất ăn mòn mà là các **protein xúc tác sinh 
 ---
 
 ## 3.8. Nhóm 7 — Nhóm Chất khử (*Sodium Hydrosulfite / Tẩy loang màu*, pH 7–9)
+
+![Phân tích Nhóm 7: Chất khử — Tẩy loang màu](hinh_anh/c3_nhom7_chat_khu.jpg)
 
 - **Cơ chế hoạt động:** Nếu Tẩy Clo và Tẩy Oxy là nhóm **Oxy hóa** (cộng thêm oxy vào vết bẩn), thì Chất khử đi theo chiều **ngược lại** (lấy đi oxy của các phân tử màu tự do).
 - **Ứng dụng "cứu nguy" số 1 tại tiệm giặt:**
@@ -532,9 +546,26 @@ Enzyme không phải hóa chất ăn mòn mà là các **protein xúc tác sinh 
 
 ## 3.9. Nhóm 8 — Chất tạo phức nước cứng (Chelating/Builder) & Chất trung hòa sau tẩy
 
+![Phân tích Nhóm 8: Làm mềm nước cứng & Trung hòa pH](hinh_anh/c3_nhom8_nuoc_cung_trung_hoa.jpg)
+
 Đây là nhóm "hậu cần thầm lặng" mà các tiệm giặt công nghiệp chuyên nghiệp luôn có nhưng tiệm dân sinh hay bỏ qua:
 1. **Chất làm mềm nước / Tạo phức nước cứng (như nhóm phốt-phát STPP, Citrate hoặc chất khóa kim loại EDTA):** Nếu tiệm bạn dùng **nước giếng khoan hoặc nước máy cứng** (nhiều Canxi, Magie, Sắt), các ion kim loại này sẽ "ăn mất" 30–40% hóa chất giặt tẩy và tạo cặn xám bám lên chăn trắng. Bổ sung chất làm mềm nước hoặc lắp cột lọc đầu nguồn giúp tiết kiệm hóa chất và tăng độ sạch rõ rệt.
 2. **Chất trung hòa pH (Sour / Neutralizer — gốc Axit Citric hoặc Axit Acetic loãng):** Dùng ở bước xả sau khi vừa tẩy kiềm mạnh hoặc tẩy Clo/Oxy trên ga gối khách sạn, giúp đưa pH vải về mức **5.5–6.5** (dịu nhẹ với da người nằm, chống ố vàng khi qua máy là lô nóng).
+
+---
+
+## 3.10. Bảng tổng hợp so sánh nhanh 8 nhóm hóa chất tẩy
+
+| Nhóm | Hoạt chất tiêu biểu | pH chuẩn | Nhiệt độ tối ưu | Vết bẩn mạnh nhất | Chống chỉ định tuyệt đối |
+| --- | --- | :---: | :---: | --- | --- |
+| **1. Tẩy Clo (Javen)** | Sodium Hypochlorite (NaOCl) | 11 – 13 | Mát (20–35°C) | Mốc đen nặng, ố lâu năm trên Cotton trắng trơn | Vải màu, Spandex, Len/Lụa/Lông vũ, Polyester trắng, Rỉ sắt, Ố nách |
+| **2. Tẩy Oxy** | Sodium Percarbonate (bột) / H₂O₂ (lỏng) | 10–10.5 (bột)<br>4–5 (lỏng) | 45–60°C (bột)<br>30–40°C (có TAED) | Mốc đồ màu/trắng, cà phê, trà, ố cổ áo, làm sáng ga gối | Không ngâm nóng lâu trên Len, Lụa, Lông vũ |
+| **3. Nhóm Axit** | Axit Oxalic, Axit Citric, Tẩy rỉ sắt | 1 – 4 | Nhiệt phòng | Rỉ sắt, ố phèn, muối nhôm ố nách, kem chống nắng | Cấm trộn Javen; bắt buộc xả trung hòa trên Cotton |
+| **4. Kiềm mạnh & Bóc mỡ** | Soda Ash, NaOH loãng, Surfactant bóc mỡ | 10.5 – 13 | Chấm **vải khô** → giặt ấm 40°C | Dầu ăn, mỡ thịt, cổ áo/tay áo đen, bã nhờn | Len, Lụa, Lông vũ, Áo gió chống thấm DWR |
+| **5. Enzyme sinh học** | Protease, Lipase, Amylase, Cellulase | 7 – 9 | 30 – 45°C (ngâm 15–30 phút) | Máu, sữa, mồ hôi (Protease); dầu mỡ (Lipase); tinh bột (Amylase) | Chết > 60°C hoặc gặp Clo; **Cấm Protease trên Len, Lụa, Lông vũ** |
+| **6. Dung môi hữu cơ** | Cồn IPA 70–90°, P.O.G, Dầu thông, Acetone | Trung tính | Nhiệt phòng | Mực bút bi, nhựa cây, keo dán, sơn dầu, dầu nhớt | **Cấm Acetone** trên lót vest Acetate & hình in Decal |
+| **7. Chất khử** | Sodium Hydrosulfite | 7 – 9 | Ấm 50 – 60°C (5–15 phút) | Cứu áo trắng / đồ sáng bị **loang màu** | Đồ màu có họa tiết cần giữ nguyên; bắt buộc nơi thoáng gió |
+| **8. Làm mềm nước & Trung hòa** | STPP, EDTA, Citrate, Sour (Axit Citric loãng) | 5.5 – 6.5 *(sau trung hòa)* | Theo chu trình giặt | Khóa canxi/phèn nước giếng; đưa vải về pH êm da chống ố vàng | Không dùng quá liều axit làm hạ pH dưới 5 trên Cotton |
 
 ---
 
