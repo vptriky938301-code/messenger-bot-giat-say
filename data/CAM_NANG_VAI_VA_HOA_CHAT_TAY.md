@@ -1,82 +1,140 @@
 # CẨM NANG CÁC LOẠI VẢI, HÓA CHẤT TẨY & SỰ TƯƠNG TÁC GIỮA CHÚNG
-### Kiến thức chuyên sâu dành cho chủ tiệm giặt là dân sinh chuyên nghiệp
+### Kiến thức chuyên sâu dành cho ngành giặt là dân sinh chuyên nghiệp
 
 ---
 
-## Lời mở đầu
+## Mở đầu
 
 ### Tại sao cẩm nang này tồn tại?
 
-Nếu bạn đã đọc qua *Cẩm nang Kiến thức Nước Giặt* (49 trang) và *Cẩm nang Nước Xả Vải* (61 trang), bạn sẽ nhận ra một sự thật rất rõ của nghề giặt sấy dân sinh: **giặt sạch đồ mặc hàng ngày mới chỉ là một nửa công việc.** Nửa còn lại — thứ quyết định khách hàng có tin tưởng giao chiếc áo khoác lông vũ vài triệu, chiếc váy lụa dự tiệc hay bộ chăn ga trắng tinh cho tiệm bạn hay không, và cũng là thứ quyết định bạn có phải bỏ tiền túi ra **đền đồ** hay không — nằm ở **bàn tẩy điểm**: hiểu sợi vải trước khi cầm chai hóa chất.
+Mở tiệm giặt sấy dân sinh, ai cũng nghĩ phần khó nhất là mua máy và học cách giặt cho thơm. Nhưng làm nghề vài tháng mới thấy: **chính cái bàn tẩy điểm rộng chưa đầy một mét vuông mới là nơi quyết định tiệm có lãi hay phải bỏ tiền túi ra đền đồ.**
 
-Trong thực tế vận hành hàng trăm tiệm giặt dân sinh tại Việt Nam, hơn **90% sự cố đền đồ** (áo trắng bỗng ngả vàng rực sau khi tẩy, quần thể thao giãn nhão sau 1 lần ngâm, áo len co rúm như áo trẻ con, áo gió mất sạch khả năng trượt nước, hay cổ áo thủng lỗ nhỏ sau vài tuần giặt) **không phải vì hóa chất "dởm"**. Chúng xảy ra vì hai lý do duy nhất:
-1. **Dùng đúng hóa chất mạnh nhưng đặt lên sai họ sợi vải** (ví dụ: dùng tẩy Clo hoặc nước giặt nhiều Enzyme lên sợi Protein như len, lụa, lông vũ; hoặc dùng tẩy Clo lên vải có pha 5% sợi chun Spandex).
-2. **Pha trộn hoặc dùng nối tiếp hai hóa chất kỵ nhau** mà chưa xả trung hòa (ví dụ: chấm Javen lên vết rỉ sắt làm khóa ố nâu vĩnh viễn; hoặc trộn Javen với axit tẩy rỉ sắt tạo khí Clo cực độc ngay trong phòng giặt kín).
+Có những buổi chiều vội giao đồ, thấy chiếc áo sơ mi trắng có vết ố vàng ở cổ, nhân viên tiện tay chấm một giọt Javen — năm phút sau vết ố không những không bay mà còn chuyển sang màu cam gạch rực rỡ, khách nhìn tưởng tiệm làm lem màu từ áo khác sang.
 
-Cuốn cẩm nang thứ 3 này được biên soạn để lấp đầy chính khoảng trống đó: **biến bàn tẩy điểm từ chỗ "đoán mò, thử liều" thành một quy trình khoa học, an toàn, có thể đào tạo lại cho bất kỳ nhân viên mới nào.**
+Có những hôm nhận chiếc quần thể thao trắng tinh ghi 96% Cotton — tưởng là Cotton thì ngâm tẩy Clo thoải mái. Giặt xong áo trắng thật, nhưng chỉ 4% sợi chun Spandex bên trong đã giòn đứt, chiếc quần chảy nhão mất phom, đành cúi đầu đền tiền cho khách.
+
+Rồi chuyện áo khoác lông vũ tự nhiên giặt xong vón cục cứng như đá, bốc mùi hôi tanh. Rồi chuyện chiếc áo len cỡ lớn co rúm thành cỡ trẻ con. Rồi chuyện áo gió chống thấm tiền triệu giặt xong gặp mưa nhỏ đã thấm ướt sũng vì lỡ đổ nước xả vải. Rồi chuyện chiếc quần Cotton vừa tẩy sạch vết rỉ sắt, cho vào máy sấy xong lại thủng đúng một lỗ tròn nhỏ bằng hạt đậu — mà không ai hiểu tại sao.
+
+Đáng sợ nhất là chuyện an toàn ngay trong phòng giặt. Mùa đông đóng kín cửa kính cho ấm, nhân viên thấy áo vừa có rỉ sắt vừa có mốc nên đổ nối tiếp Javen vào chậu vừa ngâm tẩy rỉ — khí Clo bốc lên cay xè mắt, ho sặc sụa cả tiệm.
+
+Rồi chuyện mua hóa chất tẩy. Trên thị trường hàng trăm chai lọ mang tên "tẩy đa năng", "tẩy siêu tốc", "tẩy cổ áo thần thánh". Mua về cả chục chai xếp kín kệ, nhân viên mới vào không biết chai nào dùng cho vải nào, chai nào cấm trộn với chai nào — dạy miệng mãi vẫn nhầm.
+
+Những nỗi lo này không nằm trong sách giáo khoa hóa học. Cũng không ghi đủ trên nhãn chai hóa chất chiết lẻ. Chúng nằm trong kinh nghiệm — **và trong nghề giặt là, kinh nghiệm thường phải trả giá bằng chính tiền đền quần áo của khách và sức khỏe của người đứng máy.**
+
+Cẩm nang này được viết để **rút ngắn cái giá phải trả đó**. Từ bản chất sợi vải và hóa chất → đến từng thao tác cụ thể ngay trên bàn tẩy điểm. Mọi sự cố kể trên đều có chương giải thích tận gốc bằng tiếng Việt bình dân, dễ hiểu, và cách xử lý từng bước.
+
+> Nếu bạn từng có ít nhất một lần thót tim khi mở lồng giặt hoặc nhìn thấy vết ố đổi màu sau khi chấm thuốc — cuốn cẩm nang này viết dành riêng cho bạn.
 
 ---
 
-### Cẩm nang này dành cho ai?
+### Vậy cẩm nang này giải đáp gì?
 
-- **Chủ tiệm giặt sấy dân sinh** muốn nâng tay nghề xử lý ca khó, giảm tối đa rủi ro đền đồ và tự tin nhận các dòng đồ giá trị cao (áo phao lông vũ, áo dạ, đồ lụa/len, chăn ga trắng khách sạn).
-- **Nhân viên đứng máy & nhân viên tẩy điểm** cần một cuốn sổ tay tra cứu nhanh bằng tiếng Việt bình dân, không cần nền tảng hóa học đại học.
-- **Người chuẩn bị mở tiệm giặt là** muốn hiểu bản chất vật liệu và hóa chất ngay từ đầu để không mua thừa chai lọ và không học bài học đắt giá bằng tiền đền quần áo của khách.
+Đằng sau mỗi vết bẩn và mỗi chai hóa chất tẩy là một quy luật tương tác rõ ràng. Cẩm nang đi vào từng quy luật đó, nhưng luôn chốt lại bằng câu hỏi thực tế nhất: **"Vậy khi đứng ở bàn tẩy, mình cầm chai nào và tránh cái gì?"**
 
-### Cẩm nang KHÔNG phải là gì?
+**Về sợi vải & nhận diện đồ khách:**
+- Tại sao hàng trăm tên gọi vải trên thị trường chỉ cần quy về đúng 4 họ sợi gốc?
+- 12 loại vải gặp hàng ngày ở tiệm dân sinh (từ Cotton, Poly-Cotton, áo gió chống thấm, Spandex đến Lông vũ, Len, Lụa, Tencel, Giả da): loại nào chịu kiềm, loại nào sợ axit, loại nào chết ngay khi gặp Clo?
+- Khi gặp áo vải pha (như 95% Cotton + 5% Spandex) hoặc áo vest có lớp lót Acetate, xử lý theo thành phần nào để không hỏng đồ?
 
-- **Không phải tài liệu quảng cáo.** Không nêu tên thương hiệu hóa chất cụ thể, không khuyến nghị mua nhãn hàng nào. Mọi phân tích đều đi từ **nhóm hoạt chất gốc** để bạn tự đọc thành phần và đánh giá bất kỳ sản phẩm nào trên thị trường.
-- **Không phải giáo trình hóa học hàn lâm.** Mọi khái niệm kỹ thuật (oxycellulose, chelation, thủy phân peptide, DWR...) đều được dịch sang hình ảnh đời thường ngay tại máy giặt để bạn áp dụng được ngay trong 30 giây.
-- **Không phải lời hứa "tẩy sạch 100% mọi vết bẩn".** Ngành giặt là chuyên nghiệp có một nguyên tắc trung thực: có những vết bẩn đã bị sấy chín hoặc hóa chất cũ khóa chết vào sợi vải thì **cố tẩy thêm sẽ rách áo**. Biết khi nào nên dừng và từ chối khéo cũng là một phần cốt lõi của cẩm nang này.
+**Về 8 nhóm hóa chất tẩy & thang pH thực chiến:**
+- Bóc nhãn thương mại ra, mọi chai tẩy trên đời thuộc 8 nhóm hoạt chất nào? Cách dùng tờ giấy quỳ tím 20.000đ để nhận diện chai tẩy lạ trong 3 giây.
+- Tại sao bột tẩy Oxy đổ vào nước lạnh mùa đông gần như vô tác dụng? Nhiệt độ bao nhiêu và chất hoạt hóa TAED đóng vai trò gì?
+- Tại sao nước giặt giàu Enzyme Protease lại là "thuốc độc" với áo len, áo lụa và áo phao lông vũ?
 
-### Cách đọc & Quy ước sử dụng
+**Về tương tác Vải × Hóa chất & 8 phản ứng cấm pha trộn:**
+- Giải mã 5 cơ chế hỏng vải kinh điển: tại sao Cotton ngâm Javen lâu lại tự rách, tại sao tẩy rỉ sắt xong không xả kỹ lại cháy thủng lỗ khi sấy, tại sao nước xả vải phá hỏng áo gió chống thấm?
+- 8 cặp hóa chất kỵ nhau tuyệt đối (trong đó có 4 cặp sinh khí độc cấp tính theo cảnh báo của CDC & OSHA và 4 cặp tự triệt tiêu hoặc khóa vết bẩn vĩnh viễn).
 
-- **Nếu bạn muốn học bài bản từ gốc:** Đọc lần lượt từ Chương 1 đến Chương 8. Cuối mỗi chương đều có khung **Ghi nhớ cho chủ tiệm** tóm gọn những ý sống còn.
-- **Nếu bạn đang đứng tại quầy gặp ca khó gấp:** Lật thẳng tới **Chương 4 (Ma trận 12 loại vải × 8 nhóm hóa chất)**, **Chương 5 (8 cặp hóa chất cấm pha trộn)** và **Chương 6 (Sổ tay xử lý 20 vết bẩn ác mộng)**.
-- **Quy ước ký hiệu an toàn xuyên suốt cẩm nang (đọc rõ trên cả bản màu lẫn bản in đen trắng):**
-  - `AN TOÀN`: Dùng được theo đúng nồng độ, nhiệt độ và thời gian khuyến nghị.
-  - `CẨN TRỌNG`: Chỉ dùng pha loãng, thời gian ngắn, bắt buộc thử gấu áo 30 giây và xả trung hòa kỹ.
-  - `CẤM`: Nguy cơ phá hủy cấu trúc sợi, loang màu nặng, khóa vết bẩn vĩnh viễn hoặc sinh khí độc.
+**Về thực chiến tẩy điểm 20 vết bẩn "ác mộng":**
+- Quy trình chuẩn từng bước cho 20 vết bẩn khó nhất (máu, sữa, ố vàng nách, nước tiểu, dầu mỡ, cổ áo đen, son môi, dầu nhớt, cà phê/trà, rượu vang, mốc đen, nghệ, nhựa chuối, cỏ xanh, rỉ sắt, kem chống nắng, mực bút bi, mực dạ, keo/kẹo cao su, áo trắng loang màu).
+- Vết nào bắt buộc nước lạnh, vết nào chấm lúc vải khô, vết nào phải đi Axit trước rồi mới xả sang Oxy?
 
-### Mục lục nhanh toàn sách
-- **Trích nguồn & Tiêu chuẩn tham chiếu** (ISO 3758, AATCC, DLI, OIA, CDC, OSHA, NIH/PubMed)
-- **Chương 1:** Tư duy gốc về Vải & Tẩy điểm — 4 họ sợi gốc, Vòng tròn Sinner & Quy tắc 30 giây
-- **Chương 2:** Bản đồ chuyên sâu 12 loại vải phổ biến nhất tại tiệm giặt dân sinh
-- **Chương 3:** Giải mã 8 nhóm hóa chất tẩy & Thang pH thực chiến (0–14)
-- **Chương 4:** 5 cơ chế hỏng vải, Ma trận 12 loại vải × 8 nhóm hóa chất & Quy tắc xử lý vải pha
-- **Chương 5:** 8 phản ứng hóa học nguy hiểm khi pha trộn, An toàn CDC/OSHA & Tình huống thực tế
-- **Chương 6:** Sổ tay tẩy điểm thực chiến 20 vết bẩn "ác mộng" (chia theo 5 họ vết bẩn)
-- **Chương 7:** Thiết lập bàn tẩy 6 chai cốt lõi, 5 kỹ thuật tay chuẩn & Quy trình tiếp nhận tránh đền đồ
-- **Chương 8:** Kinh tế học tẩy điểm, 10 câu hỏi chọn nhà cung cấp & 15 câu trắc nghiệm đào tạo thợ mới
-- **Phụ lục dán tường:** Quy tắc "4 Không — 4 Phải" & Từ điển thuật ngữ Anh–Việt ngành tẩy điểm
+**Về vận hành quầy tẩy, kinh tế học & đào tạo nhân viên:**
+- Thiết lập bàn tẩy điểm gọn gàng chỉ với **6 chai cốt lõi dán nhãn màu** (không mua thừa, không cầm nhầm).
+- 5 kỹ thuật tay chuẩn để không làm xước vải, không loang quầng và quy trình 5 bước tiếp nhận đồ khó giúp tiệm tránh 95% tranh cãi đền đồ oan.
+- 10 câu hỏi bắt bài nhà cung cấp hóa chất, cách đọc Phiếu an toàn hóa chất (SDS) trong 60 giây và **15 câu trắc nghiệm tình huống** để sát hạch nhân viên mới trước khi giao bàn tẩy.
+
+---
+
+### Bạn đang ở đâu? Đọc phần nào trước?
+
+| Người đọc | Đọc gì trước | Mục đích |
+| --- | --- | --- |
+| **Chủ tiệm mới mở** | Ch1 → Ch2 → Ch4 → Ch7 | Nắm 4 họ sợi, lập bàn tẩy 6 chai & tránh lỗi đền đồ ngay từ đầu |
+| **Chủ tiệm đã có kinh nghiệm** | Ch3 → Ch5 → Ch8 | Chuẩn hóa pH, loại bỏ rủi ro pha trộn, tách giá dịch vụ tẩy điểm & đào tạo thợ |
+| **Nhân viên đứng bàn tẩy** | Ch4 → Ch5 → Ch6 → Phụ lục | Tra Ma trận 12×8, thuộc 8 cặp cấm trộn & làm đúng quy trình 20 vết bẩn |
+| **Nhân viên nhận đồ / tư vấn** | Ch2 → Mục 7.3 & 7.4 → Mục 8.1 | Nhận diện vải nhạy cảm, chụp ảnh hiện trạng & báo rủi ro khéo với khách |
+| **Đang gặp ca khó gấp tại quầy** | Mục 4.2 (Ma trận) + Ch6 (20 vết bẩn) | Tra nhanh trong 30 giây trước khi chấm bất kỳ giọt hóa chất nào |
+
+> Không bắt buộc đọc liền một mạch từ đầu đến cuối. Mỗi chương được viết độc lập — gặp ca nào mở đúng chương đó áp dụng ngay.
+
+---
+
+### Cẩm nang gồm những gì?
+
+| Phần | Nội dung | Trả lời câu hỏi |
+| --- | --- | --- |
+| **Trích nguồn** | Hệ thống tiêu chuẩn & nghiên cứu quốc tế | "Kiến thức trong sách dựa vào đâu, có đáng tin không?" |
+| **Chương 1** | Tư duy gốc về Vải & Tẩy điểm | "Vì sao 90% ca đền đồ đến từ đoán mò? Kiểm tra gì trong 30 giây đầu?" |
+| **Chương 2** | Bản đồ chuyên sâu 12 loại vải phổ biến | "Món đồ khách đưa thuộc họ sợi nào, chịu nhiệt/pH tới đâu, sợ nhất gì?" |
+| **Chương 3** | Giải mã 8 nhóm hóa chất tẩy & Thang pH | "Chai tẩy này bản chất là gì, dùng ở nhiệt độ nào mới chạy?" |
+| **Chương 4** | Cơ chế tương tác & Ma trận 12×8 | "Vải này có chấm được thuốc này không? Vải pha xử lý theo thành phần nào?" |
+| **Chương 5** | 8 phản ứng nguy hiểm & An toàn CDC/OSHA | "Trộn chất nào sinh khí độc, trộn chất nào khóa ố vĩnh viễn?" |
+| **Chương 6** | Sổ tay thực chiến 20 vết bẩn ác mộng | "Gặp máu, rỉ sắt, mốc, nghệ, mực, loang màu... làm đúng mấy bước?" |
+| **Chương 7** | Bàn tẩy 6 chai & Quy trình chống đền đồ | "Bày bàn tẩy sao cho gọn? Nhận đồ khó thế nào để không đền oan?" |
+| **Chương 8** | Kinh tế học, Chọn nhà cung cấp & 15 câu test thợ | "Ca nào nên nhận, ca nào nên từ chối? Kiểm tra nhân viên mới bằng gì?" |
+| **Phụ lục** | Tờ tra nhanh dán tường & Từ điển Anh–Việt | "In 1 trang dán ngay bàn tẩy + đọc hiểu tem mác và vỏ chai hóa chất" |
+
+---
+
+### Quy ước đọc & Ký hiệu an toàn
+
+Để bản cẩm nang đọc rõ trên cả màn hình điện thoại lẫn khi **in đen trắng dán tường khu tẩy điểm**, mọi bảng tra sử dụng thống nhất 3 cấp độ chữ rõ ràng:
+- **AN TOÀN:** Dùng được theo đúng nồng độ, nhiệt độ và thời gian khuyến nghị.
+- **CẨN TRỌNG:** Chỉ dùng pha loãng, thời gian ngắn, bắt buộc thử màu 30 giây ở mặt trong gấu áo và xả trung hòa kỹ.
+- **CẤM:** Nguy cơ phá hủy cấu trúc sợi, loang màu nặng, khóa vết bẩn vĩnh viễn hoặc sinh khí độc.
+
+### Kiến thức trong cẩm nang lấy từ đâu?
+
+Không lấy từ tài liệu quảng cáo của bất kỳ nhãn hàng hóa chất nào. Toàn bộ nguyên lý trong sách được tổng hợp và đối chiếu từ các tiêu chuẩn dệt may quốc tế (**ISO 3758 / GINETEX, AATCC, DLI, OIA**), cảnh báo an toàn hóa chất của cơ quan y tế – lao động Hoa Kỳ (**CDC, OSHA, ATSDR**) và các công trình nghiên cứu khoa học bình duyệt trên **NIH/PubMed, MDPI, University of Georgia Extension, University of Illinois Extension**.
+
+> **Lưu ý quan trọng:** Cẩm nang cung cấp kiến thức nền tảng và quy trình an toàn chung — không thay thế hướng dẫn pha loãng cụ thể trên nhãn sản phẩm hoặc Phiếu an toàn hóa chất (SDS) của từng nhà sản xuất mà tiệm bạn đang dùng.
 
 ---
 
 # Trích nguồn
 
-Kiến thức trong cẩm nang được tổng hợp, đối chiếu từ các tiêu chuẩn dệt may quốc tế, cơ quan an toàn hóa chất và các công trình nghiên cứu bình duyệt (peer-reviewed):
+Cẩm nang tổng hợp kiến thức từ **16 nhóm nguồn quốc tế & học thuật** — sắp xếp theo từng lĩnh vực để chủ tiệm dễ đối chiếu hoặc trích dẫn lại cho khách hàng.
 
-### Hiệp hội ngành & Tiêu chuẩn quốc tế
-- **ISO 3758** (*Textiles — Care labelling code using symbols*) và hệ thống nhãn chăm sóc vải **GINETEX**: Quy chuẩn quốc tế về ký hiệu giặt, tẩy Clo, tẩy Oxy, sấy và là ủi.
-- **AATCC** (*Association of Textile, Apparel & Materials Professionals*): Các phương pháp thử nghiệm tiêu chuẩn gồm **AATCC TM 92** (đo lượng Clo tồn dư gây tự hủy cotton), **AATCC TM 130** (đánh giá xả vết dầu mỡ trên vải tổng hợp & vải pha), **AATCC TM 215** (đánh giá xử lý vết bẩn gia dụng).
-- **DLI** (*Drycleaning & Laundry Institute*): Tài liệu đào tạo kỹ thuật tẩy điểm chuyên nghiệp, phân loại vết bẩn và quy trình kiểm tra độ bền màu.
-- **Outdoor Industry Association (OIA)**: Tài liệu kỹ thuật về lớp phủ chống thấm DWR trên vải Nylon/Polyester và tác động của chất hoạt động bề mặt lên đồ kỹ thuật ngoài trời.
+> Các tiêu chuẩn ISO, AATCC, CDC, OSHA được sử dụng để giải thích nguyên lý khoa học sợi vải và an toàn hóa chất, không nhằm tuyên bố chứng nhận thương mại cho bất kỳ sản phẩm riêng lẻ nào.
 
-### Cơ quan nhà nước & An toàn hóa chất
-- **CDC** (*Centers for Disease Control and Prevention — Hoa Kỳ*): Khuyến cáo an toàn pha loãng, thông gió, bảo hộ lao động (PPE) và cấm trộn hóa chất tẩy rửa.
-- **OSHA** (*Occupational Safety and Health Administration*) & **ATSDR** (*Agency for Toxic Substances and Disease Registry*): Đánh giá độc tính và quy trình sơ cứu đối với khí Clo (Cl₂), Chloramine (NH₂Cl), Chloroform (CHCl₃) và axit Peracetic.
-- **Washington State Department of Health** & **New Jersey Department of Health**: Tờ thông tin an toàn hóa chất (Hazardous Substance Fact Sheets) cho Sodium Hypochlorite và Oxalic Acid.
+### Hiệp hội ngành & Tiêu chuẩn dệt may quốc tế
+
+| Mã | Đơn vị | Tài liệu / Tiêu chuẩn | Sử dụng tại |
+| --- | --- | --- | --- |
+| VT01 | ISO / GINETEX | Tiêu chuẩn **ISO 3758** (*Textiles — Care labelling code using symbols*) | Ch1, Ch2, Phụ lục |
+| VT02 | AATCC | **AATCC TM 92** (*Chlorine Retained in Fabrics* — đo lượng Clo tồn dư gây tự hủy Cotton) | Ch1, Ch3, Ch4 |
+| VT03 | AATCC | **AATCC TM 130 & TM 215** (Tiêu chuẩn xả vết dầu mỡ & đánh giá xử lý vết bẩn gia dụng) | Ch2, Ch6 |
+| VT04 | DLI | *Drycleaning & Laundry Institute* — Tài liệu kỹ thuật tẩy điểm & kiểm tra bền màu | Ch1, Ch6, Ch7 |
+| VT05 | OIA | *Outdoor Industry Association* — Tài liệu lớp phủ chống thấm DWR & tác động của nước xả vải | Ch2, Ch4 |
+
+### Cơ quan y tế & An toàn hóa chất
+
+| Mã | Đơn vị | Tài liệu / Cảnh báo | Sử dụng tại |
+| --- | --- | --- | --- |
+| AT01 | CDC (Hoa Kỳ) | Khuyến cáo an toàn pha loãng, thông gió, bảo hộ PPE & cấm pha trộn hóa chất tẩy rửa | Ch5, Ch7 |
+| AT02 | OSHA & ATSDR | Đánh giá độc tính và sơ cứu khí Clo (Cl₂), Chloramine (NH₂Cl), Chloroform (CHCl₃), axit Peracetic | Ch5 |
+| AT03 | Sở Y tế Bang Washington & Bang New Jersey | *Hazardous Substance Fact Sheets* cho Sodium Hypochlorite và Oxalic Acid | Ch3, Ch5 |
 
 ### Nghiên cứu học thuật & Tạp chí khoa học bình duyệt
-- **NIH / PubMed Central** & **MDPI (Polymers / Fibers / Materials)**: Các nghiên cứu về cơ chế cắt mạch cellulose tạo oxycellulose của NaOCl; tối ưu hóa hệ tẩy trắng nhiệt độ thấp Sodium Percarbonate + TAED; cơ chế thủy phân keratin/fibroin của enzyme Protease (nhóm nghiên cứu Đại học Công nghệ Graz & Đại học De Montfort).
-- **ResearchGate / Tạp chí Quốc tế về Kỹ thuật Polymer và Dệt may (SSRG)**: Nghiên cứu thực nghiệm so sánh mức độ suy giảm độ bền kéo (tensile strength) giữa tẩy Clo và tẩy Oxy trên sợi Cotton, Len, Lụa và Spandex.
-- **University of Illinois Extension (*Stain Solutions*)** & **University of Georgia (UGA) Extension**: Cơ sở dữ liệu khoa học về xử lý vết bẩn theo từng nhóm sợi vải, phản ứng hóa học giữa Clo và sắt/rỉ sắt, cùng nguyên tắc không dùng nhiệt cao lên vết bẩn gốc Protein.
 
-### Bản đồ nguồn theo chương
-- **Chương 1 & Chương 2:** ISO 3758, GINETEX, DLI, OIA, MDPI.
-- **Chương 3 & Chương 4:** AATCC (TM 92, TM 130, TM 215), NIH/PubMed, MDPI, Graz University of Technology, ResearchGate.
-- **Chương 5:** CDC, OSHA, ATSDR, Sở Y tế Bang Washington & Bang New Jersey, UGA Extension.
-- **Chương 6, Chương 7 & Chương 8:** DLI, University of Illinois *Stain Solutions*, UGA Extension, quy trình thực chiến tại tiệm giặt dân sinh Việt Nam.
+| Mã | Nguồn / Trường đại học | Chủ đề nghiên cứu | Sử dụng tại |
+| --- | --- | --- | --- |
+| KH01 | NIH / PubMed Central & MDPI (*Polymers / Fibers*) | Cơ chế cắt mạch cellulose tạo oxycellulose của NaOCl và tối ưu hóa tẩy trắng nhiệt độ thấp Sodium Percarbonate + TAED | Ch2, Ch3, Ch4 |
+| KH02 | ĐH Công nghệ Graz & ĐH De Montfort (PubMed/MDPI) | Cơ chế thủy phân keratin/fibroin của Enzyme Protease trên sợi Len, Lụa và Lông vũ | Ch2, Ch3, Ch4 |
+| KH03 | ResearchGate & Tạp chí Kỹ thuật Polymer–Dệt may (SSRG) | So sánh thực nghiệm suy giảm độ bền kéo giữa tẩy Clo và tẩy Oxy trên Cotton, Len, Lụa, Spandex | Ch2, Ch4 |
+| KH04 | University of Georgia (UGA) Extension | Phản ứng khóa ố giữa Clo với rỉ sắt (Fe²⁺ → Fe³⁺) và nguyên tắc nhiệt độ với vết bẩn Protein | Ch5, Ch6 |
+| KH05 | University of Illinois Extension | Cơ sở dữ liệu *Stain Solutions* — phân loại xử lý vết bẩn theo từng nhóm sợi vải | Ch6 |
 
 ---
 
