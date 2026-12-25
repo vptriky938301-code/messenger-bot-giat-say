@@ -277,60 +277,143 @@ Trong chương này, chúng ta mổ xẻ chi tiết **12 loại vải bạn gặ
 ---
 
 ## 2.1. Cotton (100% Bông tự nhiên)
-Cotton thuộc họ sợi thực vật (Cellulose), là loại vải mềm, thoáng, thấm nước rất nhanh và dễ nhăn khi vò nhẹ trong tay. Bạn sẽ gặp Cotton mỗi ngày ở áo thun, sơ mi, khăn tắm, chăn ga gia đình và ga gối khách sạn. Nhờ cấu trúc bền chắc, Cotton chịu được dải pH khá rộng từ 5 đến 11, chịu kiềm tốt và có thể giặt nước ấm 40–60°C với đồ trắng (đồ màu nên giữ ở mức 30–40°C để tránh phai và co). Khi sấy, Cotton chịu được nhiệt trung bình đến cao (55–65°C), tuy nhiên những dòng Cotton chưa qua xử lý chống co vẫn có thể co rút 3–5% nếu sấy quá nóng.
 
-Vì thấm hút mạnh, Cotton cũng "ăn" sâu các vết bẩn tan trong nước như mồ hôi, cà phê, trà, máu và nấm mốc mùa nồm. Ba sự cố dễ làm hỏng Cotton nhất tại tiệm giặt là: ngâm Javen đậm đặc hoặc ngâm quá 15–20 phút làm đứt chuỗi cellulose thành oxycellulose (KH01, KH03) khiến áo lúc mới giặt vẫn trắng nhưng mặc vài lần là mỏng đi rồi rách toạc; chấm axit tẩy rỉ sắt xong không xả trung hòa kỹ rồi cho vào máy sấy làm axit cô đặc ăn thủng đúng một lỗ tròn; và dùng bàn chải cứng chà mạnh lên áo Cotton màu đen hay xanh navy làm xù lớp lông tơ cellulose, nhìn như bạc trắng dù thuốc nhuộm chưa hề phai.
+![Phân tích 2.1: Vải Cotton (100% Bông tự nhiên)](hinh_anh/c2_01_cotton.jpg)
+
+Cotton là "xương sống" của mọi tiệm giặt dân sinh, chiếm phần lớn ở áo thun, áo sơ mi, khăn tắm, chăn ga gia đình và toàn bộ hệ thống ga gối khách sạn. Tại quầy tiếp nhận, bạn nhận ra Cotton rất dễ: mặt vải mềm, hơi ấm tay, không có ánh bóng gắt, vò nhẹ trong lòng bàn tay sẽ để lại nếp nhăn tự nhiên và nhỏ giọt nước lên sẽ thấm hút gần như tức thì. Nhờ cấu trúc sợi Cellulose bện chặt, Cotton chịu được dải pH rộng từ 5 đến 11, chịu kiềm tốt nên rất dễ phối hợp với nước giặt sinh học và tẩy Oxy ấm. Với đồ trắng, bạn có thể giặt ấm 40–60°C và sấy 55–65°C; riêng đồ Cotton màu nên giữ nước giặt ở ngưỡng 30–40°C để hạn chế phai màu và co rút (nhiều dòng Cotton chưa xử lý chống co vẫn có thể co 3–5% nếu sấy quá nóng).
+
+Vì khoang rỗng trong sợi bông thấm hút mạnh, Cotton "ăn" rất sâu các vết bẩn tan trong nước như mồ hôi, cà phê, trà, máu và nấm mốc mùa nồm. Khi xử lý Cotton trên bàn tẩy điểm, chủ tiệm cần đặc biệt cảnh giác ba tai nạn hay gặp nhất. Thứ nhất là mục sợi do tẩy Clo: ngâm Javen đậm đặc hoặc ngâm quá 15–20 phút sẽ cắt đứt chuỗi cellulose thành oxycellulose (KH01, KH03); áo vừa giặt xong nhìn trắng đẹp nhưng chỉ sau vài lần mặc đã mỏng hẳn đi và rách toạc theo đường thẳng. Thứ hai là thủng lỗ sau tẩy rỉ sắt: nếu chấm axit xong chỉ vò qua loa rồi cho vào máy sấy nóng, axit đọng sẽ cô đặc và ăn thủng đúng một lỗ tròn ngay tại vị trí vết rỉ. Thứ ba là bạc màu cục bộ trên áo Cotton đen hoặc xanh navy do dùng bàn chải cứng chà mạnh làm xù lớp lông tơ bề mặt.
+
+Quy trình chuẩn cho Cotton tại tiệm là ưu tiên tiền xử lý cổ áo và vết dầu lúc vải còn khô bằng chất bóc mỡ, dùng tẩy Oxy ấm 45–60°C cho mốc nhẹ và vết ố, chỉ dùng Javen pha loãng đúng tỷ lệ cho Cotton trắng trơn mốc nặng không quá 15 phút, và luôn xả trung hòa kỹ mỗi khi có dùng axit tẩy rỉ sắt.
+
+---
 
 ## 2.2. Linen (Vải lanh / Vải đũi)
-Cũng thuộc họ sợi thực vật như Cotton nhưng Linen được kéo từ thân cây lanh với thớ sợi dài, đanh và rỗng hơn. Tại quầy, bạn nhận ra Linen ngay nhờ bề mặt có gân sợi thô tự nhiên, sờ mát tay và rất dễ nhăn thành nếp sắc. Linen nhạy cảm hơn Cotton một bậc: chỉ nên giữ pH trong khoảng 6 đến 9,5, giặt nước mát 30–40°C, hạn chế vắt tốc độ cao (giữ dưới 600–800 vòng/phút) và sấy nhiệt thấp dưới 45°C hoặc phơi gió tự nhiên vì sấy nóng sẽ làm gãy nếp sợi, rất khó là phẳng lại.
 
-Tử huyệt hay gặp nhất của Linen nhuộm màu (nhất là màu be đậm, xanh rêu, đen) là hiện tượng vệt bạc trắng theo nếp gấp hoặc ngay tại chỗ chà bàn chải khi tẩy điểm. Ngoài ra, tẩy Clo sẽ làm sợi lanh mất độ đanh tự nhiên, trở nên khô ráp và dễ tước chỉ ở đường may. Khi cần làm sáng hoặc xử lý vết bẩn trên Linen, lựa chọn an toàn nhất luôn là tẩy Oxy dịu pha nước ấm không quá 40°C.
+![Phân tích 2.2: Vải Linen (Vải lanh / Vải đũi)](hinh_anh/c2_02_linen.jpg)
+
+Cũng thuộc họ sợi thực vật như Cotton nhưng Linen được kéo từ thân cây lanh với thớ sợi dài, đanh và rỗng hơn hẳn. Cầm trên tay, bạn phân biệt Linen ngay qua bề mặt có những gân sợi thô tự nhiên (lúc dày lúc mảnh không đều tăm tắp như vải công nghiệp), sờ rất mát tay và chỉ cần gấp nhẹ là để lại nếp sắc. Vải đũi rất được ưa chuộng ở áo sơ mi mùa hè, váy nữ và đồ mặc nhà cao cấp. So với Cotton, Linen đòi hỏi chế độ chăm sóc dịu hơn một bậc: chỉ nên làm việc trong dải pH 6 đến 9,5, giặt nước mát 30–40°C, hạ tốc độ vắt xuống dưới 600–800 vòng/phút và ưu tiên phơi gió tự nhiên hoặc sấy nhiệt thấp dưới 45°C, vì sấy nóng sẽ làm gãy nếp sợi rất khó là phẳng lại.
+
+Tử huyệt khiến nhiều tiệm phải đền đồ Linen nhất — đặc biệt với các màu be đậm, xanh rêu, nâu đất hoặc đen — là **hiện tượng bạc trắng dọc theo nếp gấp hoặc ngay tại điểm chà bàn chải**. Bản chất sợi lanh cứng và thuốc nhuộm khó ngấm sâu vào lõi nên chỉ cần chà mạnh tay khi tẩy điểm hoặc nhồi quá chặt trong lồng giặt, bề mặt sợi sẽ bị mòn xước lộ vệt trắng mờ vĩnh viễn. Ngoài ra, tẩy Clo làm sợi lanh mất độ đanh tự nhiên, trở nên giòn và nhanh tước chỉ ở các đường may. Khi xử lý vết bẩn trên Linen, luôn dùng kỹ thuật thấm hút nhẹ nhàng với tẩy Oxy dịu pha nước không quá 40°C, và là hơi nước lúc vải còn hơi ẩm để giữ bề mặt mịn đẹp.
+
+---
 
 ## 2.3. Jean / Denim (Vải bò)
-Jean thực chất là vải Cotton dệt chéo dày, nhưng hầu hết quần Jean hiện đại đều pha thêm 1–3% sợi Spandex để tạo độ co giãn khi mặc. Điểm đặc biệt cần nhớ của Jean là thuốc nhuộm chàm (Indigo) chỉ bám ở lớp vỏ ngoài sợi, còn lõi sợi bên trong vẫn trắng. Do đó, đồ Jean luôn cần lộn trái và giặt nước lạnh dưới 30°C ở vùng pH dịu 6–9.
 
-Chính vì màu nhuộm chỉ nằm trên bề mặt, bất kỳ thao tác chà bàn chải mạnh tay nào lúc tẩy điểm hoặc dùng tẩy Clo, tẩy Oxy mạnh đều bóc sạch lớp màu chàm, để lộ mảng lõi trắng lốm đốm không thể phục hồi. Với quần Jean co giãn có pha Spandex, tuyệt đối tránh ngâm nước nóng hay Javen nếu không muốn đứt sợi chun và làm ống quần phồng nhão ở đầu gối.
+![Phân tích 2.3: Vải Jean / Denim (Vải bò)](hinh_anh/c2_03_jean_denim.jpg)
+
+Jean thực chất là vải Cotton dệt chéo dày, nhưng hơn 80% quần Jean khách mặc ngày nay đều có pha thêm 1–3% sợi Spandex (Elastane) để tạo độ co giãn thoải mái. Điểm mấu chốt nhất về mặt hóa học nhuộm mà thợ giặt phải hiểu là thuốc nhuộm chàm (Indigo) trên vải Jean **chỉ bám thành lớp mỏng ở vỏ ngoài sợi**, còn lõi bông bên trong vẫn giữ nguyên màu trắng. Chính đặc tính này tạo nên vẻ phai bụi tự nhiên theo thời gian, nhưng cũng biến chiếc quần Jean thành "bẫy bạc màu" trên bàn tẩy điểm.
+
+Khi tiếp nhận đồ Jean, nguyên tắc bắt buộc là kéo kín khóa, cài cúc, lộn trái quần và giặt nước lạnh dưới 30°C trong vùng pH dịu 6–9 (nên giặt riêng mẻ đồ tối màu để tránh phai chàm sang quần áo sáng). Nếu thấy vết bẩn trên quần Jean mà nhân viên tiện tay chấm Javen, tẩy Oxy đậm đặc hoặc dùng bàn chải chà mạnh, lớp vỏ màu chàm sẽ bị bóc sạch ngay lập tức, để lộ mảng lõi trắng lốm đốm không cách nào nhuộm lại như cũ. Đồng thời, vì hầu hết quần Jean hiện đại có pha Spandex, tuyệt đối không ngâm nước nóng hay tẩy Clo kẻo đứt sợi chun, làm ống quần chảy nhão và phồng thùng thình ở đầu gối.
+
+---
 
 ## 2.4. Polyester & Vải pha Poly-Cotton (TC 65/35 · CVC 65/35)
-Polyester (từ nhựa PET) và vải pha Poly-Cotton (phổ biến nhất là TC gồm 65% Poly/35% Cotton và CVC gồm 65% Cotton/35% Poly) chiếm tới khoảng 60% lượng quần áo trong tiệm giặt dân sinh, từ sơ mi công sở, đồng phục, quần âu đến chăn ga phổ thông và rèm cửa. Ưu điểm lớn của nhóm này là ít nhăn, bền dai, giữ màu tươi và chịu được axit tẩy rỉ sắt rất tốt (pH từ 2 đến 10,5). Tuy nhiên, nước giặt không nên vượt quá 40–50°C vì nhiệt trên 60°C có thể tạo nếp nhăn vĩnh viễn trên sợi nhựa.
 
-Điều quan trọng nhất chủ tiệm phải nắm là Polyester có tính rất bám dầu mỡ và ít thấm nước (VT03). Mỡ thức ăn hay bã nhờn cổ áo bám chặt vào sợi nhựa như keo; nếu chỉ giặt thường mà không bóc mỡ trước, áo trắng Polyester càng giặt càng xỉn xám. Ngoài ra, tuyệt đối tránh hai sai lầm: dùng Javen trên Polyester trắng (Clo phản ứng với chất tăng trắng quang học làm áo ngả vàng xỉn thay vì trắng lên) và đưa đồ dính dầu vào máy sấy nóng trước khi bóc sạch mỡ khiến vết dầu bám chết vào nhựa polymer.
+![Phân tích 2.4: Polyester & Vải pha Poly-Cotton (TC / CVC)](hinh_anh/c2_04_polyester_tc_cvc.jpg)
+
+Polyester (kéo từ nhựa PET) và hai dòng vải pha kinh điển **TC** (65% Polyester / 35% Cotton) cùng **CVC** (65% Cotton / 35% Polyester) chiếm tới khoảng 60% tổng lượng quần áo ra vào tiệm giặt dân sinh — trải dài từ áo sơ mi công sở, đồng phục, quần âu đến chăn ga phổ thông và rèm cửa. Ưu điểm lớn của nhóm này là bền cơ học, ít nhăn, giữ màu tươi lâu và chịu axit rất khỏe (pH an toàn từ 2 đến 10,5, nên xử lý vết rỉ sắt bằng Axit Oxalic cực kỳ hiệu quả). Tuy nhiên, nhiệt độ nước giặt chỉ nên giữ 40–50°C và sấy 50–60°C vì nhiệt trên 60°C dễ tạo nếp nhăn chết trên sợi nhựa.
+
+Đặc tính quan trọng nhất chủ tiệm phải nắm là sợi Polyester có bề mặt **rất bám dầu mỡ và ít thấm nước** (VT03). Bã nhờn cổ áo, dầu ăn, mỡ thịt hay kem dưỡng bám vào sợi nhựa như keo; nếu tiệm chỉ cho thẳng vào máy giặt mà không chấm chất bóc dầu mỡ lúc vải khô trước, lớp dầu bẩn sẽ tích tụ qua từng lần giặt khiến áo trắng Polyester ngày càng xỉn xám. Bên cạnh đó, cần tránh tuyệt đối hai sai lầm kinh điển: thứ nhất là dùng Javen trên Polyester trắng (Clo phản ứng với chất tăng trắng quang học làm áo chuyển sang màu vàng đục không thể cứu); thứ hai là đưa áo dính dầu mỡ vào máy sấy nóng khi chưa bóc sạch dầu, khiến vết mỡ thấm sâu vĩnh viễn vào lõi sợi nhựa.
+
+---
 
 ## 2.5. Nylon & Áo gió / Áo khoác trượt nước (DWR / Gore-Tex / Tráng PU)
-Nylon (Polyamide) là sợi tổng hợp nhẹ, dai và chống mài mòn tốt, thường được phủ thêm lớp trượt nước DWR bên ngoài hoặc tráng màng chống thấm nhựa PU, màng PTFE (như vải Gore-Tex) bên trong. Nhận diện rất dễ tại quầy: bề mặt vải trơn, hơi sột soạt, nhỏ giọt nước lên sẽ vo tròn lăn đi. Nhóm đồ kỹ thuật này chỉ chịu được dung dịch trung tính (pH 6–8), giặt nước lạnh dưới 30°C và phơi râm hoặc sấy nhiệt rất thấp dưới 40°C.
 
-Tai nạn phổ biến nhất với áo gió chống thấm lại đến từ thói quen rất bình thường: **đổ nước xả vải**. Theo đánh giá kỹ thuật của Outdoor Industry Association (VT05), chất làm mềm mang điện dương trong nước xả sẽ bám thành một lớp màng sáp phủ kín sợi Nylon, che lấp hoàn toàn lớp DWR và bít lỗ thoáng khí — chỉ sau một lần giặt có xả là áo mất sạch khả năng trượt nước. Bên cạnh đó, ngâm kiềm mạnh, tẩy Clo, dung môi hữu cơ hay vắt quá mạnh sẽ làm lớp tráng PU bên trong bong tróc từng mảng như da rắn.
+![Phân tích 2.5: Nylon & Áo gió chống thấm (DWR / PU)](hinh_anh/c2_05_nylon_dwr.jpg)
+
+Nylon (Polyamide) là dòng sợi tổng hợp siêu nhẹ, dai và chống mài mòn rất tốt, thường được may làm áo gió, áo khoác đi mưa, áo chạy bộ hoặc vỏ ngoài áo phao. Để cản gió và chống thấm, mặt ngoài vải thường phủ lớp trượt nước **DWR** (nhỏ nước lên giọt nước vo tròn lăn đi như trên lá sen), còn mặt trong tráng một lớp màng chống thấm nhựa **PU** hoặc màng thoáng khí **PTFE** (như vải Gore-Tex). Chính hai lớp phủ kỹ thuật này khiến áo gió nhạy cảm hơn nhiều so với vẻ ngoài "bền bỉ" của nó: chỉ chịu được dung dịch trung tính pH 6–8, giặt nước lạnh dưới 30°C, vắt nhẹ và phơi râm hoặc sấy nhiệt rất thấp dưới 40°C.
+
+Tai nạn phổ biến nhất làm hỏng áo gió tiền triệu lại đến từ một thói quen rất vô tình: **đổ nước xả vải**. Theo tài liệu kỹ thuật của Outdoor Industry Association (VT05), chất làm mềm mang điện dương trong nước xả sẽ bám thành một lớp màng sáp phủ kín bề mặt Nylon, che lấp hoàn toàn lớp trượt nước DWR và bít chặt lỗ thoáng khí — chỉ cần một lần giặt có nước xả là nước mưa thấm ướt sũng qua áo ngay. Ngoài ra, ngâm kiềm mạnh, tẩy Clo, dung môi hữu cơ hay vắt tốc độ cao sẽ làm lớp tráng PU mặt trong bong tróc từng mảng trắng như da rắn. Cách giặt chuẩn cho áo gió là kéo kín khóa, bỏ vào túi giặt, dùng nước giặt lỏng trung tính không xả, xả sạch 2 lượt nước lạnh rồi phơi nơi thoáng gió.
+
+---
 
 ## 2.6. Spandex / Elastane / Lycra (Đồ tập Gym, Đồ bơi, Đồ ôm co giãn)
-Spandex là sợi polyurethane đàn hồi, hiếm khi đứng một mình mà thường pha 2–20% với Cotton, Nylon hoặc Polyester để tạo độ ôm co giãn — kéo ra thả tay là bật về ngay. Nhóm này cần giặt nước lạnh dưới 30°C ở pH 6–9 và tránh sấy nóng vì nhiệt cao làm lão hóa sợi chun rất nhanh.
 
-Kẻ thù số một của Spandex là **tẩy Clo (Javen)**. Các nghiên cứu dệt may chứng minh Clo tấn công trực tiếp vào liên kết urea trong mạch polyurethane, khiến sợi Spandex ngả vàng, giòn và đứt vụn chỉ sau vài phút ngâm (KH03). Đây là lý do nhiều chiếc quần thể thao, áo thun ôm hay đồ lót bị dão nhão và nổ sợi chun trắng li ti chỉ sau một lần tẩy nhầm. Ngoài ra, dùng quá nhiều nước xả vải trên đồ tập gym cũng làm bít khả năng thoát mồ hôi, khiến quần áo giặt xong vẫn dễ bốc mùi chua khi mặc lại.
+![Phân tích 2.6: Spandex / Elastane (Đồ co giãn & thể thao)](hinh_anh/c2_06_spandex.jpg)
+
+Spandex (hay còn ghi trên tem mác là Elastane hoặc Lycra) là sợi nhựa đàn hồi polyurethane có khả năng kéo giãn gấp 5 lần rồi bật về nguyên dạng ngay lập tức. Hiếm khi đứng một mình, Spandex thường được pha 2–20% cùng Cotton, Nylon hoặc Polyester trong đồ tập gym, đồ bơi, legging, quần áo lót và áo thun ôm dáng. Do cấu trúc lò xo đàn hồi rất nhạy với hóa chất mạnh và nhiệt độ, đồ có Spandex luôn phải giặt nước lạnh dưới 30°C trong vùng pH 6–9 và tuyệt đối tránh sấy nóng trên 50°C.
+
+Kẻ thù số một của Spandex là **tẩy Clo (Javen)**. Các công trình nghiên cứu dệt may chứng minh Clo tấn công thẳng vào liên kết urea trong mạch polyurethane, khiến sợi đàn hồi ngả vàng, giòn và đứt vụn chỉ sau vài phút ngâm (KH03). Rất nhiều chiếc quần thể thao trắng hay đồ lót cao cấp bị dão nhão, mất hẳn độ ôm và nổi hàng loạt sợi chun trắng li ti trên bề mặt vải chỉ vì nhân viên thấy 95% Cotton trên tem mà bỏ qua 5% Elastane bên dưới rồi đem ngâm Javen. Với đồ tập thể thao, cũng cần hạn chế tối đa nước xả vải vì lớp sáp của nước xả làm bít khả năng thoát mồ hôi, khiến quần áo giặt xong mặc vào vài phút đã bốc mùi chua.
+
+---
 
 ## 2.7. Lông vũ tự nhiên (Down) vs Bông hạt nhân tạo (Polyester Fill)
-Lông vũ tự nhiên (lông tơ ngỗng, vịt) thuộc họ sợi Protein (Keratin), có một lớp dầu tự nhiên cực mỏng bao quanh giúp chùm lông luôn tơi phồng và giữ ấm. Khác với áo bông nhân tạo (nặng hơn, đàn hồi xốp đều, tem ghi 100% Polyester), áo lông vũ thật cầm rất nhẹ, bóp chặt xẹp hẳn xuống rồi bung lại chậm, thỉnh thoảng sờ qua lớp vải thấy cọng cuống lông mảnh và tem ghi Down/Feather.
 
-Với áo lông vũ tự nhiên, bạn bắt buộc phải giặt bằng nước lạnh dưới 30°C với nước giặt pH trung tính (6,5–7,5), tuyệt đối không chứa Enzyme Protease, không kiềm mạnh và không dùng nước xả vải. Nếu giặt bằng nước giặt phổ thông nhiều kiềm và Protease, lớp dầu tự nhiên của lông sẽ bị rửa trôi và cấu trúc tơ keratin bị ăn mòn (KH02), khiến lông vón cục cứng như đá, xẹp lép và bốc mùi hôi tanh. Sau khi giặt, áo lông vũ **bắt buộc phải sấy nhiệt thấp (40–50°C) nhiều chu kỳ kèm 3–4 bóng sấy** để đánh tơi và làm khô tận lõi; nếu phơi gió tự nhiên vào mùa nồm ẩm, lõi lông ẩm lâu hơn 24 giờ sẽ lên men bốc mùi thối và đẩy mốc đen ra mặt vải ngoài.
+![Phân tích 2.7: Lông vũ tự nhiên (Down) vs Bông nhân tạo](hinh_anh/c2_07_long_vu.jpg)
+
+Mùa đông miền Bắc mang về rất nhiều áo phao và chăn lông vũ, nhưng việc đầu tiên người nhận đồ phải làm là **phân biệt chính xác lông vũ tự nhiên với bông hạt nhân tạo**. Áo bông nhân tạo nặng hơn, bóp vào thấy đàn hồi xốp đều và tem ghi 100% Polyester — giặt máy khá dễ chịu. Ngược lại, áo lông vũ tự nhiên (lông tơ ngỗng hoặc vịt, tem ghi `Down / Feather`) cầm nhẹ bẫng, bóp chặt xẹp hẳn xuống rồi phồng lại chậm, sờ kỹ qua lớp vải thỉnh thoảng cảm nhận được vài cọng cuống lông mảnh. Bản chất lông vũ tự nhiên là **sợi Protein (Keratin)** được phủ một lớp dầu tự nhiên cực mỏng giúp chùm lông luôn tơi phồng và giữ không khí ấm.
+
+Vì là sợi Protein, áo lông vũ kỵ tuyệt đối nước giặt phổ thông nhiều kiềm, tẩy Clo, nước xả vải và đặc biệt là **Enzyme Protease**. Giặt bằng nước giặt thường chứa Protease và kiềm sẽ rửa sạch lớp dầu tự nhiên của lông, ăn mòn tơ keratin (KH02), khiến ruột áo vón cục cứng như đá, xẹp lép mất độ phồng và bốc mùi hôi tanh. Quy trình chuẩn tại tiệm bắt buộc phải dùng nước giặt pH trung tính (6,5–7,5) không Protease, giặt nước lạnh dưới 30°C, xả sạch bọt hai lần, và **bắt buộc sấy nhiệt thấp (40–50°C) nhiều chu kỳ kèm 3–4 bóng sấy len hoặc bóng tennis** để đánh tơi chùm lông khô tận lõi. Tuyệt đối không phơi gió tự nhiên vào mùa nồm ẩm — lõi lông ẩm lâu quá 24 giờ sẽ lên men bốc mùi thối và đẩy mốc đen ra lớp vỏ ngoài.
+
+---
 
 ## 2.8. Len (Wool) & Cashmere
-Len và Cashmere thuộc họ Protein (Keratin), đặc trưng bởi hàng nghìn lớp vảy siêu nhỏ xếp chồng như mái ngói dọc thân sợi. Sờ vào thấy ấm tay, xốp nhẹ và đàn hồi. Để giữ nguyên dáng áo, Len đòi hỏi nước giặt chuyên dụng có pH trung tính đến hơi axit (5,5–7,0), không Protease, giặt nước lạnh dưới 30°C và giữ nhiệt độ ổn định giữa bước giặt với bước xả (sốc nhiệt từ ấm sang lạnh cũng gây co). Khi phơi, phải trải ngang trên mặt phẳng thay vì treo móc lúc ướt kẻo chảy dài vai áo.
 
-Sự cố kinh hoàng nhất của Len là **hiện tượng nỉ hóa (co rút vĩnh viễn)**: khi gặp đồng thời nước nóng, kiềm mạnh và lực vò quay mạnh, các lớp vảy trên sợi len mở ra rồi móc khóa chặt vào nhau như băng gai dính, biến chiếc áo cỡ L thành cỡ trẻ con không cách nào kéo giãn lại được. Ngoài ra, tẩy Clo và Enzyme Protease sẽ làm tan sợi len và ngả vàng cháy (KH02, KH03), còn nước xả vải thông thường lại làm trơn liên kết sợi khiến áo len dễ chảy xệ và xù lông.
+![Phân tích 2.8: Vải Len (Wool) & Cashmere](hinh_anh/c2_08_len_cashmere.jpg)
+
+Len lông cừu và Cashmere là những sợi Protein (Keratin) cao cấp, nổi bật với cảm giác xốp ấm, đàn hồi tốt và bề mặt sợi phủ hàng nghìn lớp vảy siêu nhỏ xếp chồng như mái ngói. Vì cấu trúc đặc thù này, Len là loại vải đòi hỏi kỷ luật nghiêm ngặt nhất về cả ba yếu tố: **hóa chất, nhiệt độ và lực quay**. Nước giặt cho Len bắt buộc phải có pH trung tính đến hơi axit (5,5–7,0), tuyệt đối không chứa Enzyme Protease; nước giặt luôn lạnh dưới 30°C và đặc biệt **nhiệt độ nước giữa bước giặt và bước xả phải đều nhau** (sốc nhiệt từ ấm sang lạnh cũng đủ làm len co rút). Sau khi giặt chế độ nhẹ, chỉ ép ráo nước bằng khăn tắm khô rồi **phơi ngang trên mặt phẳng**, tuyệt đối không treo móc lúc áo còn ướt nặng kẻo chảy dài vai áo.
+
+Sự cố đền đồ đau đầu nhất với Len là **hiện tượng nỉ hóa (co rút vĩnh viễn)**: khi gặp đồng thời nước nóng, kiềm mạnh và lực vò quay mạnh, các lớp vảy biểu bì trên sợi len mở ra rồi móc khóa chặt vào nhau như băng gai dính, biến chiếc áo len cỡ L dày cộm thành cỡ trẻ con mà không có bất kỳ hóa chất nào kéo giãn lại được. Ngoài ra, tẩy Clo và Enzyme Protease sẽ phá hủy sợi len, làm áo trắng ngả vàng cháy và mục rữa (KH02, KH03), còn nước xả vải thông thường lại làm trơn liên kết sợi khiến áo len dễ chảy xệ và nhanh xù lông hơn.
+
+---
 
 ## 2.9. Lụa tơ tằm (Silk) & Satin cao cấp
-Lụa tơ tằm làm từ sợi Protein Fibroin dài liên tục, siêu nhẹ, mát tay và có ánh bóng dịu như ngọc trai (khác với vẻ bóng gắt của Satin Polyester), khi vò nhẹ tạo tiếng sột soạt rất êm. Lụa yêu cầu môi trường pH 6,0–7,0 không kiềm mạnh, không Protease, giặt nước lạnh dưới 25–30°C, không sấy máy và phơi râm tránh nắng trực tiếp vì tia UV làm lụa trắng ngả vàng nhanh và giòn sợi.
 
-Trên bàn tẩy điểm, lụa rất dễ gặp hai tai nạn: chấm nước hoặc cồn cục bộ mà không tán đều mép ẩm sẽ để lại quầng loang nước đậm rất khó xóa; còn ma sát mạnh bằng bàn chải sẽ làm xước mặt fibroin, tạo mảng trắng mờ vĩnh viễn trên nền lụa tối màu. Riêng tẩy Clo và kiềm mạnh có thể hòa tan sợi lụa và gây ố vàng nặng ngay tức thì.
+![Phân tích 2.9: Lụa tơ tằm (Silk) & Satin cao cấp](hinh_anh/c2_09_lua_satin.jpg)
+
+Lụa tơ tằm thật được dệt từ sợi Protein Fibroin dài liên tục, siêu nhẹ, mát tay và mang ánh bóng mềm dịu kiểu ngọc trai (rất khác với độ bóng loáng gắt của vải Satin làm từ Polyester); khi vò nhẹ trong tay sẽ nghe tiếng sột soạt rất êm đặc trưng. Lụa đặc biệt nhạy cảm với kiềm, nhiệt và ánh nắng: chỉ được phép giặt tay hoặc chế độ siêu nhẹ bằng nước lạnh dưới 25–30°C với dung dịch pH 6,0–7,0 không Protease, tuyệt đối không sấy máy và phải phơi nơi râm mát tránh nắng trực tiếp vì tia UV làm lụa trắng ngả vàng rất nhanh và giòn sợi.
+
+Trên bàn tẩy điểm, lụa tơ tằm có hai cái bẫy cực kỳ tinh vi. Thứ nhất là **quầng loang nước**: nếu chỉ chấm một giọt nước hay cồn vào đúng chỗ bẩn mà không tán đều vùng ẩm xung quanh, khi khô sẽ hiện lên đường viền loang đậm rất khó xóa. Thứ hai là **xước bóng bề mặt**: chỉ cần chà mạnh tay bằng khăn khô hay bàn chải là lớp fibroin mặt ngoài bị mài xước, tạo thành một mảng trắng mờ vĩnh viễn trên nền lụa tối màu. Riêng tẩy Clo và kiềm mạnh có thể hòa tan sợi lụa và gây ố vàng nặng chỉ sau vài phút tiếp xúc.
+
+---
 
 ## 2.10. Rayon / Viscose / Modal / Tencel (Lyocell)
-Đây là nhóm sợi bán tổng hợp tái sinh từ bột gỗ sồi, tre hoặc bạch đàn — rất phổ biến ở váy áo nữ mùa hè, sơ mi rủ và các bộ chăn ga Tencel cao cấp. Điểm nhận diện rất rõ là vải cực kỳ mềm mát, độ rủ cao, nhưng hễ thấm nước lại trở nên nặng trịch và tạm thời hơi cứng tay.
 
-Tử huyệt lớn nhất của nhóm này là **mất tới 40–50% độ bền kéo khi ướt**. Nếu nhân viên vò mạnh hoặc chà bàn chải lúc tẩy điểm, sợi vải rất dễ rách bục hoặc giãn chảy mất phom. Giặt nước nóng hay sấy nóng cũng khiến chăn ga Tencel/Viscose co rút mạnh và tách xơ sợi tạo lớp lông trắng mờ trên bề mặt. Vì thế, luôn giữ pH ở mức 6,0–8,5, giặt nước lạnh dưới 30°C với vòng vắt thấp dưới 600 vòng/phút và phơi nơi râm mát.
+![Phân tích 2.10: Rayon / Viscose / Modal / Tencel](hinh_anh/c2_10_rayon_tencel.jpg)
+
+Đây là nhóm sợi bán tổng hợp tái sinh từ bột gỗ sồi, tre hoặc bạch đàn — ngày càng phổ biến trong các mẫu váy áo nữ mùa hè, áo sơ mi rủ và các bộ chăn ga Tencel cao cấp. Dấu hiệu nhận biết rất rõ tại quầy: khi khô vải cực kỳ mềm mát, rủ đẹp và nặng tay hơn lụa một chút, nhưng hễ thấm nước vào lại trở nên nặng trịch và tạm thời hơi cứng tay.
+
+Tử huyệt lớn nhất của nhóm vải gỗ tái sinh này là **mất tới 40–50% độ bền kéo ngay khi ngấm nước**. Rất nhiều ca rách bục đường may, xước toạc thân váy hay giãn chảy bộ chăn ga Tencel xảy ra chỉ vì nhân viên dùng bàn chải chà mạnh lúc vải đang ướt hoặc để máy vắt tốc độ cao 1.000–1.200 vòng/phút. Bên cạnh đó, giặt nước nóng hoặc sấy nóng sẽ làm chăn ga Tencel/Viscose co rút mạnh và tách vi sợi tạo lớp lông trắng mờ xù trên mặt vải. Cách xử lý chuẩn là giữ pH dịu 6,0–8,5, giặt nước lạnh dưới 30°C bằng túi giặt, giới hạn vòng vắt dưới 600 vòng/phút, tuyệt đối không dùng Javen và phơi râm tự nhiên.
+
+---
 
 ## 2.11. Acetate / Triacetate & Vải có in Decal / Ép nhiệt / Đính đá
-Cellulose Acetate là sợi bán tổng hợp biến tính, cực kỳ hay gặp ở **lớp lót bên trong áo vest, áo dạ và váy dạ hội**; bên cạnh đó là các mẫu áo thun thời trang có hình in nhựa Vinyl hoặc PU ép nhiệt. Với nhóm vật liệu này, **Acetone là chất cấm tuyệt đối**: chỉ cần một giọt nước tẩy sơn móng tay hay dung môi chứa Acetone chạm vào lớp lót Acetate hoặc hình in decal, bề mặt nhựa sẽ chảy nhũn rồi đông cứng thủng lỗ chỉ trong vài giây. Khi sấy hoặc là ủi ở nhiệt độ cao, hai mặt hình in ép nhiệt cũng dễ chảy dính chặt vào nhau, kéo ra là tróc sạch hình.
+
+![Phân tích 2.11: Acetate (lót vest) & Hình in Decal ép nhiệt](hinh_anh/c2_11_acetate_decal.jpg)
+
+Cellulose Acetate là sợi bán tổng hợp biến tính có bề mặt trơn bóng, rất hay được may làm **lớp lót bên trong áo vest, áo dạ và váy dạ hội**; đi cùng nhóm rủi ro này là các mẫu áo thun, áo khoác thời trang có hình in nhựa Vinyl/PU ép nhiệt hoặc đính đá keo nhiệt. Điểm chung sống còn của cả hai loại này là **cấm tuyệt đối Acetone và nhiệt độ cao**.
+
+Chỉ cần một giọt Acetone (nước tẩy sơn móng tay hoặc dung môi tẩy keo 502) vô tình nhỏ lên lớp lót Acetate hay hình in decal ép nhiệt, lớp vật liệu sẽ **chảy nhũn thành nhựa dẻo rồi đông cứng thủng lỗ chỉ trong 5 giây**. Tương tự, khi cho áo in decal vào máy sấy nhiệt cao hoặc là trực tiếp mặt bàn là lên hình in, lớp nhựa ép nhiệt sẽ chảy dính chặt hai mặt áo vào nhau — kéo ra là tróc sạch cả mảng hình. Nguyên tắc tại tiệm là luôn lộn trái áo có hình in, giặt lạnh, không sấy nóng, và khi tẩy điểm mặt ngoài áo vest/áo dạ phải luôn lót một chiếc khăn trắng ngăn cách giữa vải ngoài với lớp lót Acetate bên trong.
+
+---
 
 ## 2.12. Da thật / Da lộn (Suede) / Giả da (Simili / PU)
-Da thật là chất liệu Protein thuộc phủ dầu dưỡng, còn giả da (Simili) là vải nền phủ lớp nhựa dẻo PVC hoặc PU. Bỏ nhóm đồ này vào máy giặt quay nước sẽ làm da thật mất dầu, khô cứng co nứt; riêng áo giả da PU đã dùng từ 2–3 năm gần như chắc chắn sẽ **nổ bề mặt và bong tróc từng mảng lớn** ngay trong lồng giặt. Các dung môi như Cồn, Acetone hay tẩy Clo cũng rửa trôi lớp sơn hoàn thiện của da thật và làm chảy nhựa Simili. Vì vậy, nếu tiệm dân sinh không có bộ dung dịch vệ sinh và dưỡng da chuyên dụng, nguyên tắc an toàn là chỉ nhận lau điểm bề mặt bằng khăn ẩm với dung dịch pH trung tính, tuyệt đối không bỏ vào máy giặt hay máy sấy.
+
+![Phân tích 2.12: Da thật / Da lộn (Suede) / Giả da (Simili)](hinh_anh/c2_12_da_simili.jpg)
+
+Da thật là chất liệu Protein đã thuộc và phủ lớp dầu dưỡng bề mặt, da lộn (Suede) là mặt trong của da được mài mịn như nhung, còn giả da (Simili) là vải nền phủ lớp nhựa dẻo PVC hoặc PU. Điểm nguy hiểm nhất của nhóm này tại tiệm giặt dân sinh là **tuyệt đối không được bỏ vào máy giặt quay nước hay máy sấy**: nước và lực quay làm da thật mất dầu, khô cứng co nứt; riêng áo giả da PU (nhất là những chiếc áo khoác hoặc viền cổ áo đã dùng 2–3 năm) gần như chắc chắn sẽ **nổ bề mặt và bong tróc từng mảng lớn** ngay trong lồng giặt.
+
+Các loại dung môi mạnh như Cồn, Acetone hay tẩy Clo cũng rửa trôi lớp sơn hoàn thiện trên da thật và làm chảy dính nhựa Simili. Do đó, nếu tiệm dân sinh chưa trang bị bộ dung dịch vệ sinh và dưỡng da chuyên dụng, quy tắc vàng để bảo vệ uy tín là kiểm tra kỹ các vết rạn chân chim ngay trước mặt khách, chụp ảnh hiện trạng lưu phiếu, chỉ nhận lau điểm nhẹ bề mặt bằng khăn ẩm với dung dịch pH trung tính (hoặc từ chối khéo các món giả da đã lão hóa nặng).
+
+---
+
+## 2.13. Bảng tổng hợp giới hạn vận hành 12 loại vải phổ biến tại tiệm
+
+| STT | Loại vải | Họ sợi | Dải pH an toàn | Nhiệt giặt tối đa | Nhiệt sấy / Phơi | Vòng vắt tối đa | Tử huyệt số 1 cần tránh |
+| :-: | --- | --- | :---: | :---: | :---: | :---: | --- |
+| 1 | **Cotton (100% bông)** | Thực vật | 5 – 11 | Trắng ≤60°C · Màu ≤40°C | Sấy 55–65°C | 1.000 v/p | Ngâm Javen >15 phút (mục vải); sót axit khi sấy (thủng lỗ) |
+| 2 | **Linen / Vải đũi** | Thực vật | 6 – 9.5 | ≤30–40°C | Phơi gió / Sấy ≤45°C | 600–800 v/p | Chà bàn chải cứng (bạc trắng nếp gấp); tẩy Clo |
+| 3 | **Jean / Denim** | Thực vật (+Spandex) | 6 – 9 | Lạnh ≤30°C (lộn trái) | Phơi râm / Sấy ≤50°C | 800 v/p | Chà mạnh hoặc tẩy Clo (lộ lõi trắng, đứt chun) |
+| 4 | **Polyester / TC / CVC** | Tổng hợp / Pha | 2 – 10.5 | ≤40–50°C | Sấy 50–60°C | 1.000 v/p | Sấy khi chưa bóc dầu mỡ; Javen trên Poly trắng (ngả vàng) |
+| 5 | **Nylon / Áo gió DWR** | Tổng hợp | 6 – 8 | Lạnh ≤30°C | Phơi râm / Sấy ≤40°C | 600 v/p | **Nước xả vải** (phá lớp chống thấm DWR); kiềm mạnh |
+| 6 | **Spandex / Elastane** | Tổng hợp | 6 – 9 | Lạnh ≤30°C | Phơi râm (tránh sấy nóng) | 600–800 v/p | **Tẩy Clo / Javen** (đứt sợi chun chỉ sau vài phút) |
+| 7 | **Lông vũ tự nhiên** | Động vật (Protein) | 6.5 – 7.5 | Lạnh ≤30°C | **Sấy thấp 40–50°C + bóng sấy** | 600–800 v/p | Kiềm, Protease, Nước xả; phơi ẩm >24h (hôi & mốc lõi) |
+| 8 | **Len & Cashmere** | Động vật (Protein) | 5.5 – 7.0 | Lạnh ≤30°C (đều nhiệt) | **Phơi ngang mặt phẳng** | 400–600 v/p | Nước nóng + Kiềm + Vò mạnh (co rút nỉ hóa vĩnh viễn) |
+| 9 | **Lụa tơ tằm / Satin** | Động vật (Protein) | 6.0 – 7.0 | Lạnh ≤25–30°C | Phơi râm (tránh nắng UV) | Không vắt / ≤400 v/p | Kiềm, Clo, Protease; chấm cục bộ tạo quầng & chà xước bóng |
+| 10 | **Rayon / Viscose / Tencel** | Bán tổng hợp | 6.0 – 8.5 | Lạnh ≤30°C | Phơi râm (không sấy nóng) | ≤600 v/p | Vò/chà mạnh lúc ướt (mất 40–50% độ bền kéo, dễ rách) |
+| 11 | **Acetate / Hình in Decal** | Bán tổng hợp / Nhựa | 6.0 – 8.0 | Lạnh ≤30°C (lộn trái) | Phơi râm (không sấy/ủi nóng) | 600 v/p | **Acetone** (chảy thủng trong 5 giây); sấy/ủi nóng dính hình |
+| 12 | **Da thật / Da lộn / Simili** | Da / Phủ nhựa | 6.5 – 7.0 | **Không giặt máy** | Lau khăn ẩm, phơi gió râm | Không vắt | Ngâm nước, quay máy (nổ da PU, nứt da thật); Cồn/Acetone |
 
 ---
 
