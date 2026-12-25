@@ -1,194 +1,935 @@
 # CẨM NANG CÁC LOẠI VẢI, HÓA CHẤT TẨY & SỰ TƯƠNG TÁC GIỮA CHÚNG
-### Dành cho chủ tiệm giặt là dân sinh chuyên nghiệp
+### Kiến thức chuyên sâu dành cho chủ tiệm giặt là dân sinh chuyên nghiệp
 
 ---
 
 ## Lời mở đầu
 
-Nếu bạn đã đọc qua *Cẩm nang Nước Giặt* và *Cẩm nang Nước Xả*, bạn sẽ thấy giặt sạch hàng ngày mới chỉ là **một nửa nghề giặt là**. Nửa còn lại — thứ quyết định một tiệm giặt giữ được khách lâu dài hay phải đền tiền chiếc áo tiền triệu — nằm ở **bàn tẩy điểm**: hiểu sợi vải trước khi cầm chai hóa chất.
+### Tại sao cẩm nang này tồn tại?
 
-Thực tế tại hầu hết các tiệm giặt dân sinh, 90% sự cố **loang màu, mục vải, thủng áo, ố vàng vĩnh viễn hay cứng đơ áo lông vũ** không phải vì hóa chất "dởm", mà vì **dùng nhầm nhóm hóa chất lên sai nhóm sợi vải** — hoặc **pha trộn hai hóa chất kỵ nhau** mà không biết.
+Nếu bạn đã đọc qua *Cẩm nang Kiến thức Nước Giặt* (49 trang) và *Cẩm nang Nước Xả Vải* (61 trang), bạn sẽ nhận ra một sự thật rất rõ của nghề giặt sấy dân sinh: **giặt sạch đồ mặc hàng ngày mới chỉ là một nửa công việc.** Nửa còn lại — thứ quyết định khách hàng có tin tưởng giao chiếc áo khoác lông vũ vài triệu, chiếc váy lụa dự tiệc hay bộ chăn ga trắng tinh cho tiệm bạn hay không, và cũng là thứ quyết định bạn có phải bỏ tiền túi ra **đền đồ** hay không — nằm ở **bàn tẩy điểm**: hiểu sợi vải trước khi cầm chai hóa chất.
 
-Cẩm nang này được viết để bạn **tra cứu ngay tại quầy trong 30 giây**:
-- Không quảng cáo thương hiệu, không viết công thức hóa học rườm rà.
-- Mọi nguyên lý tương tác đều giải thích bằng ngôn ngữ thực chiến tại tiệm giặt.
-- Cuối cẩm nang có **Ma trận Vải × Hóa chất tẩy** và **Sổ tay xử lý 12 vết bẩn khó nhất** để bạn in ra dán thẳng trên tường khu tẩy điểm.
+Trong thực tế vận hành hàng trăm tiệm giặt dân sinh tại Việt Nam, hơn **90% sự cố đền đồ** (áo trắng bỗng ngả vàng rực sau khi tẩy, quần thể thao giãn nhão sau 1 lần ngâm, áo len co rúm như áo trẻ con, áo gió mất sạch khả năng trượt nước, hay cổ áo thủng lỗ nhỏ sau vài tuần giặt) **không phải vì hóa chất "dởm"**. Chúng xảy ra vì hai lý do duy nhất:
+1. **Dùng đúng hóa chất mạnh nhưng đặt lên sai họ sợi vải** (ví dụ: dùng tẩy Clo hoặc nước giặt nhiều Enzyme lên sợi Protein như len, lụa, lông vũ; hoặc dùng tẩy Clo lên vải có pha 5% sợi chun Spandex).
+2. **Pha trộn hoặc dùng nối tiếp hai hóa chất kỵ nhau** mà chưa xả trung hòa (ví dụ: chấm Javen lên vết rỉ sắt làm khóa ố nâu vĩnh viễn; hoặc trộn Javen với axit tẩy rỉ sắt tạo khí Clo cực độc ngay trong phòng giặt kín).
 
----
-
-## Quy tắc vàng 30 giây trước khi chấm bất kỳ giọt tẩy nào
-
-Trước khi xử lý một ca khó, hãy luôn trả lời nhanh **3 câu hỏi**:
-1. **Đây là nhóm sợi gì?** (Thực vật: Cotton/Linen · Động vật/Protein: Len/Lụa/Lông vũ · Tổng hợp: Polyester/Nylon/Spandex · Bán tổng hợp: Rayon/Tencel).
-2. **Đây là nhóm vết bẩn gì?** (Gốc Protein: máu/sữa/mồ hôi · Gốc Dầu mỡ: thức ăn/cổ áo/mỹ phẩm · Gốc Sắc tố/Tannin: cà phê/trà/rượu/mốc · Gốc Khoáng/Kim loại: rỉ sắt/phèn · Gốc Mực/Nhựa/Keo).
-3. **Màu vải có bền với hóa chất này không?** Chấm 1 giọt nhỏ vào mặt trong gấu áo hoặc đường may kín, ép khăn giấy trắng 30 giây. Nếu khăn giấy nhuộm màu hoặc vải bạc màu → **dừng ngay, đổi nhóm hóa chất dịu hơn**.
+Cuốn cẩm nang thứ 3 này được biên soạn để lấp đầy chính khoảng trống đó: **biến bàn tẩy điểm từ chỗ "đoán mò, thử liều" thành một quy trình khoa học, an toàn, có thể đào tạo lại cho bất kỳ nhân viên mới nào.**
 
 ---
 
-## CHƯƠNG 1: BẢN ĐỒ 10 LOẠI VẢI PHỔ BIẾN TẠI TIỆM GIẶT DÂN SINH
+### Cẩm nang này dành cho ai?
 
-Mọi loại vải trên đời đều quy về **4 họ sợi lớn**. Nhớ được 4 họ này là bạn đã tránh được 80% rủi ro đền đồ:
+- **Chủ tiệm giặt sấy dân sinh** muốn nâng tay nghề xử lý ca khó, giảm tối đa rủi ro đền đồ và tự tin nhận các dòng đồ giá trị cao (áo phao lông vũ, áo dạ, đồ lụa/len, chăn ga trắng khách sạn).
+- **Nhân viên đứng máy & nhân viên tẩy điểm** cần một cuốn sổ tay tra cứu nhanh bằng tiếng Việt bình dân, không cần nền tảng hóa học đại học.
+- **Người chuẩn bị mở tiệm giặt là** muốn hiểu bản chất vật liệu và hóa chất ngay từ đầu để không mua thừa chai lọ và không học bài học đắt giá bằng tiền đền quần áo của khách.
 
-| Họ sợi | Đại diện quen thuộc | Bản chất hóa học | Sợ nhất cái gì? |
-| --- | --- | --- | --- |
-| **1. Sợi thực vật (Cellulose)** | Cotton, Linen (đũi), Jean/Denim, Canvas | Mạnh, bền khi ướt, chịu kiềm tốt | **Axit mạnh** (gây mục giòn sợi) và ngâm Javen quá lâu |
-| **2. Sợi động vật (Protein)** | Len (Wool), Cashmere, Lụa tơ tằm (Silk), Lông vũ (Down) | Cấu trúc giống tóc/da người | **Kiềm mạnh, Clo/Javen, Enzyme Protease, nước nóng > 40°C** (ăn mòn, co rút, tan sợi) |
-| **3. Sợi tổng hợp (Nhựa/Dầu mỏ)** | Polyester, Nylon, Spandex (Elastane), Acrylic | Không thấm nước nhiều, dễ tích dầu & tĩnh điện | **Nhiệt cao > 60°C** (chảy, co, mất đàn hồi), **dung môi mạnh** (Acetone), **Clo đặc** (làm mục Spandex) |
-| **4. Sợi bán tổng hợp** | Rayon, Viscose, Modal, Tencel (Lyocell) | Gỗ/tre tái chế thành sợi mịn | **Rất yếu khi ướt**, dễ co rút, dễ loang màu với kiềm/Clo |
+### Cẩm nang KHÔNG phải là gì?
 
-### Chi tiết 10 loại vải hay gặp nhất ở tiệm
+- **Không phải tài liệu quảng cáo.** Không nêu tên thương hiệu hóa chất cụ thể, không khuyến nghị mua nhãn hàng nào. Mọi phân tích đều đi từ **nhóm hoạt chất gốc** để bạn tự đọc thành phần và đánh giá bất kỳ sản phẩm nào trên thị trường.
+- **Không phải giáo trình hóa học hàn lâm.** Mọi khái niệm kỹ thuật (oxycellulose, chelation, thủy phân peptide, DWR...) đều được dịch sang hình ảnh đời thường ngay tại máy giặt để bạn áp dụng được ngay trong 30 giây.
+- **Không phải lời hứa "tẩy sạch 100% mọi vết bẩn".** Ngành giặt là chuyên nghiệp có một nguyên tắc trung thực: có những vết bẩn đã bị sấy chín hoặc hóa chất cũ khóa chết vào sợi vải thì **cố tẩy thêm sẽ rách áo**. Biết khi nào nên dừng và từ chối khéo cũng là một phần cốt lõi của cẩm nang này.
 
-1. **Cotton (100% bông):**
-   - *Đặc tính:* Thấm hút mạnh, chịu được kiềm, giặt nước ấm 40–60°C tốt (với đồ trắng).
-   - *Tử huyệt:* Ngâm Javen đậm đặc hoặc ngâm lâu quá 15–20 phút sẽ làm **mục sợi** (vải mỏng đi, xé nhẹ là rách). Axit mạnh (như tẩy rỉ sắt) nếu không xả trung hòa kỹ sẽ ăn thủng lỗ sau vài tuần.
-2. **Linen / Vải đũi:**
-   - *Đặc tính:* Cũng là sợi thực vật như Cotton nhưng thớ sợi dài, dễ nhăn và dễ bạc màu theo nếp gấp.
-   - *Tử huyệt:* Chà mạnh bằng bàn chải cứng khi tẩy điểm gây **bạc trắng cục bộ** (sờn bề mặt); Clo làm vải mất độ đanh tự nhiên.
-3. **Polyester & Poly-Cotton (vải pha — chiếm 60% đồ ở tiệm):**
-   - *Đặc tính:* Bền cơ học, ít nhăn, giữ màu tốt nhưng **cực kỳ bám dầu mỡ** (nhờn cổ áo, mỡ thức ăn bám chặt vào sợi nhựa).
-   - *Tử huyệt:* Dùng nhiệt sấy quá cao (> 65°C) làm vết dầu mỡ **chín và bám vĩnh viễn**; tẩy Clo trên Polyester trắng dễ gây **ngả vàng xỉn**.
-4. **Nylon / Áo gió / Áo khoác trượt nước:**
-   - *Đặc tính:* Nhẹ, dai, thường có lớp phủ chống thấm (DWR) hoặc tráng PU bên trong.
-   - *Tử huyệt:* **Cấm nước xả vải** (phủ sáp làm mất tính trượt nước), **cấm Clo & kiềm mạnh** (gây bong tróc lớp tráng nhựa bên trong), nhiệt sấy cao làm sun vải.
-5. **Spandex / Elastane (đồ tập gym, đồ bơi, quần jean co giãn, đồ lót):**
-   - *Đặc tính:* Chỉ chiếm 2–10% thành phần vải nhưng quyết định độ ôm co giãn.
-   - *Tử huyệt:* **Kẻ thù số 1 là Clo (Javen) và nhiệt cao.** Chỉ 1 lần ngâm Javen là sợi chun bên trong bị giòn, đứt, khiến áo quần chảy nhão không thể phục hồi.
-6. **Lông vũ tự nhiên (Down) vs Bông hạt nhân tạo:**
-   - *Đặc tính:* Lông vũ tự nhiên là sợi Protein có lớp dầu tự nhiên giúp giữ độ phồng.
-   - *Tử huyệt:* Dùng nước giặt kiềm mạnh, có Enzyme Protease hoặc Clo sẽ **rửa trôi lớp dầu tự nhiên**, làm lông bết cục, bốc mùi hôi tanh và xẹp vĩnh viễn.
-7. **Len (Wool) & Cashmere:**
-   - *Đặc tính:* Sợi Protein có lớp vảy nhỏ như mái ngói.
-   - *Tử huyệt:* Nước nóng + lực vò mạnh + kiềm mạnh làm các vảy sợi khóa chặt vào nhau → **co rút thành áo trẻ con (hiện tượng nỉ hóa)**. Cấm tuyệt đối Javen và Enzyme Protease.
-8. **Lụa tơ tằm (Silk) & Satin cao cấp:**
-   - *Đặc tính:* Sợi Protein siêu mảnh, bóng mượt.
-   - *Tử huyệt:* Rất nhạy với kiềm, Clo (vàng ố và tan sợi ngay lập tức), cồn/dung môi mạnh (mất bóng, tạo quầng loang). Chỉ dùng dung dịch trung tính (pH 6–7).
-9. **Rayon / Viscose / Modal / Tencel:**
-   - *Đặc tính:* Mềm mát, rủ đẹp, rất hay gặp ở váy áo nữ và chăn ga mùa hè.
-   - *Tử huyệt:* Mất tới 40–50% độ bền khi ngấm nước; rất dễ **rách/giãn khi vò mạnh** lúc tẩy điểm và dễ loang màu khi gặp tẩy mạnh.
-10. **Da thật / Da lộn / Simili (giả da):**
-    - *Đặc tính:* Bề mặt phủ dầu/sáp (da thật) hoặc nhựa PVC/PU (simili).
-    - *Tử huyệt:* Cồn, Acetone, Clo, kiềm mạnh làm **bong tróc sơn bề mặt, nứt nổ da**. Chỉ lau sạch điểm bằng dung dịch chuyên dụng pH trung tính.
+### Cách đọc & Quy ước sử dụng
+
+- **Nếu bạn muốn học bài bản từ gốc:** Đọc lần lượt từ Chương 1 đến Chương 8. Cuối mỗi chương đều có khung **Ghi nhớ cho chủ tiệm** tóm gọn những ý sống còn.
+- **Nếu bạn đang đứng tại quầy gặp ca khó gấp:** Lật thẳng tới **Chương 4 (Ma trận 12 loại vải × 8 nhóm hóa chất)**, **Chương 5 (8 cặp hóa chất cấm pha trộn)** và **Chương 6 (Sổ tay xử lý 20 vết bẩn ác mộng)**.
+- **Quy ước ký hiệu an toàn xuyên suốt cẩm nang:**
+  - `✅ An toàn`: Dùng được theo đúng nồng độ, nhiệt độ và thời gian khuyến nghị.
+  - `⚠️ Cẩn trọng`: Chỉ dùng pha loãng, thời gian ngắn, bắt buộc test gấu áo 30 giây và xả trung hòa kỹ.
+  - `❌ CẤM TUYỆT ĐỐI`: Nguy cơ phá hủy cấu trúc sợi, loang màu nặng, khóa vết bẩn vĩnh viễn hoặc sinh khí độc.
 
 ---
 
-## CHƯƠNG 2: GIẢI MÃ 7 NHÓM HÓA CHẤT TẨY TRONG TIỆM GIẶT LÀ
+# Trích nguồn
 
-Thay vì nhớ tên thương mại hàng chục chai lọ, chủ tiệm chỉ cần phân loại hóa chất vào đúng **7 nhóm bản chất** sau:
+Kiến thức trong cẩm nang được tổng hợp, đối chiếu từ các tiêu chuẩn dệt may quốc tế, cơ quan an toàn hóa chất và các công trình nghiên cứu bình duyệt (peer-reviewed):
 
-### 1. Tẩy Clo — Javen (*Sodium Hypochlorite*, pH 11–13)
-- **Cơ chế:** Oxy hóa cực mạnh bằng Clo hoạt tính, phá vỡ liên kết màu của vết bẩn và diệt khuẩn/mốc nhanh.
-- **Mạnh nhất với:** Mốc đen nặng, ố vàng lâu năm trên **vải 100% Cotton/Linen trắng trơn**.
-- **Rủi ro lớn:** Phá màu tất cả vải màu, ăn mòn Protein (Len/Lụa/Lông vũ), làm mục Spandex, làm **vàng vĩnh viễn** vết rỉ sắt & vết kem chống nắng.
+### Hiệp hội ngành & Tiêu chuẩn quốc tế
+- **ISO 3758** (*Textiles — Care labelling code using symbols*) và hệ thống nhãn chăm sóc vải **GINETEX**: Quy chuẩn quốc tế về ký hiệu giặt, tẩy Clo, tẩy Oxy, sấy và là ủi.
+- **AATCC** (*Association of Textile, Apparel & Materials Professionals*): Các phương pháp thử nghiệm tiêu chuẩn gồm **AATCC TM 92** (đo lượng Clo tồn dư gây tự hủy cotton), **AATCC TM 130** (đánh giá xả vết dầu mỡ trên vải tổng hợp & vải pha), **AATCC TM 215** (đánh giá xử lý vết bẩn gia dụng).
+- **DLI** (*Drycleaning & Laundry Institute*): Tài liệu đào tạo kỹ thuật tẩy điểm chuyên nghiệp, phân loại vết bẩn và quy trình kiểm tra độ bền màu.
+- **Outdoor Industry Association (OIA)**: Tài liệu kỹ thuật về lớp phủ chống thấm DWR trên vải Nylon/Polyester và tác động của chất hoạt động bề mặt lên đồ kỹ thuật ngoài trời.
 
-### 2. Tẩy Oxy (*Sodium Percarbonate* dạng bột / *Hydrogen Peroxide* dạng lỏng, pH 9–10.5 hoặc axit nhẹ 4–5 với $H_2O_2$)
-- **Cơ chế:** Giải phóng Oxy nguyên tử ($O$) giúp tách vết bẩn hữu cơ nhẹ nhàng hơn Clo rất nhiều, **không phá màu** trên đa số vải màu bền.
-- **Mạnh nhất với:** Ố vàng cổ áo, vết cà phê/trà/trái cây, mốc nhẹ trên **đồ màu lẫn đồ trắng**, làm sáng đều ga gối khách sạn.
-- **Mẹo kích hoạt:** Bột tẩy Oxy (*Sodium Percarbonate*) **hầu như không chạy trong nước lạnh < 25°C**. Cần hòa tan bằng **nước ấm 45–60°C** (với Cotton/Poly) để giải phóng tối đa Oxy.
+### Cơ quan nhà nước & An toàn hóa chất
+- **CDC** (*Centers for Disease Control and Prevention — Hoa Kỳ*): Khuyến cáo an toàn pha loãng, thông gió, bảo hộ lao động (PPE) và cấm trộn hóa chất tẩy rửa.
+- **OSHA** (*Occupational Safety and Health Administration*) & **ATSDR** (*Agency for Toxic Substances and Disease Registry*): Đánh giá độc tính và quy trình sơ cứu đối với khí Clo ($\text{Cl}_2$), Chloramine ($\text{NH}_2\text{Cl}$), Chloroform ($\text{CHCl}_3$) và axit Peracetic.
+- **Washington State Department of Health** & **New Jersey Department of Health**: Tờ thông tin an toàn hóa chất (Hazardous Substance Fact Sheets) cho Sodium Hypochlorite và Oxalic Acid.
 
-### 3. Nhóm Axit (*Axit Oxalic, Axit Citric, Axit Fluohydric pha loãng*, pH 1–4)
-- **Cơ chế:** Hòa tan oxit kim loại và cặn khoáng bám trên sợi vải.
-- **Mạnh nhất với:** **Vết rỉ sắt**, vết ố phèn nước giếng khoan, vết ố vàng do lăn khử mùi (muối nhôm), vết mực tím/xanh nhất định.
-- **Lưu ý sống còn:** Tẩy rỉ sắt xong **bắt buộc phải xả thật nhiều nước sạch và trung hòa lại** (giặt lại với nước giặt kiềm nhẹ) vì axit đọng lại trên Cotton sẽ ăn mục vải thành lỗ sau khi sấy nóng.
+### Nghiên cứu học thuật & Tạp chí khoa học bình duyệt
+- **NIH / PubMed Central** & **MDPI (Polymers / Fibers / Materials)**: Các nghiên cứu về cơ chế cắt mạch cellulose tạo oxycellulose của $\text{NaOCl}$; tối ưu hóa hệ tẩy trắng nhiệt độ thấp Sodium Percarbonate + TAED; cơ chế thủy phân keratin/fibroin của enzyme Protease (nhóm nghiên cứu Đại học Công nghệ Graz & Đại học De Montfort).
+- **ResearchGate / SSRG International Journal of Polymer and Textile Engineering**: Nghiên cứu thực nghiệm so sánh mức độ suy giảm độ bền kéo (tensile strength) giữa tẩy Clo và tẩy Oxy trên sợi Cotton, Len, Lụa và Spandex.
+- **University of Illinois Extension (*Stain Solutions*)** & **University of Georgia (UGA) Extension**: Cơ sở dữ liệu khoa học về xử lý vết bẩn theo từng nhóm sợi vải, phản ứng hóa học giữa Clo và sắt/rỉ sắt, cùng nguyên tắc không dùng nhiệt cao lên vết bẩn gốc Protein.
 
-### 4. Nhóm Kiềm mạnh & Chất bóc dầu mỡ (*Sodium Carbonate / Soda Ash, NaOH loãng, Surfactant bóc mỡ*, pH 10–13)
-- **Cơ chế:** Xà phòng hóa chất béo (biến dầu mỡ không tan thành dạng hòa tan được trong nước).
-- **Mạnh nhất với:** Dầu mỡ nhà bếp, mỡ động vật, vết đen cổ áo/tay áo trên đồ Cotton & Poly-Cotton, bóc dầu nhớt nhẹ.
-- **Rủi ro:** Không dùng cho Len, Lụa, Lông vũ (kiềm làm trương nở & phá hủy sợi Protein).
-
-### 5. Nhóm Enzyme sinh học (pH tối ưu 7–9, nhiệt tối ưu 30–45°C)
-- **Cơ chế:** "Kéo sinh học" cắt nhỏ từng loại vết bẩn chuyên biệt:
-  - *Protease:* cắt vết **Protein** (máu, sữa, trứng, mồ hôi, nước tiểu).
-  - *Lipase:* cắt vết **dầu mỡ, son phấn, bã nhờn**.
-  - *Amylase:* cắt vết **tinh bột, cháo, nước sốt**.
-  - *Cellulase:* làm mịn xơ bông trên Cotton.
-- **Lưu ý sống còn:** Enzyme là protein sống — gặp **nước nóng > 60°C** hoặc **Clo (Javen)** là **chết ngay lập tức**. Đặc biệt, **không dùng nước giặt chứa Protease cho Len, Lụa, Lông vũ** (vì nó ăn luôn cả sợi vải!).
-
-### 6. Dung môi hữu cơ (*Cồn 70–90°, Isopropanol, Acetone, Dầu thông, Dung môi tẩy keo/mực*)
-- **Cơ chế:** Hòa tan các chất không tan trong nước (nhựa, mực dầu, keo dán, sáp, sơn móng tay).
-- **Mạnh nhất với:** Mực bút bi, nhựa cây, keo dán, kẹo cao su, vết sơn dầu mới.
-- **Rủi ro:** Acetone làm **tan chảy vải Acetate, Triacetate** và bong lớp in decal/nhựa ép nhiệt trên áo thun. Luôn chấm bằng tăm bông từ ngoài vào trong, lót khăn giấy thấm bên dưới.
-
-### 7. Chất khử (*Sodium Hydrosulfite / Tẩy loang màu*, pH 7–9)
-- **Cơ chế:** Ngược lại với tẩy Oxy/Clo (oxy hóa), chất khử phá vỡ các nhóm mang màu tự do bị lem từ áo khác sang.
-- **Mạnh nhất với:** Cứu áo trắng hoặc áo sáng màu bị **loang màu** do giặt chung với quần áo phai màu.
-- **Lưu ý:** Có mùi lưu huỳnh hắc, cần thao tác nơi thoáng khí và tránh để dính lên họa tiết in màu trên chính chiếc áo đó.
+### Bản đồ nguồn theo chương
+- **Chương 1 & Chương 2:** ISO 3758, GINETEX, DLI, OIA, MDPI.
+- **Chương 3 & Chương 4:** AATCC (TM 92, TM 130, TM 215), NIH/PubMed, MDPI, Graz University of Technology, ResearchGate.
+- **Chương 5:** CDC, OSHA, ATSDR, WA/NJ Dept. of Health, UGA Extension.
+- **Chương 6, Chương 7 & Chương 8:** DLI, University of Illinois *Stain Solutions*, UGA Extension, quy trình thực chiến tại tiệm giặt dân sinh Việt Nam.
 
 ---
 
-## CHƯƠNG 3: MA TRẬN TƯƠNG TÁC VẢI × HÓA CHẤT TẨY (BẢNG TRA TẠI QUẦY)
+# CHƯƠNG 1: TƯ DUY GỐC VỀ VẢI & TẨY ĐIỂM — VÌ SAO 90% CA ĐỀN ĐỒ ĐẾN TỪ "ĐOÁN MÒ"?
 
-Ký hiệu:
-- **✅ An toàn:** Dùng được theo đúng nồng độ & nhiệt độ khuyến nghị.
-- **⚠️ Cẩn trọng:** Chỉ dùng pha loãng, thời gian ngắn, bắt buộc test gấu áo trước & xả kỹ.
-- **❌ CẤM:** Nguy cơ hỏng vải, mục sợi, chảy nhựa hoặc ố vĩnh viễn.
+## 1.1. Tẩy điểm không phải là "dùng thuốc mạnh nhất cho nhanh sạch"
 
-| Loại vải | 1. Tẩy Clo (Javen) | 2. Tẩy Oxy (Percarbonate / $H_2O_2$) | 3. Axit / Tẩy rỉ sắt | 4. Kiềm mạnh / Bóc mỡ | 5. Enzyme (Protease) | 6. Dung môi (Cồn / Acetone) | 7. Chất khử (Tẩy loang) |
-| --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **Cotton trắng** | ⚠️ *(pha loãng, <15p)* | ✅ | ⚠️ *(xả trung hòa kỹ)* | ✅ | ✅ | ✅ *(tránh hình in)* | ✅ |
-| **Cotton màu** | ❌ *(bạc/loang màu)* | ✅ *(test màu)* | ⚠️ *(test màu)* | ⚠️ *(dễ phai)* | ✅ | ⚠️ *(dễ loang màu)* | ❌ *(mất màu gốc)* |
-| **Linen / Đũi** | ❌ *(giòn, bạc thớ)* | ✅ *(nước <40°C)* | ⚠️ *(xả kỹ)* | ⚠️ | ✅ | ⚠️ | ⚠️ |
-| **Polyester / Poly-Cotton** | ❌ *(ngả vàng xỉn)* | ✅ | ✅ *(chịu axit tốt)* | ✅ *(rất hiệu quả)* | ✅ | ⚠️ *(cấm Acetone trên màng phủ)* | ✅ *(trên đồ trắng)* |
-| **Nylon / Áo gió chống thấm** | ❌ *(bong lớp tráng)* | ⚠️ *(dạng lỏng dịu)* | ⚠️ | ❌ *(hỏng lớp DWR)* | ✅ *(không xả)* | ❌ *(bong keo/phủ)* | ❌ |
-| **Spandex / Đồ thể thao** | ❌ *(mục đứt chun)* | ✅ *(nước <40°C)* | ⚠️ | ⚠️ | ✅ | ❌ | ❌ |
-| **Lông vũ tự nhiên** | ❌ *(hủy lông)* | ⚠️ *(chỉ chấm điểm ngoài vỏ)* | ❌ | ❌ *(mất dầu lông)* | ❌ *(ăn protein lông)* | ❌ | ❌ |
-| **Len / Cashmere** | ❌ *(tan & vàng sợi)* | ❌ *(trừ $H_2O_2$ rất loãng)* | ⚠️ *(axit yếu)* | ❌ *(co rút nỉ hóa)* | ❌ *(ăn sợi len)* | ⚠️ *(chấm điểm)* | ⚠️ *(chuyên dụng)* |
-| **Lụa tơ tằm** | ❌ *(tan sợi ngay)* | ❌ | ⚠️ *(axit rất yếu)* | ❌ *(mất bóng, mục)* | ❌ *(ăn sợi lụa)* | ❌ *(loang quầng)* | ❌ |
-| **Rayon / Viscose / Tencel** | ❌ *(mục nhanh)* | ⚠️ *(ngâm ngắn, không vò)* | ❌ *(yếu sợi)* | ❌ | ✅ *(nhẹ tay)* | ⚠️ | ❌ |
+Một sai lầm rất phổ biến ở các tiệm giặt mới mở — hoặc khi nhân viên bị áp lực giao đồ nhanh trong mùa đông cao điểm — là tư duy **"thuốc mạnh thì vết nào cũng ra"**. Khi thấy một chiếc áo trắng có vết ố vàng hoặc lấm chấm đen, phản xạ đầu tiên của nhiều người là pha ngay chậu nước tẩy Clo (Javen) ngâm vào, hoặc đổ trực tiếp chất tẩy đa năng lên rồi lấy bàn chải cứng chà mạnh.
 
----
+Nếu gặp đúng chiếc áo 100% Cotton trắng trơn dính mốc nhẹ, cách làm "đoán mò" này có thể may mắn trôi qua. Nhưng trong giỏ đồ thực tế của tiệm giặt dân sinh ngày nay, **hơn 70% quần áo là vải pha hoặc có xử lý bề mặt đặc biệt**:
+- Chiếc áo sơ mi trắng nhìn giống Cotton nhưng thực chất là **65% Polyester + 35% Cotton** → ngâm Javen sẽ ngả sang màu vàng xỉn không thể trắng lại.
+- Chiếc quần trắng co giãn có **97% Cotton + 3% Spandex** → chỉ 1 lần ngâm Javen là 3% sợi chun bên trong bị giòn đứt, chiếc quần chảy nhão mất phom hoàn toàn.
+- Vết vàng trên áo trắng tưởng là mốc nhưng thực chất là **rỉ sắt từ móc phơi hoặc phèn nước giếng** → chấm Javen vào lập tức biến thành vết cam nâu cứng đầu vĩnh viễn.
 
-## CHƯƠNG 4: 6 PHẢN ỨNG HÓA HỌC NGUY HIỂM KHI PHA TRỘN (CẤM TUYỆT ĐỐI)
+Tẩy điểm chuyên nghiệp là bài toán **3 biến số phải khớp nhau cùng lúc**:
 
-Nhiều nhân viên tiệm giặt có thói quen "tẩy 1 thứ chưa ra thì đổ thêm thứ nữa vào cho mạnh". Dưới đây là **6 cặp kỵ nhau tuyệt đối không được pha chung hoặc đổ nối tiếp khi chưa xả sạch nước**:
+$$\text{Xử lý an toàn & sạch} = \text{Hiểu họ sợi vải} + \text{Nhận diện đúng gốc vết bẩn} + \text{Chọn đúng nhóm hóa chất & nhiệt độ}$$
 
-1. **Javen (Clo) + Axit (Tẩy rỉ sắt / Giấm / Chanh / Tẩy bồn cầu):**
-   - *Phản ứng:* Giải phóng **khí Clo ($Cl_2$) màu vàng lục cực độc**.
-   - *Hậu quả:* Gây ho sặc sụa, bỏng niêm mạc mắt, tổn thương phổi cấp tính nếu ở phòng kín.
-2. **Javen (Clo) + Amoniac (hoặc đồ dính nhiều nước tiểu chưa xả sơ):**
-   - *Phản ứng:* Tạo **khí Chloramine ($NH_2Cl$)** gây cay mắt, khó thở, chóng mặt.
-3. **Javen (Clo) + Cồn (Ethanol / Cồn tẩy mực):**
-   - *Phản ứng:* Sinh ra **Chloroform** gây choáng, buồn nôn, tổn hại gan thận.
-4. **Tẩy Clo (Javen) + Tẩy Oxy ($H_2O_2$ / Bột tẩy Oxy):**
-   - *Phản ứng:* Phản ứng tỏa nhiệt sủi bọt dữ dội, **hai chất tự triệt tiêu nhau thành nước và muối** → mất sạch tác dụng tẩy, lại dễ làm cháy màu vải.
-5. **Javen (Clo) + Vết Rỉ Sắt (hoặc nước giếng khoan nhiễm phèn sắt):**
-   - *Phản ứng:* Clo oxy hóa sắt thành **oxit sắt bền vững (màu vàng nâu cam)** khóa chặt vào thớ vải → vết rỉ sắt từ chỗ dễ tẩy bằng axit trở thành **vết ố vĩnh viễn không bao giờ ra được nữa**.
-6. **Enzyme + Nước sôi (> 60°C) hoặc Javen:**
-   - *Phản ứng:* Nhiệt cao và Clo làm biến tính (chết) hoàn toàn phân tử Enzyme → vừa tốn hóa chất đắt tiền vừa không sạch vết máu/mồ hôi.
-
-> **Nguyên tắc an toàn bắt buộc khi đổi hóa chất:** Đã chấm nhóm hóa chất A mà chưa ra → **xả sạch bằng nước lã ít nhất 2 lần**, vắt ráo rồi mới được chấm nhóm hóa chất B.
+Chỉ cần sai **1 trong 3 biến số**, bạn sẽ rơi vào một trong hai cái bẫy tốn tiền nhất của nghề:
+1. **Bẫy không sạch (lãng phí hóa chất & thời gian):** Ví dụ dùng tẩy Oxy pha nước lạnh 18°C mùa đông để tẩy vết trà, hoặc dùng nước giặt có Enzyme ngâm trong nước sôi 70°C làm chết sạch Enzyme.
+2. **Bẫy hỏng đồ (đền tiền & mất khách):** Ví dụ dùng kiềm mạnh/Enzyme Protease giặt áo lông vũ, dùng Acetone chấm lên áo thun có hình in decal, hoặc để axit tẩy rỉ sắt đọng lại trên sợi Cotton rồi cho vào máy sấy nóng.
 
 ---
 
-## CHƯƠNG 5: SỔ TAY XỬ LÝ 12 VẾT BẨN "ÁC MỘNG" TẠI TIỆM GIẶT
+## 1.2. Giải phẫu 4 họ sợi gốc: Nắm 4 họ này là tránh được 80% rủi ro
 
-| STT | Vết bẩn | Nhóm hóa chất chọn | Quy trình chuẩn tại quầy | Tuyệt đối tránh |
+Dù thị trường thời trang đặt ra hàng trăm tên gọi mỹ miều (vải tuyết mưa, vải đũi xước, vải lụa Latin, vải thun lạnh, vải gió trượt nước, vải nỉ da cá...), dưới góc độ hóa học dệt may, **mọi loại vải trên đời đều thuộc về đúng 4 họ sợi gốc**. Chỉ cần biết món đồ thuộc họ nào, bạn lập tức biết nó chịu được gì và sợ nhất cái gì:
+
+| Họ sợi gốc | Đại diện phổ biến tại tiệm | Bản chất phân tử (hiểu nôm na) | Độ bền với Kiềm (pH > 9) | Độ bền với Axit (pH < 4) | Độ bền với Tẩy Clo (Javen) |
+| --- | --- | --- | --- | --- | --- |
+| **1. Sợi thực vật (Cellulose)** | Cotton, Linen (đũi), Jean/Denim, Canvas, Gai dầu | Chuỗi đường thực vật bện chặt như thân cây bông | **Tốt** (chịu được nước giặt kiềm, kiềm bóc mỡ) | **Kém** (axit mạnh ăn mục giòn sợi nếu không xả kỹ) | **Có điều kiện** (chỉ đồ trắng, pha loãng, <15 phút) |
+| **2. Sợi động vật (Protein)** | Len (Wool), Cashmere, Lụa tơ tằm (Silk), Lông vũ (Down) | Cấu trúc đạm giống hệt **tóc và móng tay người** | **Rất kém** (kiềm làm trương nở, xơ, co rút, mất dầu) | **Khá** (chịu axit nhẹ pH 4–6 tốt hơn kiềm) | **CẤM TUYỆT ĐỐI** (Clo hòa tan & vàng cháy sợi ngay) |
+| **3. Sợi tổng hợp (Nhựa/Dầu mỏ)** | Polyester, Nylon, Spandex (Elastane), Acrylic | Sợi nhựa kéo mảnh từ hóa dầu — ít thấm nước, bám dầu mỡ mạnh | **Trung bình–Tốt** (trừ lớp phủ chống thấm DWR trên Nylon) | **Tốt** (Polyester chịu axit tẩy rỉ sắt tốt hơn Cotton) | **Kém đến Cấm** (làm vàng Polyester, mục đứt Spandex, bong tráng Nylon) |
+| **4. Sợi bán tổng hợp (Cellulose tái sinh)** | Rayon, Viscose, Modal, Tencel (Lyocell), Acetate | Bột gỗ/tre hòa tan bằng hóa chất rồi kéo lại thành sợi mịn | **Kém** (mất 40–50% độ bền khi ướt, dễ giãn rách) | **Kém** | **CẤM** (mục nhanh & loang màu mạnh) |
+
+### Mẹo ghi nhớ nhanh cho nhân viên đứng máy
+Hãy nhớ phép so sánh cực kỳ trực quan này:
+- **Sợi động vật (Len, Lụa, Lông vũ) = Tóc của chính bạn.** Hãy tự hỏi: *Bạn có dám gội đầu bằng nước Javen, nước rửa chén kiềm mạnh, hay nhúng tóc vào nước sôi 70°C rồi vò mạnh không?* Nếu tóc bạn sẽ xơ xác, đứt rụng thế nào thì áo len, áo lụa, áo lông vũ của khách cũng hỏng y hệt như vậy!
+- **Sợi tổng hợp (Polyester, Nylon, Spandex) = Túi nhựa và dây chun.** Nhựa không sợ nước, không dễ bị axit nhẹ ăn mòn, nhưng **rất bám dầu mỡ** (như hộp nhựa dính mỡ thức ăn khó rửa sạch) và **cực kỳ sợ nhiệt độ cao + dung môi mạnh** (như dây chun để gần lửa hoặc ngâm Javen sẽ giòn đứt ngay).
+- **Sợi thực vật (Cotton, Linen) = Giấy dày bện sợi.** Chịu kiềm và chịu nóng tốt, thấm hút mạnh, nhưng **ngâm axit lâu sẽ mủn rách như giấy gặp nước chanh đặc**, và ngâm Javen quá lâu sẽ mỏng dần rồi tự rách.
+
+---
+
+## 1.3. Vòng tròn Sinner mở rộng cho bàn tẩy điểm
+
+Ở *Cẩm nang Nước Giặt*, bạn đã biết **Vòng tròn Sinner** gồm 4 yếu tố cộng hưởng: **Hóa chất — Nhiệt độ — Tác động cơ học — Thời gian**. Khi sang bàn tẩy điểm, nguyên lý này vẫn đúng nhưng **tỷ lệ an toàn thay đổi hoàn toàn**:
+
+1. **Hóa chất (Chemical) là yếu tố chủ lực:** Chọn đúng nhóm hóa chất khớp với gốc vết bẩn giúp vết bẩn tự nhả ra mà **không cần chà xát mạnh**.
+2. **Thời gian (Time — "ủ thuốc") thay thế cho sức chà:** Nhiều nhân viên mới chấm thuốc xong là lấy bàn chải chà ngay lập tức. Kết quả là vết bẩn chưa kịp tan mà bề mặt vải đã bị sờn lông, bạc trắng một mảng tròn (đặc biệt trên vải Linen, Cotton đen, Jean tối màu). Đúng kỹ thuật là **chấm đủ ẩm → để yên 5–15 phút cho hóa chất làm việc → thấm (blot) nhẹ nhàng**.
+3. **Tác động cơ học (Mechanical) phải giảm xuống mức thấp nhất:** Trên bàn tẩy điểm, lực chà mạnh là kẻ thù số 1 của màu nhuộm và sợi mảnh (Rayon, Lụa, Len). Chỉ dùng **bàn chải lông siêu mềm gõ nhẹ (tamping)** hoặc **khăn trắng sạch thấm ngược**, không bao giờ cọ qua cọ lại theo hình tròn.
+4. **Nhiệt độ (Temperature) là con dao hai lưỡi:**
+   - Nhiệt ấm (45–60°C) là "công tắc bật" bắt buộc cho **Tẩy Oxy dạng bột (Sodium Percarbonate)** và **bóc dầu mỡ nặng trên Cotton**.
+   - Ngược lại, nhiệt nóng (>40°C) là **"công tắc khóa chết"** đối với **vết bẩn gốc Protein** (máu, sữa, trứng, dịch cơ thể) — làm đông cứng protein vào sợi vải như luộc lòng trắng trứng, không bao giờ tẩy ra hoàn toàn được nữa!
+
+---
+
+## 1.4. Quy tắc vàng 30 giây trước khi chấm bất kỳ giọt tẩy nào
+
+Trước khi xử lý bất kỳ vết bẩn khó nào, người đứng bàn tẩy bắt buộc đi qua **3 bước kiểm tra trong 30 giây**:
+
+### Bước 1: Đọc tem mác (Care Label) — Nhận diện thành phần & ký hiệu tẩy (ISO 3758 / GINETEX)
+Đừng chỉ nhìn mắt thường. Một chiếc áo màu trắng có thể ghi `95% Cotton, 5% Elastane` — chỉ 5% Elastane (Spandex) thôi cũng đủ để **cấm tuyệt đối Javen**.
+
+Hãy thuộc lòng **3 ký hiệu hình Tam Giác (nhóm Tẩy)** theo chuẩn quốc tế **ISO 3758**:
+- **Tam giác trắng rỗng ($\triangle$):** Cho phép tẩy bằng cả tẩy Clo (pha loãng đúng chuẩn) lẫn tẩy Oxy.
+- **Tam giác có 2 đường chéo song song bên trong:** **CHỈ ĐƯỢC TẨY OXY (Non-chlorine bleach)** — tuyệt đối không dùng Javen/Clo. Đây là ký hiệu phổ biến nhất trên quần áo hiện đại.
+- **Tam giác có dấu gạch chéo lớn (X):** **CẤM MỌI LOẠI TẨY** (kể cả tẩy Oxy mạnh). Chỉ được làm sạch bằng nước giặt trung tính hoặc dung môi chuyên dụng rất dịu sau khi test màu.
+
+> **Lưu ý thực tế:** Nếu quần áo bị cắt mất tem mác, hãy kiểm tra nhanh bằng cảm giác tay (độ co giãn mạnh → có Spandex; mượt bóng mát lạnh dễ nhăn → Lụa/Viscose; sợi xù nhẹ ấm tay → Len/Acrylic; trơn sột soạt mặt ngoài → Nylon chống thấm) và luôn **mặc định xử lý ở mức an toàn thấp nhất** (ưu tiên tẩy Oxy dịu hoặc Enzyme không Protease, cấm Javen).
+
+### Bước 2: Phân loại vết bẩn vào 1 trong 5 nhóm gốc
+Nhìn vết bẩn và hỏi khách (nếu có thể): *Vết này dính lâu chưa? Ở nhà khách đã thử chấm thuốc gì hay giặt sấy qua chưa?*
+- **Gốc Protein:** Máu, sữa, mồ hôi, trứng, nước tiểu, kem sữa → *Nước lạnh + Enzyme Protease (trừ len/lụa/lông vũ) + Oxy lỏng dịu.*
+- **Gốc Dầu mỡ:** Dầu ăn, mỡ thịt, cổ áo nhờn, son môi, kem nền, dầu nhớt → *Chất bóc mỡ/Surfactant lúc vải khô + Enzyme Lipase + Nước ấm (nếu vải chịu được).*
+- **Gốc Sắc tố / Tannin:** Cà phê, trà, rượu vang, nước trái cây, mốc đen, nghệ, nhựa cây → *Tẩy Oxy ấm (đồ màu & trắng) hoặc Clo pha loãng (chỉ Cotton trắng).*
+- **Gốc Khoáng / Kim loại:** Rỉ sắt, nước phèn, ố vàng muối nhôm lăn khử mùi → *Nhóm Axit (Axit Oxalic / Citric / Tẩy rỉ sắt) → Xả trung hòa ngay.*
+- **Gốc Nhựa / Mực / Keo:** Mực bút bi, sơn dầu, keo dán, kẹo cao su → *Dung môi hữu cơ (Cồn, dầu thông, dung môi tẩy mực) + Lót khăn giấy thấm bên dưới.*
+
+### Bước 3: Test bền màu & bền sợi 30 giây (Colorfastness Test)
+Chấm 1 giọt nhỏ dung dịch tẩy định dùng lên **mặt trong gấu áo, lai quần hoặc đường may kín**. Đợi 30–60 giây rồi ép chặt một miếng khăn giấy trắng hoặc tăm bông trắng lên:
+- Nếu khăn giấy dính màu của vải → **Vải không bền màu với hóa chất đó**, dừng ngay lập tức!
+- Nếu chỗ chấm bị biến màu (ví dụ vải đen ngả đỏ/tím, vải trắng ngả vàng, vải bóng bị mờ xỉn) → **Hóa chất phản ứng với thuốc nhuộm hoặc lớp phủ**, tuyệt đối không chấm lên mặt chính.
+- Nếu vải bị co rúm, nhớt tay hoặc bở sợi → **Sai nhóm hóa chất cho họ sợi đó**, xả ngay dưới vòi nước lạnh.
+
+---
+
+## Ghi nhớ cho chủ tiệm — Chương 1
+- **90% ca đền đồ** đến từ việc dùng hóa chất theo cảm tính mà không đối chiếu họ sợi vải và gốc vết bẩn.
+- Chỉ cần nhớ **4 họ sợi gốc** (Thực vật · Động vật · Tổng hợp · Bán tổng hợp) là bạn tránh được phần lớn tai nạn nghề nghiệp.
+- **Không bao giờ sấy nóng** một món đồ khi chưa kiểm tra chắc chắn vết bẩn đã sạch hoàn toàn — nhiệt máy sấy (60–70°C) là "lò khóa vết bẩn" vĩnh viễn.
+- **Test 30 giây ở gấu áo** chỉ tốn nửa phút nhưng có thể cứu bạn khỏi hóa đơn đền đồ 1–3 triệu đồng.
+
+---
+
+# CHƯƠNG 2: BẢN ĐỒ CHUYÊN SÂU 12 LOẠI VẢI PHỔ BIẾN NHẤT TẠI TIỆM GIẶT DÂN SINH
+
+Trong chương này, chúng ta mổ xẻ chi tiết **12 loại vải bạn gặp mỗi ngày tại quầy tiếp nhận**, đi sâu vào cấu trúc sợi, đặc tính bám bẩn, giới hạn nhiệt độ – pH và "tử huyệt" dễ hỏng nhất của từng loại.
+
+---
+
+## 2.1. Cotton (100% Bông tự nhiên)
+- **Họ sợi:** Thực vật (Cellulose).
+- **Nhận diện tại quầy:** Mềm, thoáng, dễ nhăn khi vò nhẹ trong tay, thấm nước rất nhanh. Phổ biến ở áo thun, sơ mi, khăn tắm, chăn ga gia đình và ga gối khách sạn.
+- **Giới hạn an toàn:**
+  - *pH chịu được:* 5 – 11 (chịu kiềm tốt, kỵ axit mạnh lưu lại trên vải).
+  - *Nhiệt độ nước tối đa:* 60°C (đồ trắng), 30–40°C (đồ màu để tránh phai và co).
+  - *Nhiệt độ sấy:* Trung bình – Cao (55–65°C), nhưng Cotton chưa xử lý chống co sẽ co rút 3–5% nếu sấy quá nóng.
+- **Đặc tính bám bẩn:** Thấm hút sâu các vết bẩn tan trong nước (mồ hôi, cà phê, trà, máu, nấm mốc mùa nồm).
+- **Tử huyệt hay làm hỏng đồ:**
+  1. **Mục sợi do Clo (Oxycellulose):** Ngâm Javen đậm đặc hoặc ngâm lâu > 15–20 phút làm đứt chuỗi cellulose. Lúc mới giặt xong nhìn vẫn trắng, nhưng chỉ sau 2–3 lần giặt vải mỏng hẳn đi và rách toạc theo đường thẳng.
+  2. **Thủng lỗ sau tẩy rỉ sắt:** Dùng axit tẩy rỉ sắt xong chỉ vò qua loa rồi cho sấy nóng → axit cô đặc lại dưới nhiệt cao, ăn thủng đúng một lỗ tròn tại vị trí vết rỉ.
+  3. **Bạc màu cục bộ:** Chà mạnh bằng bàn chải cứng trên áo thun Cotton màu đen/xanh navy làm xù lớp lông tơ cellulose, nhìn như bị bạc trắng dù thuốc nhuộm chưa hề phai.
+
+## 2.2. Linen (Vải lanh / Vải đũi)
+- **Họ sợi:** Thực vật (Cellulose từ thân cây lanh — thớ sợi dài, cứng và rỗng hơn Cotton).
+- **Nhận diện tại quầy:** Bề mặt có các gân sợi thô tự nhiên, sờ mát tay, cực kỳ dễ nhăn thành nếp sắc.
+- **Giới hạn an toàn:**
+  - *pH chịu được:* 6 – 9.5.
+  - *Nhiệt độ nước tối đa:* 30–40°C.
+  - *Nhiệt độ sấy:* Thấp (≤ 45°C) hoặc phơi gió tự nhiên (sấy nóng làm gãy nếp sợi, rất khó là phẳng lại).
+- **Tử huyệt hay làm hỏng đồ:**
+  1. **Vệt bạc trắng theo nếp gấp (Chafing):** Vải đũi nhuộm màu (đặc biệt màu be đậm, xanh rêu, đen) rất dễ bị bạc màu đúng dọc các đường nếp vắt hoặc chỗ dùng bàn chải chà tẩy điểm.
+  2. **Giòn sợi khi gặp Clo:** Tẩy Clo làm sợi lanh mất độ đanh tự nhiên, trở nên khô ráp và dễ tước chỉ ở các đường may.
+  3. **Xử lý an toàn:** Chỉ dùng tẩy Oxy dịu pha nước ấm ≤ 40°C, không vắt xoắn tốc độ cao (giới hạn ≤ 600–800 vòng/phút).
+
+## 2.3. Jean / Denim (Vải bò)
+- **Họ sợi:** Thực vật (Cotton dệt chéo dày), hiện đại thường pha thêm **1–3% Spandex** để co giãn.
+- **Nhận diện tại quầy:** Sợi dọc nhuộm màu chàm (Indigo) chỉ bám trên lớp vỏ ngoài sợi, lõi sợi bên trong vẫn trắng.
+- **Giới hạn an toàn:**
+  - *pH chịu được:* 6 – 9.
+  - *Nhiệt độ nước:* Lạnh ≤ 30°C (luôn lộn trái khi giặt).
+- **Tử huyệt hay làm hỏng đồ:**
+  1. **Phai loang vệt trắng:** Vì thuốc nhuộm Indigo chỉ bám mặt ngoài, bất kỳ hành động chà mạnh nào khi tẩy điểm hoặc dùng tẩy Clo/Oxy mạnh đều bóc sạch lớp màu ngoài, lộ lõi trắng lốm đốm không thể cứu.
+  2. **Nhão ống quần:** Nếu là Jean co giãn (có Spandex), ngâm nước nóng hoặc Javen sẽ làm đứt sợi chun, khiến đầu gối phồng thùng thình.
+
+## 2.4. Polyester & Vải pha Poly-Cotton (TC / CVC — chiếm ~60% đồ ở tiệm)
+- **Họ sợi:** Tổng hợp (Polyester từ nhựa PET) hoặc pha giữa Polyester và Cotton.
+- **Nhận diện tại quầy:** Ít nhăn, bền dai, nhanh khô, màu sắc rất tươi. Xuất hiện ở hầu hết áo sơ mi công sở, đồng phục, chăn ga phổ thông, rèm cửa, quần âu.
+- **Giới hạn an toàn:**
+  - *pH chịu được:* 2 – 10.5 (chịu axit tẩy rỉ sắt rất tốt!).
+  - *Nhiệt độ nước tối đa:* 40–50°C (nhiệt > 60°C dễ làm tạo nếp nhăn vĩnh viễn trên sợi nhựa).
+  - *Nhiệt độ sấy:* Trung bình (50–60°C).
+- **Đặc tính bám bẩn (Cực kỳ quan trọng):** Polyester có tính **ưa dầu, kỵ nước (Oleophilic)**. Vết dầu ăn, mỡ động vật, bã nhờn cổ áo bám chặt vào sợi nhựa như keo — nếu giặt thường không bóc mỡ trước, càng giặt nhiều lần áo trắng Polyester càng xỉn xám (hiện tượng tái bám dầu bẩn).
+- **Tử huyệt hay làm hỏng đồ:**
+  1. **Ngả vàng xỉn do Clo:** Polyester trắng nguyên chất khi gặp Javen không trắng lên mà thường phản ứng với chất tăng trắng quang học trên vải, chuyển sang màu **vàng đục hoặc xám bẩn**.
+  2. **Chín vết dầu khi sấy nóng:** Đưa đồ Poly dính dầu mỡ vào máy sấy trước khi bóc sạch mỡ sẽ khiến dầu thấm sâu vào cấu trúc nhựa polymer — không bao giờ tẩy ra hết.
+
+## 2.5. Nylon & Áo gió / Áo khoác trượt nước (DWR / Gore-Tex / Tráng PU)
+- **Họ sợi:** Tổng hợp (Polyamide — dai, nhẹ, chống mài mòn tốt), thường có lớp phủ trượt nước **DWR (Durable Water Repellent)** bên ngoài hoặc màng chống thấm PU/PTFE bên trong.
+- **Nhận diện tại quầy:** Vải trơn, nhẹ, sờ hơi sột soạt, giọt nước nhỏ lên bề mặt sẽ vo tròn lăn đi thay vì thấm ngay.
+- **Giới hạn an toàn:**
+  - *pH chịu được:* 6 – 8 (trung tính).
+  - *Nhiệt độ nước:* Lạnh ≤ 30°C.
+  - *Nhiệt độ sấy:* Rất thấp (≤ 40°C) hoặc phơi râm.
+- **Tử huyệt hay làm hỏng đồ:**
+  1. **Nước xả vải làm HỎNG hoàn toàn tính chống thấm:** Theo đánh giá kỹ thuật của *Outdoor Industry Association (OIA)*, chất hoạt động bề mặt mang điện dương trong nước xả sẽ phủ một lớp màng sáp lên sợi Nylon, che lấp hoàn toàn lớp DWR và làm bít lỗ thoáng khí → nước ngấm ướt sũng vải ngay lần đi mưa đầu tiên. **Tuyệt đối không dùng nước xả vải cho áo gió, áo khoác chống thấm, đồ thể thao kỹ thuật.**
+  2. **Bong tróc lớp tráng PU mặt trong:** Ngâm kiềm mạnh, tẩy Clo, dung môi hữu cơ hoặc vắt quá mạnh làm lớp màng nhựa chống thấm bên trong bong tróc từng mảng như da rắn.
+
+## 2.6. Spandex / Elastane / Lycra (Đồ tập Gym, Đồ bơi, Quần lót, Đồ ôm co giãn)
+- **Họ sợi:** Tổng hợp (Polyurethane đàn hồi). Hiếm khi đứng một mình mà thường pha 2–20% với Cotton, Nylon hoặc Polyester.
+- **Nhận diện tại quầy:** Kéo giãn ra và thả tay sẽ bật về hình dạng ban đầu ngay lập tức.
+- **Giới hạn an toàn:**
+  - *pH chịu được:* 6 – 9.
+  - *Nhiệt độ nước & sấy:* Lạnh ≤ 30°C; **tránh sấy nóng** (nhiệt cao làm lão hóa sợi chun).
+- **Tử huyệt hay làm hỏng đồ:**
+  1. **Tẩy Clo (Javen) là "thuốc độc tức thì":** Các nghiên cứu dệt may chứng minh Clo tấn công thẳng vào liên kết urea trong mạch polyurethane, khiến sợi Spandex vàng ố, giòn và **đứt vụn chỉ sau vài phút ngâm**. Đây là nguyên nhân số 1 khiến quần áo thể thao, áo thun ôm, đồ lót bị dão nhão hoặc nổ sợi chun trắng li ti trên bề mặt vải.
+  2. **Nước xả vải quá liều:** Làm bít khả năng thoát mồ hôi của đồ tập gym, khiến quần áo dù giặt sạch vẫn bốc mùi chua khi mặc lại.
+
+## 2.7. Lông vũ tự nhiên (Down) vs Bông hạt nhân tạo (Polyester Fill)
+- **Họ sợi:** Lông vũ tự nhiên (lông tơ ngỗng/vịt) thuộc **họ Protein (Keratin)**, có một lớp dầu tự nhiên cực mỏng bao quanh giúp chùm lông luôn tơi phồng và giữ không khí ấm. Bông hạt nhân tạo thuộc họ tổng hợp (Polyester).
+- **Nhận diện phân biệt nhanh tại quầy:**
+  - *Áo lông vũ thật:* Rất nhẹ, bóp chặt xẹp hẳn xuống rồi bung phồng lại chậm; sờ kỹ qua lớp vải đôi khi thấy vài cọng cuống lông mảnh hoặc ghi tem `Down / Feather` (ví dụ `80% Duck Down, 20% Feather`).
+  - *Áo bông nhân tạo:* Nặng hơn, bóp vào thấy cảm giác đàn hồi xốp đều, tem ghi `100% Polyester`.
+- **Giới hạn an toàn (với Lông vũ tự nhiên):**
+  - *pH bắt buộc:* **Trung tính 6.5 – 7.5** (nước giặt chuyên dụng không chứa Enzyme Protease, không chất tẩy).
+  - *Nhiệt độ nước:* Lạnh ≤ 30°C.
+  - *Sấy:* **Bắt buộc sấy nhiệt thấp (40–50°C) nhiều chu kỳ kèm 3–4 bóng sấy len/tennis** để đánh tơi chùm lông khô tận lõi.
+- **Tử huyệt hay làm hỏng đồ:**
+  1. **Giặt bằng nước giặt phổ thông nhiều kiềm & Enzyme Protease:** Rửa sạch lớp dầu tự nhiên của lông và ăn mòn cấu trúc tơ keratin → lông vón cục cứng như đá, xẹp lép mất độ phồng và bốc mùi hôi tanh của lông gia cầm.
+  2. **Phơi khô tự nhiên trong mùa nồm/đông:** Lõi lông bên trong không khô hẳn sau 24 giờ sẽ **lên men sinh mùi hôi thối** và mốc đen từ bên trong đẩy ra lớp vỏ ngoài.
+  3. **Dùng nước xả vải:** Làm bết dính các tơ lông siêu mảnh, mất khả năng giữ ấm.
+
+## 2.8. Len (Wool) & Cashmere
+- **Họ sợi:** Động vật (Protein — Keratin), bề mặt sợi có hàng nghìn **lớp vảy siêu nhỏ xếp chồng như mái ngói**.
+- **Nhận diện tại quầy:** Ấm tay, xốp, đàn hồi tốt, sờ có độ nhám nhẹ đặc trưng (Cashmere siêu mịn và nhẹ hơn).
+- **Giới hạn an toàn:**
+  - *pH bắt buộc:* **Trung tính đến hơi axit (pH 5.5 – 7.0)**, không Enzyme Protease.
+  - *Nhiệt độ nước:* Lạnh ≤ 30°C (ổn định nhiệt giữa bước giặt và bước xả — sốc nhiệt từ ấm sang lạnh cũng gây co!).
+  - *Tác động cơ học:* Tối thiểu (chế độ Wool / giặt tay nhẹ, không vắt mạnh, **phơi ngang trên mặt phẳng**, không treo móc khi ướt kẻo chảy dài vai áo).
+- **Tử huyệt hay làm hỏng đồ:**
+  1. **Hiện tượng Nỉ hóa (Felting Shrinkage):** Khi gặp đồng thời **Nước nóng + Kiềm mạnh + Lực vò/quay mạnh**, các lớp vảy trên sợi len mở ra rồi móc khóa chặt vào nhau như băng gai dính → chiếc áo len cỡ L co rúm dày cộm thành cỡ trẻ con, **không có bất kỳ hóa chất nào cứu lại được**.
+  2. **Tẩy Clo & Protease:** Làm tan sợi len, biến màu trắng thành vàng cháy và mục rữa.
+  3. **Nước xả vải thông thường:** Làm trơn trượt liên kết sợi, khiến áo len bị chảy xệ, mất phom và nhanh xù lông hơn.
+
+## 2.9. Lụa tơ tằm (Silk) & Satin cao cấp
+- **Họ sợi:** Động vật (Protein — Fibroin dạng sợi dài liên tục, bóng mượt tự nhiên).
+- **Nhận diện tại quầy:** Rất nhẹ, mát, có ánh bóng mềm kiểu ngọc trai (khác với bóng loáng gắt của Satin Polyester), khi vò nhẹ tạo tiếng sột soạt rất êm.
+- **Giới hạn an toàn:**
+  - *pH bắt buộc:* **6.0 – 7.0** (tuyệt đối không kiềm mạnh, không Protease).
+  - *Nhiệt độ nước:* Lạnh ≤ 25–30°C; **không sấy máy**, phơi râm tránh nắng trực tiếp (tia UV làm lụa trắng ngả vàng nhanh và giòn sợi).
+- **Tử huyệt hay làm hỏng đồ:**
+  1. **Quầng loang nước (Water Rings):** Chấm điểm bằng nước hoặc cồn chỉ trên một vùng nhỏ mà không làm ẩm đều xung quanh sẽ tạo ra viền loang đậm rất khó xử lý.
+  2. **Mất độ bóng & xước sợi (Chafing):** Ma sát mạnh lúc tẩy điểm làm vỡ bề mặt fibroin, tạo mảng trắng mờ vĩnh viễn trên nền lụa tối màu.
+  3. **Tẩy Clo / Kiềm mạnh:** Hòa tan sợi lụa và làm ố vàng nặng ngay lập tức.
+
+## 2.10. Rayon / Viscose / Modal / Tencel (Lyocell)
+- **Họ sợi:** Bán tổng hợp (tái sinh từ bột gỗ sồi, tre, bạch đàn). Rất hay gặp ở váy áo nữ mùa hè, áo sơ mi rủ và bộ chăn ga Tencel cao cấp.
+- **Nhận diện tại quầy:** Cực kỳ mềm mát, độ rủ cao, nặng tay hơn lụa một chút; **khi thấm nước trở nên nặng trịch và rất dễ nhăn/cứng tạm thời**.
+- **Giới hạn an toàn:**
+  - *pH chịu được:* 6.0 – 8.5.
+  - *Nhiệt độ nước:* Lạnh ≤ 30°C; chế độ nhẹ, vòng vắt thấp ≤ 600 vòng/phút; phơi râm.
+- **Tử huyệt hay làm hỏng đồ:**
+  1. **Yếu sợi khi ướt (Wet Strength Loss):** Viscose/Rayon mất tới **40–50% độ bền kéo khi ngấm nước**. Nếu vò mạnh hoặc chà bàn chải lúc tẩy điểm rất dễ làm **rách bục sợi hoặc giãn chảy phom váy/chăn**.
+  2. **Co rút & phai màu:** Giặt nước nóng hoặc sấy nóng làm chăn ga Tencel/Viscose co rút mạnh, xù lông bề mặt (hiện tượng fibrillation — tách vi sợi tạo lớp lông trắng mờ).
+
+## 2.11. Acetate / Triacetate & Vải có in Decal / Ép nhiệt / Đính đá
+- **Họ sợi:** Bán tổng hợp biến tính (Cellulose Acetate) — thường dùng làm **lớp lót bên trong áo vest, áo dạ, váy dạ hội** — và các loại áo thun thời trang có hình in nhựa Vinyl/PU.
+- **Tử huyệt hay làm hỏng đồ:**
+  1. **Acetone làm TAN CHẢY tức thì:** Nếu nhân viên dùng Acetone (nước tẩy sơn móng tay / dung môi tẩy keo) chấm lên lớp lót Acetate hoặc hình in decal ép nhiệt, bề mặt sẽ **chảy nhũn thành nhựa dẻo rồi đông cứng thủng lỗ** chỉ trong 5 giây!
+  2. **Nhiệt sấy/ủi cao:** Làm chảy dính hình in ép nhiệt (hai mặt áo dính chặt vào nhau, kéo ra là tróc sạch hình).
+
+## 2.12. Da thật / Da lộn (Suede) / Giả da (Simili / PU)
+- **Họ sợi:** Da động vật thuộc (Protein + dầu dưỡng) hoặc vải nền phủ nhựa PVC/PU.
+- **Tử huyệt hay làm hỏng đồ:**
+  1. **Giặt ngâm nước & quay máy:** Làm da thật mất dầu, khô cứng, co nứt; làm da giả PU (đặc biệt áo đã dùng 2–3 năm) **nổ bề mặt, bong tróc từng mảng lớn** ngay trong lồng giặt.
+  2. **Cồn, Acetone, Clo:** Rửa trôi lớp sơn nhuộm hoàn thiện trên da thật và làm chảy lớp nhựa trên Simili.
+  3. **Nguyên tắc tại tiệm dân sinh:** Nếu tiệm không có bộ dung dịch vệ sinh & dưỡng da chuyên dụng, **chỉ nhận lau điểm bề mặt bằng khăn ẩm + dung dịch pH trung tính**, tuyệt đối không bỏ vào máy giặt hay máy sấy.
+
+---
+
+## Ghi nhớ cho chủ tiệm — Chương 2
+- **60% đồ ở tiệm là vải pha** (Poly-Cotton, Cotton-Spandex): luôn đối xử với chiếc áo theo **thành phần yếu nhất** ghi trên tem mác (có 3% Spandex → cấm Javen; có 10% Len → giặt như đồ Len).
+- **4 loại vải CẤM NƯỚC XẢ VẢI tuyệt đối:** Áo gió chống thấm (DWR), Áo phao lông vũ, Đồ tập thể thao thấm hút nhanh, và Khăn bông cần độ thấm hút tối đa (dùng quá liều nước xả sẽ làm khăn bị trơn, lau không thấm nước).
+- **3 loại vải CẤM ENZYME PROTEASE & KIỀM MẠNH:** Len/Cashmere, Lụa tơ tằm, Lông vũ tự nhiên.
+- **1 dung môi cực kỳ nguy hiểm với lớp lót vest & hình in decal:** Acetone.
+
+
+---
+
+# CHƯƠNG 3: GIẢI MÃ 8 NHÓM HÓA CHẤT TẨY TRONG TIỆM GIẶT LÀ & THANG pH THỰC CHIẾN
+
+Trên thị trường có hàng trăm loại chai lọ mang tên "tẩy đa năng", "tẩy siêu tốc", "tẩy cổ áo", "tẩy mốc thần thánh", "tẩy dầu mỡ công nghiệp"... Nhưng nếu bóc nhãn thương mại ra và nhìn vào **hoạt chất gốc**, toàn bộ thế giới hóa chất tẩy điểm trong ngành giặt là chỉ quy về đúng **8 nhóm bản chất**.
+
+Hiểu được 8 nhóm này, bạn sẽ **không bao giờ bị mua trùng 3 chai giống hệt nhau với 3 cái tên khác nhau**, và quan trọng hơn là **biết chính xác chai nào dùng cho vết bẩn nào, ở nhiệt độ nào, và không được đụng vào loại vải nào**.
+
+---
+
+## 3.1. Thang pH (0 đến 14): Chiếc la bàn quan trọng nhất trên bàn tẩy điểm
+
+Bạn không cần nhớ định nghĩa hóa học phức tạp của pH — chỉ cần nhớ **pH là thước đo độ "chua" (Axit) hay độ "kiềm/nhớt" (Kiềm) của dung dịch**, chạy từ `0` đến `14`, trong đó `7` là trung tính (nước tinh khiết):
+
+| Vùng pH | Tính chất | Đại diện trong tiệm giặt | Tác dụng chính | Rủi ro trên vải |
 | --- | --- | --- | --- | --- |
-| 1 | **Máu tươi / Máu khô** | Enzyme Protease + Oxy lỏng ($H_2O_2$ 3%) | Ngâm **nước lạnh** 15–30p → bôi nước giặt chứa Enzyme → chấm $H_2O_2$ nếu còn vệt nâu → giặt nước lạnh. | **Nước nóng > 40°C** (làm đông cứng protein máu vĩnh viễn!). |
-| 2 | **Rỉ sắt / Phèn vàng** | Axit tẩy rỉ sắt chuyên dụng (hoặc Axit Oxalic) | Nhỏ trực tiếp lên vết ẩm → chờ 2–5 phút thấy tan màu → **xả thật kỹ nước sạch** → giặt lại bằng nước giặt để trung hòa. | **Tuyệt đối không dùng Javen/Clo** trước khi tẩy rỉ sắt. |
-| 3 | **Mốc đen mùa nồm (Đồ trắng)** | Tẩy Clo pha loãng (hoặc Tẩy Oxy nóng nếu là đồ màu) | Giặt sơ sạch bụi → ngâm nước ấm + tẩy Oxy (đồ màu) hoặc Clo pha loãng 1:30 trong 10–15p (Cotton trắng) → xả kỹ. | Ngâm Clo nguyên chất quá lâu làm mục sợi. |
-| 4 | **Dầu mỡ thức ăn / Cổ áo đen** | Chất bóc mỡ kiềm nhẹ + Enzyme Lipase | Chấm chất bóc mỡ **lúc vải đang KHÔ** → chà nhẹ bằng bàn chải lông mềm → ủ 10p → giặt nước ấm 40°C. | Cho vào máy sấy khi vết dầu chưa sạch hết (nhiệt làm vết dầu chín bám chết). |
-| 5 | **Cà phê / Trà / Rượu vang** | Tẩy Oxy (Percarbonate ấm 45–50°C) + Axit nhẹ (nếu cần) | Xả nước lạnh đẩy bớt sắc tố → ngâm dung dịch tẩy Oxy ấm 20–30p → giặt bình thường. | Dùng xà phòng cục kiềm mạnh chà trước (có thể làm vết trà/rượu chuyển màu xám khó ra). |
-| 6 | **Mực bút bi** | Dung môi hữu cơ (Cồn 90° / Dung môi tẩy mực) | Lót khăn giấy dày bên dưới vết mực → chấm cồn thấm từng ít để mực trôi xuống khăn giấy → đổi chỗ khăn giấy sạch liên tục → giặt lại với bóc mỡ. | Xoa vòng tròn lan rộng mực ra cả mảng áo; ngâm ngay vào nước làm mực loang. |
-| 7 | **Vết nghệ / Cà ri** | Chất bóc mỡ + Tẩy Oxy + Phơi nắng (UV) | Bóc lớp dầu trước bằng nước rửa chén/bóc mỡ → ngâm tẩy Oxy → phơi nắng nhẹ (tia UV tự phân hủy sắc tố Curcumin của nghệ). | Dùng kiềm mạnh chà trước (nghệ gặp kiềm chuyển sang màu đỏ gạch rất khó tẩy). |
-| 8 | **Nhựa chuối / Nhựa cây** | Dung môi hữu cơ + Tẩy Oxy ấm | Làm mềm nhựa bằng cồn/dung môi → cạo nhẹ phần nhựa dư → ngâm tẩy Oxy ấm để đánh tan vết thâm. | Giặt ngay với nước lạnh + bột giặt thường (nhựa gặp nước đóng mảng đen). |
-| 9 | **Son môi / Kem nền** | Dung môi tẩy dầu + Enzyme Lipase | Dùng dao nhựa gạt bớt lớp sáp → chấm dung môi/bóc mỡ từ mặt sau đẩy vết son ra khăn giấy → giặt ấm 40°C. | Chà xát mạnh ngay mặt trước khiến hạt màu ăn sâu vào thớ vải. |
-| 10 | **Vàng ố nách áo (Lăn khử mùi)** | Axit nhẹ (Citric/Giấm trắng) → rồi mới Tẩy Oxy | Ngâm vùng nách trong nước ấm pha Axit nhẹ 20p để tan muối nhôm cứng → xả sạch → ngâm tiếp Tẩy Oxy ấm 30p. | Dùng Javen (Clo phản ứng với muối nhôm + mồ hôi làm vết nách **vàng rực hơn**). |
-| 11 | **Áo trắng bị loang màu** | Chất khử (*Sodium Hydrosulfite*) | Pha nước ấm 50–60°C với chất khử nơi thoáng khí → nhúng áo khuấy đều 5–10p cho màu lem nhả ra → xả nhiều nước. | Dùng trên áo có nhiều họa tiết màu muốn giữ nguyên; để lâu quá làm mất màu vải gốc. |
-| 12 | **Kẹo cao su / Keo dính** | Làm lạnh cứng + Dung môi | Chườm đá lạnh cho kẹo cứng lại → cạy bỏ tối đa mảng kẹo → chấm cồn/dung môi làm tan phần dính còn sót → giặt lại. | Là/ủi nóng hoặc sấy nóng trước khi gỡ kẹo. |
+| **pH 1 – 4** | **Axit mạnh đến vừa** | Tẩy rỉ sắt (Axit Oxalic, Axit Citric đậm đặc, Axit Fluohydric pha loãng) | Hòa tan oxit kim loại (rỉ sắt, phèn), phá muối nhôm (ố vàng nách), trung hòa dư kiềm | **Ăn mục sợi Cotton/Linen** nếu không xả sạch trung hòa; làm phai một số thuốc nhuộm nhạy axit |
+| **pH 5 – 7** | **Axit nhẹ đến Trung tính** | Nước giặt đồ Len/Lụa/Lông vũ, nước xả vải (pH ~3–5), giấm pha loãng | Bảo vệ cấu trúc Protein (Len, Lụa, Lông vũ), khóa màu nhuộm, giữ mềm sợi | Rất an toàn cho vải, nhưng **khả năng bóc dầu mỡ nặng kém** |
+| **pH 8 – 10** | **Kiềm nhẹ đến vừa** | Nước giặt dân sinh thông thường, Tẩy Oxy (Sodium Percarbonate), Enzyme | Bóc dầu mỡ sinh hoạt, mồ hôi, vết bẩn hàng ngày, tẩy sáng an toàn cho đồ màu bền | Bắt đầu gây hại nhẹ nếu ngâm lâu trên **Lụa, Len, Lông vũ** |
+| **pH 11 – 13.5** | **Kiềm mạnh** | Tẩy Clo (Javen), Chất bóc dầu mỡ công nghiệp (NaOH / Soda Ash), Bột giặt kiềm nặng | Bóc dầu mỡ đóng két, tẩy mốc trắng Cotton, xà phòng hóa chất béo nặng | **Phá hủy Len/Lụa/Lông vũ**, làm phai màu vải nhuộm, làm khô ráp sợi Cotton nếu không xả kỹ |
+
+> **Mẹo thực tế tại quầy:** Mua sẵn 1 cuộn **giấy quỳ tím đo pH** (chỉ khoảng 15.000–25.000đ/cuộn bán ở hiệu thuốc hoặc sàn TMĐT). Khi nhập một chai "tẩy đa năng không rõ thành phần" từ nhà cung cấp mới, nhúng 1 mẩu giấy quỳ vào là bạn biết ngay trong 3 giây nó thuộc nhóm **Axit**, **Trung tính** hay **Kiềm mạnh** — không bao giờ phải thử liều trên áo khách!
 
 ---
 
-## CHƯƠNG 6: CHECKLIST AN TOÀN QUẦY TẨY ĐIỂM (IN DÁN TƯỜNG)
+## 3.2. Nhóm 1 — Tẩy Clo / Javen (*Sodium Hypochlorite*, $\text{NaOCl}$, pH 11–13)
 
-1. **Thang pH cần nhớ tại tiệm:**
-   - `pH 1–4` (Axit): Tẩy rỉ sắt, phèn, muối nhôm.
-   - `pH 6–7` (Trung tính): An toàn cho Len, Lụa, Lông vũ, Áo gió.
-   - `pH 8–10` (Kiềm nhẹ / Oxy): Giặt hàng ngày, tẩy Oxy an toàn màu.
-   - `pH 11–13` (Kiềm mạnh / Clo): Bóc dầu mỡ nặng, tẩy mốc Cotton trắng.
-2. **Dán nhãn rõ ràng 100% chai chiết** (Tên nhóm hóa chất + pH + cảnh báo cấm trộn). Không bao giờ chiết hóa chất vào chai nước suối.
-3. **Luôn đeo găng tay cao su nitrile & khẩu trang** khi thao tác với Axit tẩy rỉ sắt, Clo và chất khử.
-4. **Không bao giờ sấy nóng món đồ chưa kiểm tra sạch vết bẩn:** Nhiệt sấy 60–70°C là "lò khóa vết bẩn" — vết máu, dầu mỡ, mực chưa ra hết mà cho vào sấy sẽ bám vĩnh viễn.
-5. **Với đồ hiệu, đồ lụa/len/lông vũ đắt tiền bị vết bẩn phức tạp:** Báo trước rủi ro với khách và chụp ảnh hiện trạng trước khi xử lý.
+- **Cơ chế hoạt động:** Trong nước, $\text{NaOCl}$ tạo ion hypochlorite ($\text{ClO}^-$) có tính oxy hóa cực mạnh, phá vỡ liên kết hóa học của các phân tử mang màu (sắc tố nấm mốc, vết ố hữu cơ) và tiêu diệt vi khuẩn, bào tử mốc nhanh chóng.
+- **Nồng độ thường gặp:** Javen gia dụng thường chứa 3–5% Clo hoạt tính; Javen công nghiệp can 30kg có thể lên tới 8–12% (cực kỳ nguy hiểm nếu nhân viên quên pha loãng!).
+- **Nhiệt độ tối ưu:** **Nước lạnh đến mát (20–35°C).** Không cần đun nóng — nước nóng > 50°C làm Clo phân hủy nhanh, bốc hơi mùi hắc độc hại và tăng tốc độ ăn mục sợi Cotton gấp nhiều lần.
+- **Phạm vi dùng chuẩn:**
+  - Chỉ dùng cho **Cotton / Linen 100% TRẮNG TRƠN** dính mốc đen nặng, ố vàng lâu năm mà tẩy Oxy không kéo nổi.
+  - Luôn pha loãng đúng tỷ lệ (ví dụ với Javen 5%: pha **30–50ml cho 10 lít nước**, khuấy tan đều **trước khi** thả đồ vào; tuyệt đối không rót Javen trực tiếp lên vải khô).
+  - Thời gian ngâm **tối đa 10–15 phút**, sau đó xả sạch nhiều lần và giặt lại bằng nước giặt thường (hoặc xả trung hòa bằng 1 chút dung dịch khử Clo loãng / oxy loãng sau khi đã xả hết Javen).
+- **Chống chỉ định tuyệt đối:** Vải màu, Spandex/Elastane, Len, Lụa, Lông vũ, Nylon chống thấm, Polyester trắng (dễ ngả vàng xỉn), và **mọi vết rỉ sắt / kem chống nắng / ố nách lăn khử mùi**.
 
 ---
-*Tài liệu thuộc bộ 3 Cẩm nang thực chiến của Page **Bí Quyết Giặt Sấy Dân Sinh** (Nước Giặt · Nước Xả · Vải & Hóa Chất Tẩy).*
+
+## 3.3. Nhóm 2 — Tẩy Oxy (*Hydrogen Peroxide* $\text{H}_2\text{O}_2$ & *Sodium Percarbonate* $\text{2Na}_2\text{CO}_3\cdot3\text{H}_2\text{O}_2$)
+
+Đây là **nhóm tẩy chủ lực, an toàn và đáng đầu tư nhất** cho mọi tiệm giặt dân sinh hiện đại. Tẩy Oxy có 2 dạng chính cần phân biệt rõ:
+
+### Dạng 2A: Tẩy Oxy dạng bột (*Sodium Percarbonate* — "Oxy già khô", pH 10–10.5 khi hòa nước)
+- **Bản chất:** Là hợp chất kết tinh giữa Soda Ash ($\text{Na}_2\text{CO}_3$) và Oxy già ($\text{H}_2\text{O}_2$). Khi tan trong nước sẽ giải phóng đồng thời độ kiềm nhẹ giúp bóc bẩn và oxy hoạt tính giúp tẩy sáng.
+- **Bí quyết kích hoạt nhiệt độ (Cực kỳ hay bị dùng sai!):**
+  - Bột tẩy Oxy **gần như "ngủ yên" trong nước lạnh dưới 25°C** (nhất là nước máy mùa đông miền Bắc 15–18°C). Đổ bột tẩy Oxy vào chậu nước lạnh ngâm 1 tiếng sẽ thấy gần như không sạch!
+  - Để giải phóng tối đa ion tẩy ($\text{HO}_2^-$), cần hòa tan bột trong **nước ấm 45–60°C** (với Cotton/Polyester bền màu) rồi ngâm 30–60 phút.
+  - **Công nghệ chất hoạt hóa TAED (*Tetraacetylethylenediamine*):** Các loại bột tẩy Oxy cao cấp có bổ sung 2–5% TAED. Theo các nghiên cứu trên *MDPI*, TAED phản ứng với $\text{H}_2\text{O}_2$ trong nước tạo thành **axit peracetic nồng độ cực thấp tại chỗ**, giúp tẩy trắng và diệt khuẩn mạnh ngay từ **30–40°C**, giảm 30–40% điện đun nước và bảo vệ màu vải tốt hơn hẳn.
+
+### Dạng 2B: Tẩy Oxy dạng lỏng (*Hydrogen Peroxide* $\text{H}_2\text{O}_2$ 3% – 10%, pH 4–5)
+- **Bản chất:** Có tính axit nhẹ nên ổn định trong chai. Khi chấm trực tiếp lên vết máu, vết cà phê hoặc vết ố hữu cơ (hoặc gặp môi trường hơi kiềm của nước giặt), nó sủi bọt trắng nhẹ và đẩy sắc tố bẩn ra khỏi sợi vải.
+- **Ưu điểm:** Dùng tẩy điểm trực tiếp cực tiện, an toàn hơn dạng bột trên một số vải nhạy kiềm (như vỏ áo phao, vải màu dịu — vẫn phải test gấu áo 30 giây).
+- **Bảo quản:** Oxy lỏng rất dễ mất tác dụng nếu tiếp xúc ánh sáng mặt trời hoặc nhiệt độ cao → luôn đựng trong **chai đục màu/tối màu**, đậy kín nắp (nhưng dùng nắp có van thoát khí nhẹ nếu là nồng độ công nghiệp > 15% để tránh phồng chai).
+
+---
+
+## 3.4. Nhóm 3 — Nhóm Axit (*Axit Oxalic, Axit Citric, Axit Acetic, Tẩy rỉ sắt*, pH 1–4)
+
+- **Cơ chế hoạt động:** Axit không "tẩy trắng" vết bẩn hữu cơ mà chuyên **hòa tan và tạo phức (chelation) với các hợp chất kim loại & cặn khoáng không tan** bám trong sợi vải.
+- **3 đại diện chủ lực tại tiệm:**
+  1. **Axit Oxalic ($\text{H}_2\text{C}_2\text{O}_4$):** "Vua tẩy rỉ sắt" và ố phèn nước giếng khoan. Biến oxit sắt không tan thành phức sắt-oxalat tan trong nước trong 2–5 phút. (Lưu ý: độc nếu nuốt phải, cần đeo găng tay và để xa tầm tay trẻ em).
+  2. **Axit Citric (Axit chanh thực phẩm) / Giấm trắng (Axit Acetic 5%):** Dịu nhẹ hơn nhiều, rất hiệu quả để **phá cặn muối nhôm** (nguyên nhân gây cứng và ố vàng vùng nách áo do lăn khử mùi), trung hòa dư kiềm trên đồ màu, và khử cặn canxi nước cứng bám trong lồng giặt.
+  3. **Dung dịch tẩy rỉ sắt đóng chai chuyên dụng (gốc Axit hữu cơ hoặc Axit Fluohydric pha rất loãng):** Tác dụng cực nhanh (30 giây – 2 phút), nhưng **bắt buộc đeo găng tay nitrile** (tránh tiếp xúc trực tiếp da tay vì có thể gây rát/bỏng hóa chất âm ỉ).
+- **Quy tắc sống còn sau khi dùng Nhóm Axit:** Bất kỳ món đồ Cotton/Linen nào vừa chấm axit xong **PHẢI xả dưới vòi nước sạch ít nhất 30–60 giây và giặt qua một lượt nước giặt (kiềm nhẹ)** để trung hòa hoàn toàn axit dư. Nếu để sót axit rồi đưa vào máy sấy nóng, axit sẽ cô đặc và **ăn thủng vải Cotton thành lỗ**!
+
+---
+
+## 3.5. Nhóm 4 — Nhóm Kiềm mạnh & Chất bóc dầu mỡ (*Soda Ash, NaOH loãng, Surfactant bóc mỡ*, pH 10.5–13)
+
+- **Cơ chế hoạt động:**
+  1. **Xà phòng hóa (Saponification):** Biến dầu ăn, mỡ động vật, bã nhờn cổ áo (vốn không tan trong nước) thành muối béo tan được trong nước.
+  2. **Nhũ hóa (Emulsification):** Các chất hoạt động bề mặt không ion (Non-ionic surfactant) phá vỡ giọt dầu thành hàng triệu hạt siêu nhỏ để nước cuốn trôi, đặc biệt quan trọng trên vải **Polyester ưa dầu**.
+- **Mẹo vàng khi dùng chất bóc dầu mỡ:**
+  - **Luôn chấm lên vết dầu lúc vải ĐANG KHÔ!** Nếu nhúng ướt áo trước rồi mới bôi chất bóc mỡ, lớp nước bám trên sợi sẽ ngăn chất bóc mỡ tiếp xúc trực tiếp với hạt dầu, làm giảm tới 50% hiệu quả.
+  - Ủ 5–10 phút rồi giặt bằng nước ấm 40°C (với Cotton/Polyester).
+- **Chống chỉ định:** Len, Lụa, Lông vũ (kiềm phá hủy protein và rửa sạch lớp dầu tự nhiên của lông), Áo gió chống thấm DWR (bong lớp phủ), và Vải nhuộm màu kém bền (kiềm cao đẩy thuốc nhuộm ra nước).
+
+---
+
+## 3.6. Nhóm 5 — Nhóm Enzyme sinh học (pH tối ưu 7–9, nhiệt độ tối ưu 30–45°C)
+
+Enzyme không phải hóa chất ăn mòn mà là các **protein xúc tác sinh học** hoạt động như "chiếc kéo chuyên dụng" — mỗi loại Enzyme chỉ cắt đúng một loại vết bẩn mà nó được lập trình:
+
+| Loại Enzyme | Vết bẩn mục tiêu | Loại vải an toàn | Cảnh báo tử huyệt |
+| --- | --- | --- | --- |
+| **Protease** | Máu, sữa, trứng, mồ hôi, nước tiểu, cỏ, dịch cơ thể | Cotton, Linen, Polyester, Nylon | **❌ CẤM trên Len, Lụa, Lông vũ** (vì nó cắt luôn liên kết protein của chính sợi vải!). |
+| **Lipase** | Dầu ăn, mỡ thịt, bã nhờn cổ áo, son môi, kem nền, bơ | Hầu hết các loại vải (kể cả Len/Lụa nếu công thức pH trung tính không có Protease) | Chết ở nhiệt > 60°C và bị Clo vô hiệu hóa. |
+| **Amylase** | Cháo, cơm, tinh bột, nước sốt, sô-cô-la, kem | Hầu hết các loại vải | Chết ở nhiệt > 60°C và khi gặp Clo. |
+| **Cellulase** | Không tẩy vết bẩn trực tiếp, mà cắt tỉa các đầu xơ bông (pilling) làm Cotton mịn sáng hơn | Cotton 100%, Linen | Dùng quá liều hoặc quá nhiều lần trên vải Cotton mỏng/Rayon làm giảm độ bền kéo của sợi. |
+
+- **Lưu ý vận hành cực kỳ hay bị sai:** Enzyme cần **thời gian (15–30 phút ngâm ấm 35–40°C)** để cắt đứt phân tử bẩn. Chế độ giặt nhanh 15 phút bằng nước lạnh mùa đông gần như không cho Enzyme kịp hoạt động! Và tuyệt đối **không trộn chung nước giặt giàu Enzyme với Javen (Clo)** vì Clo giết chết Enzyme trong tích tắc.
+
+---
+
+## 3.7. Nhóm 6 — Nhóm Dung môi hữu cơ (*Cồn 70–90°, Isopropanol, Acetone, Dầu thông, Dung môi tẩy mực/keo*)
+
+- **Cơ chế hoạt động:** Theo quy tắc hóa học kinh điển *"Tương tự hòa tan tương tự"* (*Like dissolves like*). Mực bút bi, sơn dầu, nhựa cây, keo dán, sáp nến, nhựa đường hoàn toàn không tan trong nước — phải dùng dung môi hữu cơ để làm mềm và hòa tan chúng.
+- **Phân biệt nhanh 3 loại dung môi hay dùng:**
+  1. **Cồn y tế / Isopropanol (IPA 70–99%):** An toàn nhất cho người mới, bay hơi nhanh, xử lý tốt mực bút bi, mực dấu, keo băng dính nhẹ. (Cẩn thận trên vải lụa và vải nhuộm đậm màu vì dễ tạo quầng loang).
+  2. **Dung môi gốc dầu / Dầu thông / Dung môi tẩy mực–sơn chuyên dụng (P.O.G — Paint, Oil, Grease remover):** Xử lý mạnh sơn dầu, nhựa đường, dầu nhớt xe máy, nhựa cây lâu ngày. Sau khi chấm phải **dùng chất bóc mỡ rửa lại** để kéo sạch lớp dung môi gốc dầu ra khỏi vải.
+  3. **Acetone:** Rất mạnh với sơn móng tay và keo siêu dính, nhưng **CẤM TUYỆT ĐỐI** trên vải **Acetate/Triacetate (lót áo vest/váy), vải phủ màng PU, và áo thun có hình in Decal/Vinyl** vì làm chảy nhựa tức thì.
+
+---
+
+## 3.8. Nhóm 7 — Nhóm Chất khử (*Sodium Hydrosulfite / Tẩy loang màu*, pH 7–9)
+
+- **Cơ chế hoạt động:** Nếu Tẩy Clo và Tẩy Oxy là nhóm **Oxy hóa** (cộng thêm oxy vào vết bẩn), thì Chất khử đi theo chiều **ngược lại** (lấy đi oxy của các phân tử màu tự do).
+- **Ứng dụng "cứu nguy" số 1 tại tiệm giặt:**
+  - Khi một chiếc áo trắng hoặc áo sáng màu lỡ bị giặt chung với quần áo phai màu đỏ/xanh/đen → bị **loang màu (dye transfer)** hồng cả chiếc áo. Lúc này ngâm Javen thường không ra hết hoặc làm mục áo, nhưng ngâm **Chất khử (*Sodium Hydrosulfite*) pha nước ấm 50–60°C trong 5–10 phút** sẽ đánh bay lớp màu lem một cách ngoạn mục!
+  - Cũng có tác dụng phụ hỗ trợ làm nhạt một số vết rỉ sắt và khử Clo tồn dư.
+- **Lưu ý an toàn:** Có mùi lưu huỳnh (mùi trứng thối nhẹ) rất nồng → bắt buộc thao tác ở nơi thật thoáng gió, đeo khẩu trang; chỉ dùng cho đồ trắng hoặc đồ khách chấp nhận rủi ro nhạt nhẹ màu gốc; không để bột ẩm trong không khí (dễ tự tỏa nhiệt và mất tác dụng).
+
+---
+
+## 3.9. Nhóm 8 — Chất tạo phức nước cứng (Chelating/Builder) & Chất trung hòa sau tẩy
+
+Đây là nhóm "hậu cần thầm lặng" mà các tiệm giặt công nghiệp chuyên nghiệp luôn có nhưng tiệm dân sinh hay bỏ qua:
+1. **Chất làm mềm nước / Tạo phức nước cứng (*STPP, Citrate, EDTA*):** Nếu tiệm bạn dùng **nước giếng khoan hoặc nước máy cứng** (nhiều Canxi, Magie, Sắt), các ion kim loại này sẽ "ăn mất" 30–40% hóa chất giặt tẩy và tạo cặn xám bám lên chăn trắng. Bổ sung chất làm mềm nước hoặc lắp cột lọc đầu nguồn giúp tiết kiệm hóa chất và tăng độ sạch rõ rệt.
+2. **Chất trung hòa pH (Sour / Neutralizer — gốc Axit Citric hoặc Axit Acetic loãng):** Dùng ở bước xả sau khi vừa tẩy kiềm mạnh hoặc tẩy Clo/Oxy trên ga gối khách sạn, giúp đưa pH vải về mức **5.5–6.5** (dịu nhẹ với da người nằm, chống ố vàng khi qua máy là lô nóng).
+
+---
+
+## Ghi nhớ cho chủ tiệm — Chương 3
+- Mọi chai tẩy trên thị trường đều thuộc **1 trong 8 nhóm bản chất** trên — dùng **giấy quỳ pH** là nhận diện được ngay trong 3 giây.
+- **Tẩy Oxy dạng bột cần nước ấm 45–60°C** (trừ khi có chất hoạt hóa TAED); dùng nước lạnh 18°C mùa đông gần như vô tác dụng.
+- **Chất bóc dầu mỡ phải chấm lúc vải ĐANG KHÔ** mới phát huy 100% sức mạnh.
+- **Sau khi dùng Nhóm Axit (tẩy rỉ sắt) trên Cotton**, bắt buộc xả thật kỹ và giặt trung hòa để không bị thủng lỗ khi sấy nóng.
+
+---
+
+# CHƯƠNG 4: CƠ CHẾ TƯƠNG TÁC VẢI × HÓA CHẤT TẨY & MA TRẬN SỐNG CÒN TẠI QUẦY
+
+Tại sao cùng một chai Javen mà trên khăn Cotton trắng thì sạch tinh tươm, sang chiếc quần tập gym trắng thì đứt sạch sợi chun, sang chiếc áo len trắng thì tan chảy thành mùn vàng? Chương này giải thích **đúng 5 cơ chế phản ứng cốt lõi ở mức phân tử** bằng ngôn ngữ dễ hình dung, rồi gói gọn vào **Ma trận 12 × 8** để bạn dán thẳng trên tường khu tẩy điểm.
+
+---
+
+## 4.1. Năm cơ chế tương tác hỏng vải kinh điển (Hiểu 1 lần — Nhớ cả đời)
+
+### Cơ chế 1: Tẩy Clo tạo "Oxycellulose" trên Cotton — Tại sao áo trắng sạch nhưng mặc 2 lần là rách?
+Sợi Cotton giống như một sợi dây thừng bện từ hàng nghìn mắt xích đường cellulose dài. Khi ngâm Javen đậm đặc hoặc ngâm lâu, ion Clo ($\text{ClO}^-$) không chỉ phá màu vết bẩn mà còn **cắt đứt các mắt xích đường**, biến cellulose dẻo dai thành **oxycellulose** giòn rụm. Theo tiêu chuẩn đo **AATCC Test Method 92**, lượng Clo còn sót lại trong sợi sau khi xả không kỹ sẽ tiếp tục tự phân hủy sinh ra axit HCl ngay khi gặp nhiệt bàn là hoặc máy sấy → áo tự mục dần và rách toạc như giấy ướt chỉ sau vài tuần!
+
+### Cơ chế 2: Kiềm mạnh, Clo & Protease thủy phân "cầu nối" của Len, Lụa, Lông vũ
+Sợi Protein (Len, Lụa, Lông vũ) giữ được hình dáng và độ bền nhờ các **liên kết peptide** chạy dọc và các **cầu nối lưu huỳnh (disulfide)** giằng ngang.
+- **Clo (Javen)** tấn công phá vỡ đồng thời cả hai loại liên kết này trong vài phút → sợi biến thành màu vàng cháy rồi tan nhũn.
+- **Enzyme Protease** (có trong đa số nước giặt phổ thông) hành xử như "mối ăn gỗ": chui qua lớp vảy bảo vệ của len hoặc bám vào sợi lụa/tơ lông vũ, gặm đứt từng mắt xích peptide khiến áo mỏng dần, xù lông, thủng lỗ kim và mất độ phồng.
+- **Kiềm mạnh (pH > 9.5) + Nhiệt + Vò mạnh** làm lớp vảy trên sợi len dựng đứng lên rồi móc chặt vào nhau → co rút nỉ hóa không thể kéo giãn lại.
+
+### Cơ chế 3: Clo cắt đứt liên kết Urea trên Spandex (Elastane)
+Sợi Spandex có độ co giãn 500% nhờ cấu trúc giống lò xo làm từ polyurethane/polyurea. Phân tử Clo phản ứng hóa học cực nhanh với nhóm urea trong "lò xo" này, làm đứt mạch đàn hồi và chuyển sang màu vàng đục. Ngay cả khi chiếc áo chỉ pha **2–5% Spandex**, toàn bộ độ ôm phom của áo sẽ biến mất vĩnh viễn sau 1 lần ngâm Javen.
+
+### Cơ chế 4: Axit đọng gây "thủy phân lạnh → cháy lỗ nóng" trên Cotton & Linen
+Khác với kiềm (vốn khá thân thiện với Cotton), axit mạnh (như axit trong thuốc tẩy rỉ sắt) phá vỡ liên kết nối giữa các phân tử đường cellulose. Ở nhiệt độ phòng trong 2–3 phút, phản ứng này diễn ra chậm nên kịp hòa tan rỉ sắt mà chưa kịp làm hỏng vải. **Nhưng nếu bạn không xả sạch axit mà cho vào máy sấy 60°C**, nước bốc hơi đi làm nồng độ axit tại vết chấm tăng vọt lên gấp 10–20 lần kèm nhiệt cao → phản ứng thủy phân tăng tốc dữ dội, **ăn thủng một lỗ tròn đúng bằng giọt thuốc tẩy**!
+
+### Cơ chế 5: Nước xả vải (Cationic) che phủ lớp chống thấm DWR trên Nylon
+Lớp chống thấm DWR trên áo gió hoạt động giống như bề mặt lá sen: có sức căng bề mặt cực thấp khiến giọt nước không bám được mà phải vo tròn lăn đi. Khi bạn đổ nước xả vải vào, các phân tử chất làm mềm mang điện dương bám chặt thành một lớp màng sáp phủ lên trên "lá sen" đó. Lớp màng này hút ẩm ngược trở lại → phá hủy hoàn toàn hiệu ứng lá sen, khiến nước mưa thấm thẳng qua áo.
+
+---
+
+## 4.2. Ma trận tương tác 12 loại vải × 8 nhóm hóa chất tẩy (Bản tra cứu chuẩn tại quầy)
+
+Ký hiệu: `✅ An toàn` · `⚠️ Cẩn trọng (pha loãng / test 30s / xả kỹ)` · `❌ CẤM TUYỆT ĐỐI`
+
+| STT | Loại vải | 1. Tẩy Clo (Javen) | 2. Tẩy Oxy (Bột/Lỏng) | 3. Axit / Tẩy rỉ sắt | 4. Kiềm mạnh / Bóc mỡ | 5. Enzyme (Protease) | 6. Dung môi (Cồn/Dầu thông) | 7. Chất khử (Tẩy loang) | 8. Nước xả vải (Cationic) |
+| :-: | --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| 1 | **Cotton trắng** | ⚠️ *(loãng, <15p)* | ✅ *(ấm 45–60°C)* | ⚠️ *(xả trung hòa ngay)* | ✅ | ✅ | ✅ *(tránh hình in)* | ✅ | ✅ *(đúng liều)* |
+| 2 | **Cotton màu** | ❌ *(loang bạc màu)* | ✅ *(test màu 30s)* | ⚠️ *(test màu + xả kỹ)* | ⚠️ *(dễ phai)* | ✅ | ⚠️ *(dễ loang màu)* | ❌ *(mất màu gốc)* | ✅ |
+| 3 | **Linen / Đũi** | ❌ *(giòn, bạc thớ)* | ✅ *(nước ≤40°C)* | ⚠️ *(xả trung hòa)* | ⚠️ | ✅ | ⚠️ *(không chà)* | ⚠️ *(chỉ đồ trắng)* | ⚠️ *(dùng ít)* |
+| 4 | **Jean / Denim** | ❌ *(lốm đốm trắng)* | ⚠️ *(dễ nhạt màu)* | ⚠️ *(xả kỹ)* | ⚠️ | ✅ *(giặt lạnh)* | ⚠️ *(chấm nhẹ)* | ❌ | ⚠️ *(ít, tránh nếu có Spandex)* |
+| 5 | **Polyester / Poly-Cotton** | ❌ *(ngả vàng xỉn)* | ✅ | ✅ *(chịu axit tốt)* | ✅ *(rất hiệu quả)* | ✅ | ⚠️ *(cấm Acetone trên màng phủ)* | ✅ *(trên đồ trắng)* | ✅ *(liều vừa)* |
+| 6 | **Nylon / Áo gió DWR** | ❌ *(bong lớp tráng)* | ⚠️ *(Oxy lỏng dịu)* | ⚠️ *(xả nhanh)* | ❌ *(hỏng lớp DWR)* | ✅ *(không xả)* | ❌ *(bong keo/phủ)* | ❌ | ❌ *(HỎNG CHỐNG THẤM)* |
+| 7 | **Spandex / Đồ thể thao** | ❌ *(đứt chun ngay)* | ✅ *(nước ≤40°C)* | ⚠️ *(xả kỹ)* | ⚠️ *(không ngâm lâu)* | ✅ | ❌ | ❌ | ❌ *(bít thoát mồ hôi)* |
+| 8 | **Lông vũ tự nhiên** | ❌ *(hủy lông)* | ⚠️ *(chỉ chấm vỏ ngoài)* | ❌ | ❌ *(mất dầu lông)* | ❌ *(ăn protein lông)* | ❌ | ❌ | ❌ *(bết lông, mất ấm)* |
+| 9 | **Len / Cashmere** | ❌ *(tan & vàng cháy)* | ❌ *(trừ $H_2O_2$ rất loãng)* | ⚠️ *(axit yếu)* | ❌ *(co rút nỉ hóa)* | ❌ *(ăn sợi len)* | ⚠️ *(chấm điểm)* | ⚠️ *(chuyên dụng)* | ❌ *(chảy phom, xù)* |
+| 10 | **Lụa tơ tằm / Satin thật** | ❌ *(tan sợi ngay)* | ❌ | ⚠️ *(axit rất yếu)* | ❌ *(mất bóng, mục)* | ❌ *(ăn sợi lụa)* | ❌ *(quầng loang)* | ❌ | ❌ *(mất độ rủ bóng)* |
+| 11 | **Rayon / Viscose / Tencel** | ❌ *(mục nhanh)* | ⚠️ *(ngâm ngắn, không vò)* | ❌ *(yếu sợi)* | ❌ | ✅ *(nhẹ tay)* | ⚠️ | ❌ | ⚠️ *(dùng ít)* |
+| 12 | **Acetate (lót vest) / Hình in Decal / Da–Simili** | ❌ *(nổ da/hỏng hình)* | ❌ | ❌ | ❌ *(bong sơn da)* | ❌ | ❌ *(CẤM ACETONE)* | ❌ | ❌ |
+
+---
+
+## 4.3. Quy tắc "Thành phần yếu nhất" khi xử lý vải pha & đồ nhiều lớp
+
+Hơn 60% quần áo khách mang tới tiệm không phải 100% một loại sợi đơn lẻ. Khi gặp đồ pha hoặc áo nhiều lớp, hãy áp dụng **Quy tắc Thành phần yếu nhất (Weakest-Link Rule)**:
+
+1. **Áo sơ mi 65% Polyester + 35% Cotton:**
+   - Có Polyester → **cấm Javen** (kẻo ngả vàng) và cần bóc dầu mỡ kỹ ở cổ áo.
+   - Có Cotton → sau khi chấm axit tẩy rỉ sắt **vẫn bắt buộc xả trung hòa kỹ** để bảo vệ 35% sợi Cotton.
+2. **Quần âu / Váy / Áo thun 95% Cotton + 5% Spandex (Elastane):**
+   - Dù 95% là Cotton trắng, chỉ 5% Spandex cũng buộc bạn phải **cấm tuyệt đối Javen** và **tránh sấy quá nóng > 55°C**. Dùng Tẩy Oxy ấm 40–45°C là lựa chọn an toàn nhất.
+3. **Áo khoác dạ / Áo vest (Mặt ngoài Len hoặc Poly-Wool · Lớp lót bên trong Acetate/Viscose):**
+   - Mặt ngoài kỵ kiềm & Protease; lớp lót bên trong kỵ Acetone & lực vò mạnh. Khi tẩy điểm ở mặt ngoài, **luôn lót một tấm khăn trắng sạch ngăn giữa lớp vải ngoài và lớp lót bên trong** để hóa chất không thấm xuống phá hỏng lớp lót!
+4. **Áo phao lông vũ vỏ Nylon chống thấm:**
+   - Gồm cùng lúc 2 "ca khó" (vỏ Nylon DWR + ruột Lông vũ Protein) → **cấm nước xả, cấm Javen, cấm Protease, cấm kiềm mạnh**. Chỉ giặt nước lạnh ≤ 30°C bằng nước giặt trung tính chuyên dụng cho lông vũ, và sấy nhiệt thấp kèm bóng sấy.
+5. **Chăn ga Tencel / Cotton thêu chỉ màu hoặc viền ren:**
+   - Coi như **đồ màu nhạy cảm**, không ngâm tẩy mạnh vì chỉ thêu rất dễ phai màu sang nền vải trắng.
+
+---
+
+## Ghi nhớ cho chủ tiệm — Chương 4
+- Hiểu **5 cơ chế hỏng vải** (Oxycellulose · Thủy phân Protein · Đứt chun Spandex · Cháy lỗ do Axit đọng · Phủ sáp phá DWR) giúp bạn giải thích cực kỳ thuyết phục với khách hàng như một chuyên gia thực thụ.
+- Khi gặp vải pha hoặc áo nhiều lớp, **luôn tuân thủ giới hạn của thành phần yếu nhất**.
+- In **Bảng Ma trận 12 × 8** dán ngay trước bàn tẩy điểm để mọi nhân viên mới nhìn là chọn đúng thuốc trong 5 giây.
+
+
+---
+
+# CHƯƠNG 5: PHÒNG THÍ NGHIỆM CẢNH BÁO — 8 PHẢN ỨNG HÓA HỌC NGUY HIỂM KHI PHA TRỘN & LỖI TƯƠNG TÁC
+
+Trong các tiệm giặt dân sinh — đặc biệt khi không gian chật, bí gió vào mùa đông đóng kín cửa — **pha trộn hóa chất theo cảm tính** là mối nguy hiểm lớn nhất không chỉ với quần áo của khách mà trực tiếp với **phổi, mắt và sức khỏe của chính chủ tiệm và nhân viên**.
+
+Dưới đây là **8 phản ứng hóa học kỵ nhau tuyệt đối** đã được các cơ quan y tế & an toàn lao động (**CDC, OSHA, ATSDR**) và các tổ chức dệt may (**AATCC, UGA Extension**) cảnh báo nghiêm ngặt.
+
+---
+
+## 5.1. Bốn cặp pha trộn SINH KHÍ ĐỘC CẤP TÍNH (Nguy hiểm tính mạng)
+
+### Phản ứng 1: Tẩy Clo (Javen) + Nhóm Axit (Tẩy rỉ sắt / Giấm / Chanh / Tẩy bồn cầu) → KHÍ CLO ($\text{Cl}_2$) CỰC ĐỘC
+- **Tình huống hay gặp ở tiệm:** Nhân viên thấy áo trắng vừa có vết mốc vừa có vết rỉ sắt nên chấm tẩy rỉ sắt xong thấy chưa sạch hẳn, liền đổ luôn Javen vào chậu ngâm (hoặc đổ Javen vào xô còn dư nước tẩy rỉ sắt).
+- **Chuyện gì xảy ra:** Axit đẩy phản ứng phân hủy $\text{NaOCl}$ giải phóng tức thì **khí Clo ($\text{Cl}_2$)** có mùi hắc nồng xộc thẳng lên mũi.
+- **Tác hại sức khỏe (theo CDC & OSHA):** Ở nồng độ thấp gây cay mắt, chảy nước mắt, ho sặc sụa, rát cổ họng. Ở nồng độ cao trong phòng giặt đóng kín cửa mùa đông, khí Clo gây đau tức ngực, khó thở, **phù phổi cấp (tích dịch trong phổi)** và viêm phổi hóa học, có thể đe dọa tính mạng.
+
+### Phản ứng 2: Tẩy Clo (Javen) + Amoniac (hoặc đồ dính nhiều nước tiểu chưa xả sơ) → KHÍ CHLORAMINE ($\text{NH}_2\text{Cl}$)
+- **Tình huống hay gặp ở tiệm:** Khách mang chăn/đệm trẻ nhỏ hoặc người già dính nhiều nước tiểu khai nồng; nhân viên muốn khử mùi nhanh nên ngâm thẳng vào chậu pha Javen đậm đặc mà chưa xả sơ qua nước sạch. Hoặc dùng nước lau kính (chứa Amoniac) pha cùng Javen.
+- **Tác hại sức khỏe:** Sinh **khí Chloramine** gây bỏng rát mắt và đường hô hấp, buồn nôn, thở khò khè, tức ngực, kích phát cơn hen suyễn.
+
+### Phản ứng 3: Tẩy Clo (Javen) + Cồn (Ethanol / Isopropanol tẩy mực) → CHLOROFORM ($\text{CHCl}_3$)
+- **Tình huống hay gặp ở tiệm:** Chấm cồn 90° tẩy vết mực bút bi trên áo sơ mi trắng, chưa xả sạch cồn đã cho ngay vào chậu Javen để tẩy trắng cả áo.
+- **Tác hại sức khỏe:** Phản ứng haloform tạo **Chloroform** bay hơi — hít phải gây choáng váng, đau đầu, buồn nôn, mất tỉnh táo; tiếp xúc lặp lại nhiều ngày trong nghề giặt gây tổn hại gan và thận.
+
+### Phản ứng 4: Tẩy Oxy lỏng ($\text{H}_2\text{O}_2$) + Giấm trắng (Axit Acetic) → AXIT PERACETIC ĂN MÒN
+- **Tình huống hay gặp:** Nhiều mẹo truyền miệng trên mạng khuyên pha chung "oxy già + giấm" để tẩy ố vàng cổ áo và nách áo.
+- **Tác hại:** Tạo thành **axit peracetic** có tính ăn mòn cao, gây rát bỏng da tay, kích ứng mạnh mắt và đường hô hấp, đồng thời dễ làm phai loang màu vải nếu không kiểm soát đúng nồng độ công nghiệp. *Nếu cần dùng cả hai (như xử lý vết ố nách), PHẢI ngâm Axit trước → xả thật sạch bằng nước lã → rồi mới dùng Tẩy Oxy sau!*
+
+---
+
+## 5.2. Bốn phản ứng HỎNG ĐỒ & HỦY TÁC DỤNG HÓA CHẤT (Mất tiền oan)
+
+### Phản ứng 5: Tẩy Clo (Javen) + Tẩy Oxy ($\text{H}_2\text{O}_2$ / Bột tẩy Oxy) → TRIỆT TIÊU NHAU & TỎA NHIỆT
+- **Tâm lý sai lầm:** Nghĩ rằng "trộn cả tẩy Clo lẫn tẩy Oxy cho mạnh gấp đôi".
+- **Thực tế hóa học:** $\text{NaOCl} + \text{H}_2\text{O}_2 \rightarrow \text{NaCl} + \text{H}_2\text{O} + \text{O}_2\uparrow$. Hai chất **tự phá hủy lẫn nhau** biến thành nước muối nhạt và sủi bọt khí oxy nóng rực → vừa mất sạch tác dụng tẩy, vừa tỏa nhiệt dễ làm cháy/loang màu vải!
+
+### Phản ứng 6: Tẩy Clo (Javen) + Vết Rỉ Sắt / Nước giếng khoan nhiễm phèn sắt → KHÓA VẾT Ố NÂU VĨNH VIỄN
+- **Tình huống hay gặp nhất ở tiệm giặt Việt Nam:** Áo trắng có vết vàng cam nhạt (do mắc áo sắt rỉ, cúc kim loại hoặc nước giếng khoan có phèn sắt). Nhân viên tưởng là vết ố vàng thông thường nên chấm Javen.
+- **Thực tế hóa học (theo UGA Extension):** Clo oxy hóa sắt hòa tan ($\text{Fe}^{2+}$) thành oxit/hydroxit sắt hóa trị III ($\text{Fe}^{3+}$) không tan màu nâu cam đậm, bám chặt vào lõi sợi cellulose. Vết rỉ từ chỗ xử lý 2 phút bằng Axit Oxalic là sạch tinh, nay trở thành **vết ố cứng đầu gần như không thể cứu**.
+
+### Phản ứng 7: Tẩy Clo (Javen) + Vết Kem chống nắng (Avobenzone) → BIẾN THÀNH VẾT CAM GẠCH RỰC
+- Rất nhiều áo sơ mi trắng mùa hè bị ố vàng ở cổ và tay áo do dính **kem chống nắng chứa hoạt chất Avobenzone**. Khi gặp sắt trong nước cứng hoặc gặp Tẩy Clo, Avobenzone tạo phức màu **cam gạch/gỉ sắt rực rỡ**. *Cách cứu:* Không dùng Javen; xử lý như vết rỉ sắt bằng **Axit Oxalic / Tẩy rỉ sắt** trước, sau đó mới bóc dầu mỡ và giặt bằng Tẩy Oxy!
+
+### Phản ứng 8: Enzyme sinh học + Nước sôi (> 60°C) hoặc Javen → CHẾT ENZYME TỨC THÌ
+- Nhiều chủ tiệm bỏ tiền mua nước giặt cao cấp giàu Enzyme nhưng lại đổ thêm 1 nắp Javen vào chung ngăn giặt chính, hoặc bật chế độ giặt nước nóng 70–90°C ngay từ đầu. Kết quả: **100% phân tử Enzyme bị Clo phá hủy hoặc bị nhiệt làm biến tính (chết)** ngay trong 1 phút đầu tiên — tốn tiền mua hàng tốt nhưng hiệu quả chỉ bằng nước giặt rẻ tiền.
+
+---
+
+## 5.3. Quy chuẩn an toàn & Sơ cứu nhanh tại khu tẩy điểm (Theo CDC & OSHA)
+
+1. **Quy tắc "1 chất — 1 lần — Xả 2 nước":** Đã chấm nhóm hóa chất A mà vết bẩn chưa ra → **bắt buộc xả sạch dưới vòi nước lã ít nhất 2 lượt (30–60 giây)**, vắt ráo rồi mới được thử nhóm hóa chất B.
+2. **Thông gió bắt buộc:** Khu tẩy điểm phải có quạt hút gió ra ngoài trời hoặc đặt sát cửa sổ mở thoáng, đặc biệt vào mùa đông khi tiệm hay đóng kín cửa kính.
+3. **Trang bị bảo hộ tối thiểu (PPE):** Găng tay cao su Nitrile (dày, chống hóa chất tốt hơn găng y tế mỏng) + khẩu trang + kính bảo hộ khi chiết rót can Axit tẩy rỉ sắt hoặc Javen công nghiệp.
+4. **Cấm chiết hóa chất vào chai nước uống:** Mọi chai chiết phải dán nhãn to bằng bút không phai ghi rõ: **Tên nhóm hóa chất + Tính chất (AXIT / KIỀM / CLO / DUNG MÔI) + Dòng chữ "KHÔNG PHA TRỘN"**.
+5. **Sơ cứu khẩn cấp nếu lỡ hít phải khí độc hoặc bắn hóa chất vào mắt:**
+   - *Hít phải khí trộn:* Tắt nguồn/bỏ chậu lại, **rời khỏi phòng ra chỗ thoáng khí ngay lập tức**, bật quạt thổi khí ra ngoài. Nếu ho kéo dài, tức ngực, khó thở → đi cơ sở y tế ngay.
+   - *Bắn vào mắt / da:* Xả liên tục dưới vòi nước sạch chảy nhẹ ít nhất **15 phút** (mở mắt khi xả, không dụi mắt) rồi đến bác sĩ kiểm tra ngay, mang theo vỏ chai hóa chất để bác sĩ biết rõ hoạt chất.
+
+---
+
+## Ghi nhớ cho chủ tiệm — Chương 5
+- **Không bao giờ pha trộn 2 loại hóa chất tẩy** trong cùng một chậu, chai xịt hay lồng máy giặt.
+- **Chuyển thuốc = Phải xả nước sạch ở giữa.**
+- **4 vết bẩn CẤM CHẤM JAVEN TRƯỚC:** Rỉ sắt · Kem chống nắng · Ố nách lăn khử mùi · Máu chưa xả lạnh.
+
+---
+
+# CHƯƠNG 6: SỔ TAY TẨY ĐIỂM THỰC CHIẾN 20 VẾT BẨN "ÁC MỘNG" TẠI TIỆM GIẶT
+
+Mỗi vết bẩn dưới đây được trình bày theo đúng cấu trúc đứng máy: **Bản chất → Quy trình chuẩn từng bước → Lưu ý theo loại vải → Lỗi cấm kỵ**.
+
+---
+
+## NHÓM A: VẾT BẨN GỐC PROTEIN (4 ca kinh điển)
+*Quy tắc chung của cả nhóm A: **LUÔN BẮT ĐẦU BẰNG NƯỚC LẠNH (< 30°C)** — nhiệt nóng sẽ làm chín và khóa cứng protein vào sợi vải!*
+
+### Ca 1: Vết Máu (Máu tươi & Máu khô lâu ngày)
+- **Bản chất:** Protein (Hemoglobin) chứa sắc tố sắt.
+- **Quy trình chuẩn:**
+  1. Xả mặt sau vết máu dưới vòi **nước lạnh** để đẩy bớt máu tươi ra ngoài.
+  2. Thoa nước giặt chứa **Enzyme Protease** (hoặc dung dịch tẩy protein chuyên dụng), ủ trong nước lạnh/mát (≤ 30°C) 20–30 phút.
+  3. Nếu còn vệt nâu mờ (máu khô lâu ngày): chấm **Tẩy Oxy lỏng ($\text{H}_2\text{O}_2$ 3%)** lên vết bẩn (thấy sủi bọt trắng là đang phân hủy máu), thấm bằng khăn trắng sạch rồi xả lạnh.
+  4. Kiểm tra sạch 100% rồi mới cho giặt bình thường và sấy.
+- **Lưu ý vải đặc biệt:** Trên **Len, Lụa, Lông vũ** (cấm Protease) → chỉ ngâm nước lạnh pha muối ăn loãng hoặc nước giặt trung tính không Protease, thấm nhẹ tay.
+- **❌ Lỗi cấm kỵ:** Giặt nước nóng > 40°C hoặc sấy khi còn vệt mờ (khóa vết máu màu nâu sậm vĩnh viễn).
+
+### Ca 2: Vết Sữa, Sữa công thức, Nôn trớ trẻ nhỏ, Trứng
+- **Bản chất:** Hỗn hợp **Protein + Chất béo (dầu sữa)** → rất dễ để lại mùi chua hôi nếu chỉ tẩy 1 nửa.
+- **Quy trình chuẩn:**
+  1. Gạt bỏ phần đặc bằng thìa/dao nhựa, xả **nước lạnh** từ mặt sau.
+  2. Ngâm 20–30 phút với nước giặt có cả **Enzyme Protease + Lipase** ở nhiệt độ mát (30°C).
+  3. Xả sạch, nếu còn vệt dầu/vàng nhẹ trên Cotton/Poly → chấm chất bóc dầu mỡ + tẩy Oxy ấm 40°C.
+- **❌ Lỗi cấm kỵ:** Ngâm nước nóng ngay từ đầu làm vón cục protein sữa, gây mùi chua dù giặt xong đã dùng nhiều nước xả.
+
+### Ca 3: Vết Mồ hôi & Ố vàng cứng vùng nách áo (Lăn khử mùi)
+- **Bản chất:** Phản ứng giữa **muối nhôm (Aluminum)** trong lăn khử mùi với **protein & bã nhờn** của mồ hôi, đóng thành mảng cứng vàng xỉn.
+- **Quy trình chuẩn (2 giai đoạn tách biệt — PHẢI xả ở giữa!):**
+  1. **Phá muối nhôm trước:** Ngâm vùng nách áo trong dung dịch **Axit nhẹ** (Axit Citric pha ấm 1–2% hoặc giấm trắng pha nước ấm 1:2) trong 20–30 phút để làm mềm và hòa tan muối nhôm.
+  2. **Xả thật sạch** dưới vòi nước lã để hết hoàn toàn axit.
+  3. **Đánh bay vết vàng & bã nhờn:** Chấm chất bóc mỡ/Enzyme + ngâm **Tẩy Oxy ấm (45–50°C)** trong 30 phút rồi giặt sạch.
+- **❌ Lỗi cấm kỵ:** Chấm Javen (Clo phản ứng với muối nhôm và protein mồ hôi làm vết nách chuyển sang **màu vàng cam rực hơn và cứng hơn**!).
+
+### Ca 4: Vết Nước tiểu & Mùi khai trên chăn ga, đệm
+- **Bản chất:** Axit uric (tạo tinh thể khó tan khi khô — nguồn gốc gây mùi khai dai dẳng) + Amoniac + sắc tố vàng.
+- **Quy trình chuẩn:**
+  1. Xả ngập nhiều **nước lạnh** trước để rửa trôi tối đa Amoniac và muối hòa tan.
+  2. Ngâm 30 phút với nước giặt giàu **Enzyme** (hoặc dung dịch khử mùi sinh học / Axit Citric loãng để hòa tan tinh thể axit uric).
+  3. Giặt chính kèm **Tẩy Oxy ấm 40–45°C** để diệt khuẩn và bay sạch vết ố vàng.
+- **❌ Lỗi cấm kỵ:** Ngâm thẳng chăn khai nước tiểu vào chậu Javen (sinh khí Chloramine độc và không phân hủy hết tinh thể axit uric nên sấy nóng lên lại bốc mùi khai!).
+
+---
+
+## NHÓM B: VẾT BẨN GỐC DẦU MỠ & BÃ NHỜN (4 ca phổ biến nhất)
+*Quy tắc chung của cả nhóm B: **CHẤM CHẤT BÓC MỠ LÚC VẢI ĐANG KHÔ** — không bao giờ sấy trước khi vết dầu sạch hẳn!*
+
+### Ca 5: Dầu ăn, Mỡ động vật, Nước lẩu, Bơ
+- **Bản chất:** Lipid kỵ nước, bám cực chặt trên vải **Polyester & Poly-Cotton**.
+- **Quy trình chuẩn:**
+  1. Thấm bớt dầu thừa bằng khăn giấy khô (nếu vết mới).
+  2. **Lúc vải đang KHÔ**, bôi trực tiếp **Chất bóc dầu mỡ (hoặc nước rửa chén đậm đặc không màu + Enzyme Lipase)** phủ kín vết dầu, dùng ngón tay hoặc bàn chải lông siêu mềm xoa nhẹ cho thấm sâu, ủ 10–15 phút.
+  3. Giặt bằng **nước ấm 40–50°C** (với Cotton/Poly). Nếu vết nước lẩu còn vệt đỏ của ớt/điều → ngâm tiếp **Tẩy Oxy ấm** để đánh bay sắc tố.
+- **❌ Lỗi cấm kỵ:** Giặt nước lạnh rồi cho sấy luôn (dầu sẽ loang rộng thành mảng thâm tối màu vĩnh viễn).
+
+### Ca 6: Cổ áo & Tay áo sơ mi đen bóng (Bã nhờn + Bụi mịn)
+- **Bản chất:** Lớp bã nhờn cơ thể kết hợp tế bào chết và bụi đường, bị nhiệt bàn là ép chặt vào thớ vải cổ áo.
+- **Quy trình chuẩn:**
+  1. Lúc cổ áo **đang khô**, quét dung dịch **bóc dầu mỡ kiềm nhẹ / tiền xử lý cổ áo có Enzyme** dọc đường gập cổ.
+  2. Ủ 10 phút, dùng bàn chải lông mềm **gõ nhẹ (không chà rách vải)** theo chiều sợi dệt.
+  3. Giặt nước ấm 40–45°C kèm 1 muỗng **Tẩy Oxy bột** để trả lại độ sáng tự nhiên.
+- **❌ Lỗi cấm kỵ:** Dùng bàn chải cứng chà mạnh làm sờn rách mép cổ áo sơ mi; hoặc ngâm Javen làm cổ áo sơ mi Poly-Cotton ngả vàng xỉn.
+
+### Ca 7: Son môi, Kem nền, Phấn trang điểm
+- **Bản chất:** Hỗn hợp **Sáp + Dầu nền + Hạt màu khoáng (Oxit sắt/Titan)**.
+- **Quy trình chuẩn:**
+  1. Dùng dao nhựa gạt nhẹ phần son/kem dày trên bề mặt (không miết xuống).
+  2. Lót khăn giấy dày bên dưới, chấm **Dung môi bóc dầu (hoặc dung môi tẩy trang không dầu / chất bóc mỡ)** từ **mặt sau** để đẩy hạt màu sang khăn giấy.
+  3. Ủ thêm nước giặt có Enzyme Lipase 10 phút rồi giặt nước ấm 35–40°C.
+- **❌ Lỗi cấm kỵ:** Chà trực tiếp mặt trước làm hạt màu khoáng ăn sâu vào giữa các sợi vải (nhất là trên cổ áo sơ mi trắng).
+
+### Ca 8: Dầu nhớt xe máy, Mỡ bò, Nhựa đường
+- **Bản chất:** Dầu khoáng nặng + muội than đen (cực kỳ khó tan trong nước).
+- **Quy trình chuẩn:**
+  1. Lót nhiều lớp khăn giấy dưới vết bẩn.
+  2. Chấm **Dung môi gốc dầu chuyên dụng (P.O.G / dầu thông / dung môi tẩy dầu nhớt)** để hòa tan nhựa/mỡ, thấm liên tục vào khăn giấy cho tới khi không còn ra màu đen.
+  3. Bôi **Chất bóc dầu mỡ** lên vùng vừa chấm dung môi để nhũ hóa sạch lớp dung môi gốc dầu, ủ 10 phút rồi giặt ấm 45°C.
+- **❌ Lỗi cấm kỵ:** Bỏ quần dính dầu nhớt vào giặt chung mẻ đồ khác (dầu nhớt sẽ bám sang toàn bộ lồng máy và làm bẩn cả mẻ đồ!).
+
+---
+
+## NHÓM C: VẾT BẨN GỐC SẮC TỐ & TANNIN (6 ca gặp hàng ngày)
+*Quy tắc chung của cả nhóm C: **TRÁNH XÀ PHÒNG CỤC KIỀM MẠNH CHÀ TRƯỚC** — kiềm có thể phản ứng với Tannin làm vết bẩn chuyển sang màu xám/đỏ khó tẩy!*
+
+### Ca 9: Cà phê & Trà (Chè mạn, Trà sữa)
+- **Bản chất:** Sắc tố Tannin thực vật (nếu là trà sữa/cà phê sữa thì có thêm Protein & Chất béo của sữa).
+- **Quy trình chuẩn:**
+  1. Xả nước lạnh đẩy bớt sắc tố tự do. (Nếu có sữa → xử lý nhanh Enzyme ở bước này).
+  2. Pha dung dịch **Tẩy Oxy ấm 45–55°C** (với Cotton/Poly), ngâm 20–40 phút cho đến khi vết mờ hẳn.
+  3. Nếu vết trà cũ còn ngả nâu nhẹ: chấm nhẹ dung dịch **Axit Citric/giấm loãng** rồi xả sạch và giặt lại.
+- **❌ Lỗi cấm kỵ:** Chà xà phòng cục kiềm mạnh lên vết trà/cà phê mới (làm cố định sắc tố Tannin).
+
+### Ca 10: Rượu vang đỏ & Nước trái cây (Thanh long, Nho, Dâu, Xoài)
+- **Bản chất:** Sắc tố Anthocyanin / Tannin tự nhiên, rất nhạy với pH.
+- **Quy trình chuẩn:**
+  1. Xả ngay dưới vòi nước lạnh (càng sớm càng dễ ra 100%).
+  2. Ngâm **Tẩy Oxy ấm 45–50°C** (hoặc chấm $\text{H}_2\text{O}_2$ 3% trực tiếp trên vết nhỏ sau khi test màu) trong 20–30 phút.
+  3. Giặt sạch và kiểm tra dưới ánh sáng trắng trước khi sấy.
+- **Lưu ý:** Nhiều nước ép trái cây (như xoài, táo, đào) lúc mới dính **không có màu**, nhưng khi gặp nhiệt sấy sẽ oxy hóa chuyển sang **vết nâu sậm rất khó tẩy** (vết đường caramel hóa)!
+
+### Ca 11: Mốc đen mùa nồm ẩm (Chăn ga, Quần áo để ẩm trong giỏ)
+- **Bản chất:** Nấm mốc ăn sâu vào sợi Cellulose, để lại chấm đen li ti (sắc tố Melanin của nấm).
+- **Quy trình chuẩn:**
+  1. Phơi/chải khô sơ ngoài trời (đeo khẩu trang) để loại bỏ bào tử mốc bề mặt.
+  2. **Với đồ màu hoặc vải pha (Poly/Spandex):** Ngâm **Tẩy Oxy bột (ưu tiên loại có TAED) pha nước ấm 50–60°C** trong 1–2 tiếng (kiểm tra độ bền màu trước). Có thể lặp lại 2 lần với mốc nặng.
+  3. **Với 100% Cotton trắng trơn bị mốc đen nặng:** Nếu Tẩy Oxy không kéo hết, pha loãng **Tẩy Clo (Javen 5%: 40ml / 10L nước mát)** ngâm tối đa 10–15 phút, xả thật nhiều nước rồi giặt lại bình thường.
+- **❌ Lỗi cấm kỵ:** Ngâm Javen trên áo màu, áo có Spandex hoặc để quá 20 phút làm mục vải.
+
+### Ca 12: Vết Nghệ, Cà ri, Sa tế
+- **Bản chất:** Sắc tố **Curcumin** tan trong dầu + lớp dầu ăn đi kèm.
+- **Quy trình chuẩn:**
+  1. **Bóc dầu trước** bằng chất bóc mỡ/nước rửa chén lúc vải khô, xả sạch.
+  2. Ngâm **Tẩy Oxy ấm 45–50°C** 30 phút.
+  3. **Vũ khí bí mật hoàn toàn miễn phí:** Phơi vùng vết nghệ ra **nắng tự nhiên 1–2 tiếng** — tia UV từ ánh nắng mặt trời tự phân hủy phân tử Curcumin màu vàng cực kỳ hiệu quả mà không làm hại vải!
+- **❌ Lỗi cấm kỵ:** Dùng kiềm mạnh chà trước (Curcumin là chất chỉ thị pH — gặp kiềm sẽ đổi ngay từ màu vàng sang **màu đỏ gạch sậm** rất khó xử lý!).
+
+### Ca 13: Nhựa chuối, Nhựa cây, Nhựa mít
+- **Bản chất:** Nhựa mủ hữu cơ chứa Tannin + hợp chất cao su tự nhiên, gặp không khí và nước sẽ oxy hóa thâm đen cực nhanh.
+- **Quy trình chuẩn:**
+  1. Tuyệt đối **không nhúng nước ngay**.
+  2. Chấm **Dung môi hữu cơ (Cồn 90° hoặc dung môi tẩy nhựa/dầu thông)** để hòa tan lớp nhựa dính, thấm liên tục vào khăn giấy bên dưới.
+  3. Sau khi hết cảm giác dính nhựa, bóc mỡ rửa sạch dung môi rồi ngâm **Tẩy Oxy ấm 50°C** để đánh tan phần sắc tố thâm đen còn lại.
+- **❌ Lỗi cấm kỵ:** Giặt ngay với bột giặt thường trong nước lạnh (làm nhựa đông cứng đen sì, bám chết vào sợi vải).
+
+### Ca 14: Vết Cỏ xanh (Quần áo trẻ em, Đồ thể thao)
+- **Bản chất:** Chất diệp lục (Chlorophyll) + Protein thực vật + sáp lá cây.
+- **Quy trình chuẩn:**
+  1. Chấm dung dịch **Enzyme** (hoặc cồn 70° nếu vết rất xanh đậm trên Cotton/Poly) để phá lớp sáp và chất diệp lục.
+  2. Giặt nước mát/ấm 35–40°C kèm **Tẩy Oxy**.
+- **❌ Lỗi cấm kỵ:** Giặt nước quá nóng ngay từ đầu làm khóa phần protein thực vật.
+
+---
+
+## NHÓM D: VẾT BẨN KHOÁNG & KIM LOẠI (2 ca cực hay bị hỏng vì Javen)
+
+### Ca 15: Vết Rỉ sắt & Ố phèn nước giếng khoan
+- **Bản chất:** Oxit sắt ($\text{Fe}_2\text{O}_3$) không tan.
+- **Quy trình chuẩn:**
+  1. Làm ẩm nhẹ vết rỉ bằng nước sạch.
+  2. Nhỏ trực tiếp **dung dịch Axit Oxalic / Tẩy rỉ sắt chuyên dụng** (đeo găng tay nitrile). Quan sát 1–5 phút sẽ thấy vết cam nâu nhạt dần rồi biến mất hoàn toàn.
+  3. **BẮT BUỘC:** Xả ngay dưới vòi nước sạch chảy mạnh ít nhất 60 giây, sau đó giặt lại bằng nước giặt thường (kiềm nhẹ) để **trung hòa 100% axit dư** trước khi sấy.
+- **❌ Lỗi cấm kỵ:** Chấm Javen trước hoặc trộn Javen với tẩy rỉ sắt (vừa khóa vết ố vĩnh viễn vừa sinh khí Clo độc!).
+
+### Ca 16: Vết ố màu cam gạch từ Kem chống nắng (Avobenzone)
+- **Bản chất:** Phức hợp giữa chất chống nắng Avobenzone + dầu dưỡng + ion sắt trong nước giặt.
+- **Quy trình chuẩn:**
+  1. Xử lý lớp sắt trước bằng **Tẩy rỉ sắt (Axit Oxalic loãng)** → xả thật sạch trung hòa.
+  2. Bóc lớp dầu kem chống nắng bằng **Chất bóc mỡ lúc vải ráo** → giặt nước ấm kèm **Tẩy Oxy**.
+- **❌ Lỗi cấm kỵ:** Dùng Tẩy Clo (làm vết kem chống nắng chuyển cam đỏ đậm gấp 3 lần!).
+
+---
+
+## NHÓM E: MỰC, KEO & LOANG MÀU (4 ca đòi hỏi khéo tay)
+
+### Ca 17: Mực bút bi (Mực gốc dầu)
+- **Quy trình chuẩn:**
+  1. Đặt **khăn giấy trắng dày** bên dưới vết mực (ngăn thấm sang mặt sau áo).
+  2. Dùng tăm bông hoặc chai đầu nhỏ chấm **Cồn 90° / Isopropanol (hoặc dung môi tẩy mực chuyên dụng)** từng giọt một từ **viền ngoài vào tâm vết mực**, ấn nhẹ khăn giấy sạch lên trên để hút mực ra.
+  3. Dịch chuyển khăn giấy sang chỗ sạch liên tục cho tới khi hết mực.
+  4. Bôi chút chất bóc mỡ lên vị trí vừa tẩy rồi giặt lại bình thường.
+- **❌ Lỗi cấm kỵ:** Xoa tròn làm mực lan rộng thành mảng xanh lớn; hoặc ngâm áo vào chậu nước ngay khi mới dính mực.
+
+### Ca 18: Mực bút dạ dầu (Permanent Marker) / Mực dấu
+- **Quy trình chuẩn:** Tương tự Ca 17 nhưng cần dung môi mạnh hơn (**Isopropanol 99% hoặc dung môi tẩy mực chuyên dụng**, tuyệt đối test gấu áo trước và tránh vùng có hình in decal/lót Acetate). Làm kiên nhẫn từng lớp, thấm hút liên tục sang khăn giấy.
+
+### Ca 19: Kẹo cao su & Keo dán (Keo nến, Băng dính, Keo 502)
+- **Với Kẹo cao su / Sáp nến:** Chườm đá lạnh (hoặc xịt bình lạnh) cho kẹo đông cứng giòn → dùng dao cùn cạy bỏ tối đa mảng lớn → chấm cồn/dung môi tẩy keo để hòa tan phần dính còn sót → bóc mỡ và giặt lại.
+- **Với Keo 502 (Cyanoacrylate):** Chỉ có **Acetone** mới làm mềm được keo 502 — nhưng **CHỈ DÙNG TRÊN COTTON/POLYESTER TRẮNG KHÔNG HÌNH IN, KHÔNG LÓT ACETATE**. Nếu dính trên vải lụa, len, áo gió, đồ có hình in → **từ chối hoặc báo khách rủi ro hỏng vải 80%** trước khi chạm vào!
+
+### Ca 20: Áo trắng / Đồ sáng màu bị LOANG MÀU (Lem màu từ áo khác)
+- **Bản chất:** Thuốc nhuộm tự do từ quần áo phai màu bám lên bề mặt vải sáng.
+- **Quy trình chuẩn:**
+  1. **KHÔNG sấy khô** món đồ vừa bị loang màu (nhiệt sấy sẽ cố định thuốc nhuộm lem!).
+  2. **Với đồ 100% trắng trơn:** Pha **Chất khử (*Sodium Hydrosulfite* / bột tẩy loang màu)** trong chậu **nước ấm 50–60°C** ở nơi thật thoáng gió, nhúng áo vào đảo đều 5–15 phút sẽ thấy lớp màu hồng/xanh lem nhả ra nhanh chóng → xả sạch nhiều nước và giặt lại.
+  3. **Với đồ màu sáng có họa tiết:** Chỉ dùng **Tẩy Oxy ấm + Giấy hút màu (Color Catcher)** giặt lại ngay khi đồ còn ướt để kéo bớt màu lem mà không làm bạc màu gốc của áo.
+
+---
+
+## Ghi nhớ cho chủ tiệm — Chương 6
+- **Nước lạnh cho Protein (máu, sữa, trứng) · Vải khô cho Dầu mỡ · Axit trước rồi mới xả sạch cho Rỉ sắt & Ố nách · Nắng UV cho Nghệ · Chất khử cho Loang màu.**
+- **80% thành công của tẩy điểm nằm ở việc KHÔNG LÀM VẾT BẨN TỆ HƠN** trước khi dùng đúng thuốc (không sấy nóng, không chà mạnh, không chấm Javen bừa bãi).
+
+
+---
+
+# CHƯƠNG 7: KỸ THUẬT BÀN TẨY ĐIỂM CHUẨN CHUYÊN NGHIỆP & QUY TRÌNH VẬN HÀNH (SOP) TRÁNH ĐỀN ĐỒ
+
+Bạn không cần bỏ ra hàng chục triệu mua bàn tẩy điểm hút chân không công nghiệp ngay từ ngày đầu. Một tiệm giặt dân sinh chỉ cần **1 góc bàn mặt inox/đá phẳng rộng 60×80cm, gần vòi nước, có quạt thông gió, 6 chai hóa chất cốt lõi và 5 kỹ thuật tay chuẩn** là đã xử lý gọn 90% ca khó an toàn như thợ lành nghề.
+
+---
+
+## 7.1. Bộ 6 chai hóa chất cốt lõi cho bàn tẩy điểm tiệm dân sinh (Không mua thừa!)
+
+Thay vì để 15–20 chai lọ lộn xộn khiến nhân viên mới hay cầm nhầm, hãy chuẩn hóa bàn tẩy chỉ còn đúng **6 chai đầu nhỏ giọt (250–500ml)** được dán nhãn màu cực rõ:
+
+| Mã chai | Màu nhãn | Hoạt chất bên trong | Nhóm pH | Dùng cho vết bẩn nào? |
+| :-: | --- | --- | :---: | --- |
+| **Chai 01** | 🟢 Xanh lá | **Chất bóc dầu mỡ + Enzyme Lipase/Protease** (hoặc nước giặt đậm đặc giàu Enzyme) | Kiềm nhẹ (8–9) | Cổ áo đen, dầu ăn, mỡ, máu, sữa, mồ hôi *(chấm lúc vải khô cho mỡ; nước lạnh cho máu)* |
+| **Chai 02** | 🔵 Xanh dương | **Tẩy Oxy lỏng ($\text{H}_2\text{O}_2$ 3–6%)** *(chai tối màu)* | Axit nhẹ (4–5) | Chấm điểm máu khô, cà phê, trà, nước trái cây, ố vàng nhẹ an toàn màu |
+| **Chai 03** | 🟡 Vàng | **Tẩy Oxy dạng bột (*Sodium Percarbonate*, ưu tiên có TAED)** *(hộp khô kín)* | Kiềm vừa (10) | Ngâm ấm 45–60°C tẩy mốc đồ màu/trắng, làm sáng chăn ga, tẩy cổ áo & nách áo |
+| **Chai 04** | 🟠 Cam | **Axit tẩy rỉ sắt (*Axit Oxalic* / Tẩy rỉ chuyên dụng)** + 1 hũ **Axit Citric** | Axit mạnh (1–3) | Rỉ sắt, phèn nước giếng, kem chống nắng Avobenzone, phá muối nhôm ố nách *(BẮT BUỘC xả trung hòa)* |
+| **Chai 05** | 🟣 Tím | **Dung môi hữu cơ (Cồn IPA 90° / Dung môi tẩy mực–nhựa P.O.G)** | Trung tính | Mực bút bi, nhựa cây, dầu nhớt, kẹo cao su, son môi *(tránh hình in decal & lót Acetate)* |
+| **Chai 06** | 🔴 Đỏ *(Cất kệ riêng)* | **Tẩy Clo (Javen 5%)** & **Chất khử (*Sodium Hydrosulfite*)** | Kiềm mạnh / Khử | **Chỉ chủ tiệm hoặc thợ cứng dùng:** Javen chỉ cho Cotton trắng 100% mốc nặng; Chất khử chỉ để cứu đồ trắng loang màu |
+
+**Bộ dụng cụ đi kèm (chưa tới 200.000đ):**
+- 1 chiếc thìa/dao nhựa đầu tròn (gạt bớt vết bẩn đặc mà không xước vải).
+- 2 chiếc bàn chải tẩy điểm lông siêu mềm (1 chiếc cho đồ trắng, 1 chiếc cho đồ màu) — **cấm dùng bàn chải chà sàn lông cứng**.
+- 1 cuộn khăn giấy trắng không mùi dày (hoặc chồng khăn cotton trắng sạch chuyên lót dưới vết bẩn).
+- 1 bình xịt phun sương nước sạch + 1 cuộn giấy quỳ tím đo pH + 1 hộp găng tay Nitrile.
+
+---
+
+## 7.2. Năm kỹ thuật tay "sống còn" trên bàn tẩy điểm (Theo chuẩn DLI)
+
+1. **Kỹ thuật Lót khăn bên dưới & Đẩy vết từ mặt sau (Back-Flushing):**
+   - Với vết mực, son môi, dầu nhớt, máu: **lật trái món đồ**, đặt khăn giấy trắng dày sát ngay dưới mặt phải của vết bẩn, rồi chấm hóa chất từ mặt sau. Lực thẩm thấu sẽ **đẩy hạt bẩn đi ngược ra ngoài vào khăn giấy**, thay vì ép nó xuyên sâu qua cả 2 mặt vải.
+2. **Kỹ thuật Thấm (Blot) & Gõ nhẹ (Tamping) — TUYỆT ĐỐI KHÔNG CHÀ XÁT:**
+   - Khi chà bàn chải qua lại mạnh tay, sợi Cotton/Linen bị xù lông bạc trắng, sợi Lụa bị xước bóng, sợi Rayon bị rách bục. Hãy chỉ **ấn nhẹ khăn trắng để hút bẩn** hoặc **cầm bàn chải gõ thẳng đứng nhẹ nhàng** (như gõ nhịp) để hóa chất thấm đều vào thớ sợi.
+3. **Kỹ thuật Khoanh vùng từ ngoài vào trong (Outside-In):**
+   - Với mực và dầu mỡ, luôn chấm từ **mép ngoài vết bẩn thu dần vào tâm** để khóa vết không bị loang rộng ra xung quanh.
+4. **Kỹ thuật Tán viền chống quầng (Feathering):**
+   - Với vải sáng màu, lụa, hoặc áo khoác mỏng rất dễ bị **quầng viền nước** sau khi tẩy điểm. Khi chấm xong, dùng bông ẩm vắt ráo chấm nhẹ lan đều ra vùng vải xung quanh để xóa ranh giới sắc nét giữa vùng ướt và vùng khô, rồi sấy gió mát (hoặc cho vào giặt cả chiếc ngay).
+5. **Kỹ thuật Trung hòa pH bắt buộc (Neutralization):**
+   - Dùng **Nhóm Axit** (Chai 04) xong → xả nước lã 60 giây → chấm nhẹ nước giặt kiềm nhẹ (Chai 01) để trung hòa hết axit rồi mới giặt/sấy.
+   - Dùng **Nhóm Kiềm mạnh / Clo** (Chai 06) xong → xả ít nhất 2 lượt nước sạch → giặt lại bằng nước giặt thường, nếu là ga gối trắng khách sạn thì dùng bước xả cuối có tính axit nhẹ (nước xả hoặc axit citric rất loãng) để đưa vải về pH 5.5–6.5 êm da và chống ố vàng.
+
+---
+
+## 7.3. Quy trình 5 bước Tiếp nhận đồ khó & Bảo vệ tiệm trước rủi ro đền đồ (Intake SOP)
+
+Rất nhiều vụ tranh cãi và đền đồ oan tại tiệm giặt xảy ra không phải vì thợ làm hỏng, mà vì **đồ khách mang đến đã có sẵn vết rách nhỏ, lớp giả da đã lão hóa sẵn, hoặc ở nhà khách đã lỡ chấm Javen lên trước** nhưng lúc nhận đồ tiệm không kiểm tra kỹ!
+
+Hãy áp dụng **SOP 5 bước nhận đồ khó** (chỉ mất thêm 1 phút lúc nhận đồ):
+1. **Kiểm tra nhanh 4 điểm vàng ngay trước mặt khách:** Cổ áo/nách áo (xem có bị ố vàng hay sờn sẵn không) · Tem mác thành phần vải · Cúc/khóa kéo/hình in decal/viền da · Các vết bẩn lớn.
+2. **Hỏi 2 câu lịch sự:** *"Vết này bị dính lâu chưa anh/chị? Ở nhà mình đã thử chấm thuốc tẩy hay giặt qua lần nào chưa ạ?"* (Nếu khách đã tự chấm Javen hoặc sấy qua rồi, bạn biết ngay xác suất sạch tối đa chỉ 50–70% để báo trước!).
+3. **Chụp 1–2 tấm ảnh hiện trạng (lưu vào nhóm Zalo nội bộ của tiệm kèm mã bill):** Đặc biệt bắt buộc với **áo phao lông vũ, áo dạ, áo vest, váy lụa, đồ hiệu, đồ da/giả da, và mọi ca nhận tẩy điểm nặng**.
+4. **Báo rõ kỳ vọng trung thực (Không hứa bừa "sạch 100%"):**
+   - *Câu mẫu chuẩn chuyên nghiệp:* *"Dạ vết này dính trên vải [tên vải] khá nhạy cảm nên bên em sẽ ưu tiên phương án giữ an toàn sợi vải và màu trước, khả năng sạch dự kiến khoảng 70–90% chứ không dám dùng thuốc mạnh quá kẻo mục áo của anh/chị ạ. Nếu anh/chị đồng ý thì em nhận xử lý nhé!"*
+5. **Ghi chú ngắn lên phiếu nhận đồ / tin nhắn Zalo xác nhận:** Ví dụ *"Áo trắng có vết rỉ sắt cũ ở ngực, khách đồng ý tẩy theo mức an toàn vải"*.
+
+---
+
+## Ghi nhớ cho chủ tiệm — Chương 7
+- Bàn tẩy điểm chỉ cần **6 chai cốt lõi dán nhãn màu rõ ràng** — ít chai giúp nhân viên mới không bao giờ cầm nhầm.
+- **Lót khăn bên dưới — Thấm từ ngoài vào trong — Không chà mạnh — Xả trung hòa ngay sau axit.**
+- **1 tấm ảnh chụp hiện trạng lúc nhận đồ + 1 câu báo trước rủi ro trung thực** bảo vệ tiệm khỏi 95% tranh cãi đền đồ.
+
+---
+
+# CHƯƠNG 8: KINH TẾ HỌC TẨY ĐIỂM, CHỌN MUA HÓA CHẤT & BỘ 15 TÌNH HUỐNG ĐÀO TẠO THỢ
+
+## 8.1. Bài toán kinh tế: Khi nào NÊN nhận ca tẩy điểm và khi nào NÊN TỪ CHỐI khéo?
+
+Một chiếc áo sơ mi bình thường giặt theo cân chỉ mang về cho tiệm **5.000–10.000đ**, nhưng nếu lỡ làm hỏng vì cố tẩy một vết mực hay vết rỉ sắt miễn phí, số tiền đền có thể là **500.000 – 2.000.000đ** (bằng tiền công giặt của 100–200 kg quần áo!).
+
+### Nguyên tắc tính giá & ra quyết định
+1. **Tách riêng dịch vụ "Giặt thường" và "Tẩy điểm chuyên sâu":**
+   - Giặt thường (tính kg): chỉ bao gồm tiền xử lý nhẹ cổ áo/tay áo bằng nước giặt.
+   - Tẩy điểm chuyên sâu (mốc nặng, rỉ sắt, máu khô, mực, loang màu, ố nách cứng): **báo giá riêng 20.000 – 80.000đ/món** tùy độ khó và kích thước (chăn/đệm cao hơn), có thỏa thuận trước với khách.
+   - *Chi phí hóa chất thực tế* cho 1 ca tẩy điểm chỉ tốn **1.500 – 5.000đ**, phần còn lại là **tiền công tay nghề và quỹ dự phòng rủi ro**.
+2. **4 trường hợp NÊN TỪ CHỐI KHÉO để bảo vệ uy tín và túi tiền:**
+   - Áo giả da (Simili/PU) đã có dấu hiệu rạn nứt li ti (chắc chắn sẽ nổ toạc ngay khi chạm nước).
+   - Đồ hiệu đắt tiền (> 5–10 triệu) làm từ Lụa/Cashmere/Da lộn dính vết mực, sơn hoặc keo 502 mà tiệm không có máy giặt khô dung môi chuyên dụng.
+   - Vết bẩn khách tự thú nhận đã dùng Javen chấm rồi sấy khô cháy vàng trên đồ màu/Polyester.
+   - Khách yêu cầu **"phải cam kết sạch 100% như mới, không sạch không trả tiền"** trên những vết bẩn cũ không rõ nguồn gốc.
+
+---
+
+## 8.2. Mười câu hỏi chủ tiệm nên đặt cho nhà cung cấp hóa chất tẩy & Cách đọc SDS trong 1 phút
+
+Khi mua bất kỳ chai/can hóa chất tẩy mới nào, đừng chỉ nghe người bán nói *"cái này tẩy mạnh lắm, vết gì cũng ra"*. Hãy hỏi thẳng **10 câu sau** (hoặc yêu cầu gửi tờ **SDS — Safety Data Sheet / Phiếu An toàn Hóa chất**):
+
+1. **Hoạt chất chính của chai này là gì?** (Clo, Oxy lỏng, Sodium Percarbonate, Axit Oxalic, Axit Fluohydric, Kiềm NaOH hay Dung môi?)
+2. **Độ pH của dung dịch ở dạng nguyên chất và sau khi pha loãng là bao nhiêu?**
+3. **Có dùng được trên đồ màu và vải có pha Spandex không?**
+4. **Nhiệt độ nước tối ưu để hóa chất phát huy tác dụng là bao nhiêu độ?** (Đặc biệt quan trọng với bột tẩy Oxy mùa đông — hỏi rõ có chứa chất hoạt hóa **TAED** không).
+5. **Có chứa Enzyme Protease không?** (Để biết có dùng được cho đồ Len, Lụa, Lông vũ hay không).
+6. **Tỷ lệ pha loãng chuẩn là bao nhiêu ml cho 10 lít nước, và thời gian ngâm tối đa bao nhiêu phút?**
+7. **Sau khi tẩy xong có bắt buộc phải xả trung hòa bằng axit/kiềm không?**
+8. **Chai này kỵ trộn với nhóm hóa chất nào?**
+9. **Thời hạn sử dụng sau khi mở nắp là bao lâu?** *(Lưu ý: Tẩy Clo và Tẩy Oxy lỏng mất hoạt tính rất nhanh sau 6–12 tháng nếu bảo quản nóng/sáng!)*
+10. **Có tờ SDS (Phiếu an toàn hóa chất) ghi rõ mục 2 (Cảnh báo nguy hại), mục 3 (Thành phần), mục 8 (Bảo hộ PPE) và mục 10 (Chất tương kỵ) không?**
+
+> **Cách đọc nhanh tờ SDS trong 60 giây:** Không cần đọc hết 16 mục. Chủ tiệm chỉ cần nhìn đúng **4 mục**: **Mục 3** (Thành phần hóa chất gốc) · **Mục 8** (Cần đeo găng tay/khẩu trang gì) · **Mục 9** (Độ pH) · **Mục 10** (Stability & Reactivity — **Cấm trộn với chất gì**).
+
+---
+
+## 8.3. Bộ 15 câu hỏi trắc nghiệm tình huống đào tạo nhân viên mới đứng bàn tẩy
+
+*(Chủ tiệm có thể in ra cho nhân viên mới làm bài kiểm tra trước khi giao quyền cầm chai hóa chất tẩy — đạt từ 13/15 câu mới được tự tay xử lý đồ khách!)*
+
+1. **Khách mang chiếc áo trắng ghi tem `96% Cotton, 4% Elastane` bị lấm chấm mốc nhẹ. Bạn có được ngâm Javen pha loãng không?**
+   - *Đáp án:* **KHÔNG.** Vì có 4% Elastane (Spandex) — Clo sẽ làm đứt sợi chun, chảy nhão áo. Phải dùng **Tẩy Oxy ấm ≤ 40–45°C**.
+2. **Áo sơ mi trắng dính 1 chấm màu cam nâu ở vai do phơi móc sắt. Nên chấm Javen hay Axit tẩy rỉ sắt trước?**
+   - *Đáp án:* **Axit tẩy rỉ sắt (Axit Oxalic)** trước, sau đó xả thật kỹ và giặt trung hòa. Tuyệt đối không chấm Javen kẻo khóa vết ố nâu vĩnh viễn.
+3. **Vừa chấm thuốc tẩy rỉ sắt lên áo Cotton trắng nhưng vết chưa sạch hẳn, nhân viên định đổ thêm Javen vào cùng chậu cho mạnh. Chuyện gì sẽ xảy ra?**
+   - *Đáp án:* **CỰC KỲ NGUY HIỂM** — Axit + Javen sinh **khí Clo ($\text{Cl}_2$) độc cấp tính** gây bỏng phổi, đồng thời khóa chặt vết rỉ. Phải dừng ngay!
+4. **Khách mang chiếc áo trắng dính vết máu mới. Bước đầu tiên dùng nước nóng 50°C hay nước lạnh?**
+   - *Đáp án:* **Nước lạnh (< 30°C)** + Enzyme Protease. Nước nóng làm đông chín protein máu, khóa chặt vào vải vĩnh viễn.
+5. **Tại sao áo khoác gió chống thấm (Nylon DWR) giặt xong phải tuyệt đối bỏ qua bước nước xả vải?**
+   - *Đáp án:* Chất làm mềm (cationic) trong nước xả phủ lớp màng sáp che lấp lớp trượt nước DWR, làm áo mất hoàn toàn tính chống thấm.
+6. **Chăn bông dính nhiều nước tiểu trẻ nhỏ khai nồng. Có nên ngâm thẳng vào chậu Javen đậm đặc để khử mùi không?**
+   - *Đáp án:* **KHÔNG.** Amoniac trong nước tiểu + Javen sinh **khí Chloramine độc**, lại không phá hết tinh thể axit uric. Phải xả ngập nước lạnh trước → ngâm Enzyme / Axit Citric loãng → giặt kèm Tẩy Oxy ấm.
+7. **Áo sơ mi trắng bị vàng cứng hai bên nách do lăn khử mùi. Chấm Javen vào sẽ ra sao?**
+   - *Đáp án:* Vết nách sẽ **chuyển sang màu vàng cam đậm hơn và cứng hơn**. Đúng cách là ngâm Axit nhẹ (Citric/giấm) phá muối nhôm → xả thật sạch → rồi mới ngâm Tẩy Oxy ấm.
+8. **Áo phao lông vũ tự nhiên có được giặt bằng nước giặt phổ thông giàu Enzyme và phơi gió tự nhiên mùa nồm không?**
+   - *Đáp án:* **KHÔNG.** Enzyme Protease và kiềm mạnh phá hủy tơ lông vũ & rửa trôi lớp dầu tự nhiên; phơi ẩm không khô lõi sẽ gây mốc và bốc mùi hôi thối. Phải dùng nước giặt trung tính không Protease + sấy nhiệt thấp kèm bóng sấy.
+9. **Bột tẩy Oxy (Sodium Percarbonate) đổ vào chậu nước lạnh 18°C mùa đông ngâm 1 tiếng nhưng không thấy trắng. Tại sao?**
+   - *Đáp án:* Bột tẩy Oxy (không có TAED) hoạt động rất yếu ở nhiệt độ thấp < 25°C. Cần hòa tan trong **nước ấm 45–60°C** (với vải chịu nhiệt).
+10. **Áo thun trắng dính 1 giọt keo 502 ngay sát hình in decal nhựa. Có nên dùng Acetone chấm vào không?**
+    - *Đáp án:* **KHÔNG.** Acetone sẽ làm chảy nhũn và bong tróc toàn bộ hình in decal (và làm chảy lớp lót Acetate của áo vest).
+11. **Vết dầu ăn bắn lên áo sơ mi Poly-Cotton. Nên nhúng ướt áo trước hay bôi chất bóc mỡ lúc vải đang khô?**
+    - *Đáp án:* **Bôi chất bóc mỡ lúc vải ĐANG KHÔ**, ủ 10 phút rồi mới giặt nước ấm 40°C.
+12. **Áo trắng bị dính vết nghệ cà ri. Sau khi bóc dầu và ngâm Tẩy Oxy vẫn còn vệt vàng nhạt, mẹo nào vừa miễn phí vừa cực hiệu quả?**
+    - *Đáp án:* **Phơi nắng tự nhiên 1–2 tiếng** để tia UV phân hủy sắc tố Curcumin (tuyệt đối không chà kiềm mạnh kẻo vết nghệ hóa đỏ gạch).
+13. **Mẻ đồ trắng lỡ bị giặt lẫn 1 chiếc tất đỏ làm cả mẻ nhuốm màu hồng. Có nên cho vào máy sấy khô rồi tính sau không?**
+    - *Đáp án:* **KHÔNG BAO GIỜ SẤY KHÔ!** Nhiệt sấy sẽ khóa chặt màu lem. Giữ nguyên đồ ướt, ngâm ngay trong chậu nước ấm 50–60°C pha **Chất khử (*Sodium Hydrosulfite*)** nơi thoáng gió trong 5–15 phút.
+14. **Vừa chấm xong tẩy rỉ sắt (Axit) trên quần Cotton, vết đã sạch bong. Nhân viên vắt sơ rồi cho vào máy sấy 65°C luôn. Rủi ro gì sẽ xảy ra?**
+    - *Đáp án:* Axit còn đọng trong sợi gặp nhiệt sấy cô đặc lại sẽ **ăn thủng lỗ tròn trên vải Cotton**. Bắt buộc xả nước sạch 60 giây + giặt trung hòa trước khi sấy.
+15. **Lỡ làm ướt đẫm váy lụa/Viscose rồi dùng bàn chải chà mạnh vào vết bẩn. Hậu quả là gì?**
+    - *Đáp án:* Viscose mất 40–50% độ bền khi ướt → dễ rách bục/giãn phom; Lụa bị xước lớp bóng tạo mảng trắng mờ vĩnh viễn. Chỉ thấm nhẹ (blot), không chà!
+
+---
+
+# PHỤ LỤC TRA CỨU NHANH (IN 1 TRANG DÁN TƯỜNG KHU TẨY ĐIỂM)
+
+## Phụ lục A: Tóm tắt "4 Không — 4 Phải" tại bàn tẩy điểm
+- **4 KHÔNG:**
+  1. **KHÔNG** trộn 2 hóa chất tẩy với nhau (chuyển thuốc = phải xả nước lã 2 lần ở giữa).
+  2. **KHÔNG** dùng Javen trên: Vải màu · Spandex · Len/Lụa/Lông vũ · Polyester trắng · Vết rỉ sắt · Vết kem chống nắng · Vết ố nách.
+  3. **KHÔNG** sấy nóng món đồ chưa kiểm tra sạch 100% vết bẩn.
+  4. **KHÔNG** dùng nước xả vải cho Áo gió chống thấm (DWR), Áo lông vũ, Đồ tập gym.
+- **4 PHẢI:**
+  1. **PHẢI** đọc tem mác + test bền màu 30 giây ở mặt trong gấu áo trước khi tẩy.
+  2. **PHẢI** xả lạnh trước cho vết Protein (máu, sữa, nước tiểu) và bôi bóc mỡ lúc vải khô cho vết Dầu mỡ.
+  3. **PHẢI** xả nước sạch 60 giây + giặt trung hòa ngay sau khi chấm Axit tẩy rỉ sắt trên Cotton.
+  4. **PHẢI** chụp ảnh hiện trạng & báo rõ rủi ro với khách trước khi nhận ca đồ khó / đồ đắt tiền.
+
+## Phụ lục B: Từ điển nhanh thuật ngữ Anh – Việt trên tem mác & vỏ chai hóa chất
+
+| Thuật ngữ tiếng Anh | Nghĩa tiếng Việt thực tế tại tiệm |
+| --- | --- |
+| **Cotton / Linen** | Vải bông / Vải đũi (sợi thực vật Cellulose) |
+| **Wool / Cashmere / Silk / Down** | Len / Len lông dê / Lụa tơ tằm / Lông vũ (sợi Protein — cấm kiềm, Clo, Protease) |
+| **Elastane / Spandex / Lycra** | Sợi thun co giãn (cấm tuyệt đối Javen/Clo & sấy quá nóng) |
+| **Rayon / Viscose / Modal / Lyocell (Tencel)** | Sợi gỗ tái sinh (yếu khi ướt, không vò mạnh) |
+| **DWR (Durable Water Repellent)** | Lớp phủ trượt nước trên áo gió (cấm nước xả vải) |
+| **Non-chlorine bleach only** | Chỉ được dùng Tẩy Oxy — cấm Javen/Clo |
+| **Sodium Hypochlorite** | Tẩy Clo / Javen |
+| **Sodium Percarbonate / Hydrogen Peroxide** | Tẩy Oxy dạng bột / Tẩy Oxy dạng lỏng |
+| **TAED** | Chất hoạt hóa giúp Tẩy Oxy hoạt động mạnh ngay ở nước ấm 30–40°C |
+| **Oxalic Acid / Citric Acid** | Axit tẩy rỉ sắt / Axit chanh phá cặn khoáng & muối nhôm |
+| **Sodium Hydrosulfite** | Chất khử chuyên dùng tẩy loang màu trên đồ trắng |
+| **Protease / Lipase / Amylase** | Enzyme cắt đạm (máu/sữa) · cắt dầu mỡ · cắt tinh bột |
+| **SDS (Safety Data Sheet)** | Phiếu an toàn hóa chất (xem mục 3, 8, 9, 10) |
+
+---
+
+*Biên soạn cho cộng đồng **Bí Quyết Giặt Sấy Dân Sinh** — Trọn bộ 3 Cẩm nang thực chiến: Nước Giặt · Nước Xả Vải · Vải & Hóa Chất Tẩy.*
