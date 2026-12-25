@@ -24,22 +24,29 @@ Khi khách hàng (chủ tiệm giặt) đã chủ động nhắn tin hỏi mà s
 
 ---
 
-## PHẦN 2: 5 NGUYÊN TẮC VÀNG ĐỂ KHÁCH ĐỌC XONG PHẢI NHẮN LẠI (TĂNG REPLY-BACK RATE ≥ 55%)
+## PHẦN 2: BẢNG KẾ HOẠCH CHỈNH SỬA NHỊP ĐỐI THOẠI — TỪ "TRẢ LỜI Ồ ẠT" SANG "PHÁ BĂNG TỪ TỪ"
 
-Thay vì "trả bài đầy đủ trong 1 lượt", chuyển toàn bộ cách nhắn tin của Page sang **kỹ thuật đối thoại 2 chiều chuẩn anh em cùng nghề**:
+Vấn đề cốt lõi nhất khiến khách "Seen" rồi im lặng là **đùng một phát mình trả lời quá ồ ạt** (bắn liền 3–4 tin giải thích dài + menu + link ngay ở lượt đầu). Cảm giác đó rất giống bot/nhân viên trực tổng đài, khiến chủ tiệm ngại nói chuyện tiếp.
 
-1. **Nguyên tắc "Đưa 1/2 — Giữ 1/2" (Open Loop):**
-   - Tin #1 chỉ giải thích **đúng 1 nguyên nhân hay gặp nhất** (3 dòng ngắn, ngôn ngữ đứng máy, **0 thuật ngữ hóa học**).
-   - **CHƯA gửi link Google Drive 110 trang ở tin #1** (trừ khi khách chỉ nhắn đúng 1 câu *"cho xin file cẩm nang"*). Thay vào đó, giữ khách ở lại trong Messenger để chẩn đoán đúng ca của họ rồi mới gửi đúng **1 bảng tra / 1 chương** khớp nhất.
-2. **Nguyên tắc "1 chạm — 0 phải nghĩ":**
-   - Cuối mỗi tin nhắn chỉ hỏi **DUY NHẤT 1 câu** và luôn gắn sẵn **2–3 lựa chọn bấm số (`1 / 2 / 3`)** hoặc câu hỏi **Có / Không**. Chủ tiệm tay đang ướt chỉ cần gõ đúng `1` hoặc `2` là xong!
-3. **Nguyên tắc "Hỏi về VẤN ĐỀ trước — Hỏi về TIỆM sau":**
-   - Tuyệt đối không hỏi *"mấy máy / bao nhiêu kg / dùng hãng nào"* ở tin #1 (dễ bị tưởng là sale).
-   - Chỉ hỏi **triệu chứng đồ khách đang bị** (*"Chăn nhà mình bị mất mùi ngay lúc lấy ra khỏi máy sấy, hay để qua 1–2 ngày mới hết mùi ạ?"*). Khi họ thấy mình bắt bệnh chuẩn như thợ lâu năm, họ sẽ **tự kể** về máy móc và tiệm của họ!
-4. **Nguyên tắc "Đổi câu trả lời lấy giá trị cụ thể ngay lập tức":**
-   - Luôn nói rõ khách bấm số xong sẽ nhận lại đúng cái gì (*"Anh/chị bấm giúp em 1 hoặc 2, em chỉ đúng cách chỉnh nước + gửi bảng tra 1 trang cho trường hợp đó đỡ phải đọc dài ạ"*).
-5. **Nguyên tắc "Bám nhịp trong cửa sổ 24h (1 chạm gỡ im lặng)":**
-   - Nếu khách "Seen" sau tin #1 và im lặng 6–12 tiếng → gửi **1 tin gỡ im lặng siêu ngắn (2 dòng)** bằng cách **mời gửi ảnh ca khó** hoặc **tặng 1 ảnh bảng tra dán tường** (không thúc ép, không hỏi dồn).
+### 2.1. Bảng kế hoạch chỉnh sửa chi tiết (Trước vs Sau)
+
+| Hạng mục chỉnh sửa | Cách làm cũ (Đang bị ồ ạt) | Chỉnh sửa mới (Phá băng chậm — Tự nhiên như người thật) | Mục tiêu đo lường |
+| --- | --- | --- | --- |
+| **1. Độ dài & số bong bóng Tin #1** | Bắn liền 3–4 bong bóng dài (100–180 từ), đọc mất 15–20 giây | **Chỉ 1–2 bong bóng siêu ngắn (tổng ≤ 35–40 từ)**, đọc trong 3 giây | Khách không bị ngợp, giữ nguyên cảm giác người thật chat |
+| **2. Thứ tự Phá băng → Trả lời** | Vừa hỏi đã giảng ngay 3 nguyên nhân + gửi giải pháp ngay lượt 1 | **Nhịp 1: CHƯA giảng bài** — chỉ chào, đồng cảm 1 câu + hỏi lại 1 câu cực đời thường để khách mở lời trước. **Nhịp 2–3 mới giải thích & đưa mẹo.** | Tăng tỷ lệ khách rep lại sau Tin #1 lên **≥ 55%** |
+| **3. Cách đặt câu hỏi mở đầu** | Đưa menu 1/2/3 dài dòng hoặc hỏi quy mô tiệm (*mấy máy, bao nhiêu kg?*) | Hỏi **1 câu chọn A hay B tự nhiên trong lời nói** (VD: *"Bên mình bị hết mùi ngay lúc lấy từ máy sấy ra, hay để qua hôm sau mới hết thế ạ?"*) | Chủ tiệm trả lời chỉ bằng 3–5 chữ, không cảm giác bị khảo sát/bán hàng |
+| **4. Thời điểm gửi Link Cẩm nang** | Ném 2 link Drive (110 trang) ngay ở Nhịp 1 | **Hoãn gửi link tới Nhịp 3–4** (sau khi đã trò chuyện 2–3 lượt, trừ khi khách chỉ nhắn đúng 1 câu xin file) | Giữ khách ở lại trong Messenger, không bị thoát sang app Drive |
+| **5. Ngôn từ & Giọng điệu** | Còn mùi giáo trình/bot (*hạt vi nang, liệt kê gạch đầu dòng*) | **100% lời 2 chủ tiệm ngồi uống nước nói chuyện nghề**, không gạch đầu dòng máy móc ở Nhịp 1 | Tăng thiện cảm, khách chủ động kể thêm ca khó ở tiệm |
+| **6. Nhịp gỡ im lặng (6–22h)** | Im luôn nếu khách "Seen" không rep | Giờ thứ 6–10: 1 câu hỏi thăm nhẹ mời chụp ảnh vết bẩn. Giờ thứ 20–22: tặng 1 ảnh bảng tra 1 trang (Ma trận Vải × Tẩy) | Kéo lại **≥ 25%** khách bận tay đã "Seen" |
+
+### 2.2. Lộ trình 4 nhịp hội thoại chuẩn (Chậm — Sâu — Thật)
+
+| Nhịp | Thời điểm | Việc Page làm | Độ dài tối đa | Ví dụ câu chữ thực tế (Ca chăn mùa đông bay mùi) |
+| --- | --- | --- | --- | --- |
+| **Nhịp 1: PHÁ BĂNG** | Khách vừa nhắn câu đầu | Chào + đồng cảm 1 câu + hỏi đúng **1 câu A/B đời thường** về triệu chứng. **KHÔNG giảng bài, KHÔNG gửi link.** | 1–2 tin ngắn (≤ 40 từ) | *"Dạ chào anh/chị ạ. Mùa này giặt chăn đông đúng là hay bị bay mùi lắm. Bên mình là bị hết mùi ngay lúc lấy từ máy sấy ra, hay để qua hôm sau mới hết thế ạ?"* |
+| **Nhịp 2: BẮT NHỊP** | Sau khi khách trả lời Nhịp 1 | Xác nhận đúng tình huống khách kể + hé đúng **1 nguyên nhân sát nhất** + hỏi thêm **1 chi tiết nhỏ** (nhiệt sấy / nguồn nước) để chỉ chuẩn. | 2 tin ngắn (≤ 70 từ) | *"À nếu lấy ra khỏi máy sấy đã hết mùi luôn thì hay do nhiệt sấy hơi cao hoặc nước xả chưa kịp thấm vì nước lạnh đó anh/chị.*<br>*Nhà mình sấy chăn thường để khoảng bao nhiêu độ ạ?"* |
+| **Nhịp 3: GIẢI PHÁP** | Sau khi khách trả lời Nhịp 2 | Đưa **2–3 bước chỉnh thực chiến ngay trên máy** (gọn, áp dụng được ngay hôm nay). | 2–3 tin ngắn | *"Vậy anh/chị thử chỉnh lại 2 chỗ này xem mẻ sau khác hẳn luôn nhé: hạ sấy xuống 50–55 độ và hòa nước xả với chút nước ấm trước khi đổ khay..."* |
+| **Nhịp 4: TẶNG QUÀ & GIỮ KẾT NỐI** | Sau khi khách thấy hiệu quả / đã thân | Gửi link trọn bộ Cẩm nang (Nước Giặt · Nước Xả · Vải & Hóa chất tẩy) hoặc ảnh bảng dán tường như quà tặng anh em cùng nghề. | 1–2 tin | *"Em gửi thêm anh/chị bộ cẩm nang tra nhanh + bảng ma trận vải & chất tẩy để lúc rảnh hoặc thợ mới đứng máy mở xem cho tiện nhé!"* |
 
 ---
 
