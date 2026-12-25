@@ -161,20 +161,64 @@ Chỉ cần sai **1 trong 3 biến số**, bạn sẽ rơi vào một trong hai 
 
 ## 1.2. Giải phẫu 4 họ sợi gốc: Nắm 4 họ này là tránh được 80% rủi ro
 
-Dù thị trường thời trang đặt ra hàng trăm tên gọi mỹ miều (vải tuyết mưa, vải đũi xước, vải lụa Latin, vải thun lạnh, vải gió trượt nước, vải nỉ da cá...), dưới góc độ hóa học dệt may, **mọi loại vải trên đời đều thuộc về đúng 4 họ sợi gốc**. Chỉ cần biết món đồ thuộc họ nào, bạn lập tức biết nó chịu được gì và sợ nhất cái gì:
+Dù thị trường thời trang đặt ra hàng trăm tên gọi mỹ miều (vải tuyết mưa, vải đũi xước, vải lụa Latin, vải thun lạnh, vải gió trượt nước, vải nỉ da cá...), dưới góc độ hóa học dệt may, **mọi loại vải trên đời đều quy về đúng 4 họ sợi gốc**. Dưới đây là phần giải phẫu chi tiết từng họ kèm hình ảnh nhận diện trực quan, sau đó tổng hợp lại trong 1 bảng so sánh nhanh.
 
-| Họ sợi gốc | Đại diện phổ biến tại tiệm | Bản chất phân tử (hiểu nôm na) | Độ bền với Kiềm (pH > 9) | Độ bền với Axit (pH < 4) | Độ bền với Tẩy Clo (Javen) |
+---
+
+### 1.2.1. Họ 1 — Sợi thực vật (Cellulose: Cotton, Linen, Jean, Canvas)
+
+![Giải phẫu Họ 1: Sợi thực vật (Cellulose)](hinh_anh/h1_soi_thuc_vat_cellulose.jpg)
+
+- **Đại diện quen thuộc tại tiệm:** Cotton (bông), Linen (vải đũi/lanh), Jean/Denim, Canvas, Gai dầu.
+- **Cấu trúc dưới kính hiển vi:** Các chuỗi đường cellulose bện chặt thành dải xoắn dẹt, mặt cắt ngang có hình hạt đậu với khoang rỗng ở giữa (lumen) — chính khoang rỗng này giúp vải thấm hút nước và mồ hôi cực nhanh.
+- **Phép so sánh dễ nhớ:** Giống như **giấy dày bện sợi**. Chịu kiềm và chịu nước ấm khá tốt, giặt sạch vết bẩn sinh hoạt dễ, nhưng **ngâm axit mạnh lâu sẽ mủn rách như giấy gặp nước chanh đặc**, và ngâm Javen quá lâu sẽ bị cắt mạch cellulose khiến vải mỏng dần rồi tự rách toạc.
+- **Lưu ý nhanh khi đứng bàn tẩy:** Chịu nước giặt kiềm tốt; tẩy Oxy ấm rất an toàn; nếu dùng axit tẩy rỉ sắt **bắt buộc xả thật kỹ và trung hòa ngay** trước khi sấy.
+
+---
+
+### 1.2.2. Họ 2 — Sợi động vật (Protein: Len, Cashmere, Lụa tơ tằm, Lông vũ)
+
+![Giải phẫu Họ 2: Sợi động vật (Protein)](hinh_anh/h2_soi_dong_vat_protein.jpg)
+
+- **Đại diện quen thuộc tại tiệm:** Len (Wool), Cashmere, Lụa tơ tằm (Silk), Lông vũ tự nhiên (Down/Feather).
+- **Cấu trúc dưới kính hiển vi:** Xây dựng từ chuỗi đạm (Protein) — trên sợi len có hàng nghìn **lớp vảy biểu bì xếp chồng như mái ngói**, sợi lụa có mặt cắt tam giác tạo ánh bóng tự nhiên, còn lông vũ là mạng lưới tơ mảnh bao phủ lớp dầu giữ độ phồng.
+- **Phép so sánh dễ nhớ:** Giống hệt **tóc và móng tay của chính bạn**. Bạn không thể gội đầu bằng Javen, nước rửa chén kiềm mạnh hay nhúng tóc vào nước sôi rồi vò mạnh — áo len, áo lụa, áo lông vũ của khách cũng hỏng theo đúng cơ chế đó.
+- **Lưu ý nhanh khi đứng bàn tẩy:** **CẤM TUYỆT ĐỐI** tẩy Clo (Javen), kiềm mạnh (pH > 9), nước nóng > 40°C và nước giặt chứa Enzyme Protease. Bắt buộc dùng dung dịch pH trung tính (6–7).
+
+---
+
+### 1.2.3. Họ 3 — Sợi tổng hợp (Polymer hóa dầu: Polyester, Nylon, Spandex, Acrylic)
+
+![Giải phẫu Họ 3: Sợi tổng hợp (Polymer)](hinh_anh/h3_soi_tong_hop_polymer.jpg)
+
+- **Đại diện quen thuộc tại tiệm:** Polyester (chiếm đa số sơ mi, đồng phục, chăn ga phổ thông), Nylon (áo gió chống thấm), Spandex/Elastane (đồ tập gym, quần áo co giãn), Acrylic.
+- **Cấu trúc dưới kính hiển vi:** Các sợi nhựa hình trụ trơn láng kéo từ hóa dầu (không có khoang hút nước như Cotton), khiến giọt nước khó thấm nhưng **giọt dầu mỡ lại bám dính cực chặt** trên bề mặt sợi. Riêng Spandex có cấu trúc đàn hồi dạng lò xo.
+- **Phép so sánh dễ nhớ:** Giống như **túi nhựa và dây chun**. Không sợ nước, chịu axit nhẹ khá tốt (Polyester chịu tẩy rỉ sắt rất khỏe), nhưng **rất bám dầu mỡ** (như hộp nhựa dính mỡ khó rửa sạch) và **cực sợ nhiệt cao, dung môi mạnh**; riêng sợi chun Spandex gặp Javen là giòn đứt ngay lập tức.
+- **Lưu ý nhanh khi đứng bàn tẩy:** Luôn bóc dầu mỡ lúc vải khô; cấm Javen trên Polyester trắng (ngả vàng xỉn) & đồ có Spandex; **cấm tuyệt đối nước xả vải trên áo gió chống thấm Nylon (DWR)**.
+
+---
+
+### 1.2.4. Họ 4 — Sợi bán tổng hợp (Cellulose tái sinh: Rayon, Viscose, Modal, Tencel)
+
+![Giải phẫu Họ 4: Sợi bán tổng hợp (Tái sinh)](hinh_anh/h4_soi_ban_tong_hop_tai_sinh.jpg)
+
+- **Đại diện quen thuộc tại tiệm:** Rayon, Viscose, Modal, Tencel (Lyocell), và Acetate (thường làm lớp lót trong áo vest, áo dạ).
+- **Cấu trúc dưới kính hiển vi:** Làm từ bột gỗ/tre hòa tan bằng hóa chất rồi kéo lại thành sợi mảnh có rãnh dọc mượt mà. Khi khô sợi rất mềm rủ, nhưng **khi ngấm nước sợi trương nở và mất 40–50% độ bền kéo**.
+- **Phép so sánh dễ nhớ:** Giống như **một dải lụa làm từ bột gỗ**. Cực kỳ êm mát khi mặc, nhưng khi ướt lại yếu và rất nhạy cảm với lực vò mạnh, nhiệt sấy nóng và thuốc tẩy mạnh.
+- **Lưu ý nhanh khi đứng bàn tẩy:** Giặt nước lạnh ≤ 30°C, tuyệt đối **không chà bàn chải mạnh lúc vải ướt** (rất dễ rách bục hoặc xù lông trắng), cấm Javen và cấm Acetone trên lớp lót Acetate.
+
+---
+
+### 1.2.5. Bảng tổng hợp so sánh nhanh 4 họ sợi gốc
+
+Sau khi nhìn rõ cấu trúc từng họ sợi ở trên, bạn có thể đối chiếu nhanh cả 4 họ trong 1 bảng duy nhất:
+
+| Họ sợi gốc | Đại diện phổ biến tại tiệm | Bản chất (hiểu nôm na) | Độ bền với Kiềm (pH > 9) | Độ bền với Axit (pH < 4) | Độ bền với Tẩy Clo (Javen) |
 | --- | --- | --- | --- | --- | --- |
-| **1. Sợi thực vật (Cellulose)** | Cotton, Linen (đũi), Jean/Denim, Canvas, Gai dầu | Chuỗi đường thực vật bện chặt như thân cây bông | **Tốt** (chịu được nước giặt kiềm, kiềm bóc mỡ) | **Kém** (axit mạnh ăn mục giòn sợi nếu không xả kỹ) | **Có điều kiện** (chỉ đồ trắng, pha loãng, <15 phút) |
+| **1. Sợi thực vật (Cellulose)** | Cotton, Linen (đũi), Jean/Denim, Canvas | Giấy dày bện sợi từ thân cây bông/lanh | **Tốt** (chịu được nước giặt kiềm, kiềm bóc mỡ) | **Kém** (axit mạnh ăn mục giòn sợi nếu không xả kỹ) | **Có điều kiện** (chỉ đồ trắng, pha loãng, < 15 phút) |
 | **2. Sợi động vật (Protein)** | Len (Wool), Cashmere, Lụa tơ tằm (Silk), Lông vũ (Down) | Cấu trúc đạm giống hệt **tóc và móng tay người** | **Rất kém** (kiềm làm trương nở, xơ, co rút, mất dầu) | **Khá** (chịu axit nhẹ pH 4–6 tốt hơn kiềm) | **CẤM TUYỆT ĐỐI** (Clo hòa tan & vàng cháy sợi ngay) |
-| **3. Sợi tổng hợp (Nhựa/Dầu mỏ)** | Polyester, Nylon, Spandex (Elastane), Acrylic | Sợi nhựa kéo mảnh từ hóa dầu — ít thấm nước, bám dầu mỡ mạnh | **Trung bình–Tốt** (trừ lớp phủ chống thấm DWR trên Nylon) | **Tốt** (Polyester chịu axit tẩy rỉ sắt tốt hơn Cotton) | **Kém đến Cấm** (làm vàng Polyester, mục đứt Spandex, bong tráng Nylon) |
-| **4. Sợi bán tổng hợp (Cellulose tái sinh)** | Rayon, Viscose, Modal, Tencel (Lyocell), Acetate | Bột gỗ/tre hòa tan bằng hóa chất rồi kéo lại thành sợi mịn | **Kém** (mất 40–50% độ bền khi ướt, dễ giãn rách) | **Kém** | **CẤM** (mục nhanh & loang màu mạnh) |
-
-### Mẹo ghi nhớ nhanh cho nhân viên đứng máy
-Hãy nhớ phép so sánh cực kỳ trực quan này:
-- **Sợi động vật (Len, Lụa, Lông vũ) = Tóc của chính bạn.** Hãy tự hỏi: *Bạn có dám gội đầu bằng nước Javen, nước rửa chén kiềm mạnh, hay nhúng tóc vào nước sôi 70°C rồi vò mạnh không?* Nếu tóc bạn sẽ xơ xác, đứt rụng thế nào thì áo len, áo lụa, áo lông vũ của khách cũng hỏng y hệt như vậy!
-- **Sợi tổng hợp (Polyester, Nylon, Spandex) = Túi nhựa và dây chun.** Nhựa không sợ nước, không dễ bị axit nhẹ ăn mòn, nhưng **rất bám dầu mỡ** (như hộp nhựa dính mỡ thức ăn khó rửa sạch) và **cực kỳ sợ nhiệt độ cao + dung môi mạnh** (như dây chun để gần lửa hoặc ngâm Javen sẽ giòn đứt ngay).
-- **Sợi thực vật (Cotton, Linen) = Giấy dày bện sợi.** Chịu kiềm và chịu nóng tốt, thấm hút mạnh, nhưng **ngâm axit lâu sẽ mủn rách như giấy gặp nước chanh đặc**, và ngâm Javen quá lâu sẽ mỏng dần rồi tự rách.
+| **3. Sợi tổng hợp (Polymer)** | Polyester, Nylon, Spandex (Elastane), Acrylic | Túi nhựa & dây chun kéo mảnh từ hóa dầu | **Trung bình–Tốt** (trừ lớp phủ chống thấm DWR trên Nylon) | **Tốt** (Polyester chịu axit tẩy rỉ sắt tốt hơn Cotton) | **Kém đến Cấm** (làm vàng Polyester, mục đứt Spandex, bong tráng Nylon) |
+| **4. Sợi bán tổng hợp (Tái sinh)** | Rayon, Viscose, Modal, Tencel (Lyocell), Acetate | Bột gỗ/tre tái sinh — mềm mát nhưng yếu khi ướt | **Kém** (mất 40–50% độ bền khi ướt, dễ giãn rách) | **Kém** | **CẤM** (mục nhanh & loang màu mạnh) |
 
 ---
 
