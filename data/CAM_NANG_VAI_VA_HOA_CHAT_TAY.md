@@ -1,5 +1,50 @@
+![Bìa Cẩm nang Các loại vải, Hóa chất tẩy & Sự tương tác giữa chúng — Cuốn 03](hinh_anh/bia_cam_nang_cuon_03.jpg)
+
 # CẨM NANG CÁC LOẠI VẢI, HÓA CHẤT TẨY & SỰ TƯƠNG TÁC GIỮA CHÚNG
 ### Kiến thức chuyên sâu dành cho ngành giặt là dân sinh chuyên nghiệp
+
+---
+
+## Mục lục
+
+- **Mở đầu** — Tại sao cẩm nang này tồn tại? • Bạn đang ở đâu? • Quy ước đọc & Ký hiệu an toàn
+- **Trích nguồn** — 16 nhóm tiêu chuẩn quốc tế & công trình khoa học (`VT01–VT05`, `AT01–AT03`, `KH01–KH05`)
+- **Chương 1: Tư duy gốc về Vải & Tẩy điểm**
+  - 1.1. Tẩy điểm không phải là "dùng thuốc mạnh nhất cho nhanh sạch"
+  - 1.2. Giải phẫu 4 họ sợi gốc: Cellulose, Protein, Tổng hợp & Bán tổng hợp
+  - 1.3. Vòng tròn Sinner mở rộng cho bàn tẩy điểm
+  - 1.4. Quy tắc vàng 30 giây trước khi chấm bất kỳ giọt tẩy nào
+- **Chương 2: Bản đồ chuyên sâu 12 loại vải phổ biến nhất tại tiệm giặt dân sinh**
+  - 2.1–2.12. Phân tích chi tiết 12 loại vải (Cotton, Linen, Denim, Polyester/TC/CVC, Nylon/DWR, Spandex, Lông vũ, Len/Cashmere, Lụa/Satin, Rayon/Modal/Tencel, Acetate/Decal, Da thật/Da lộn/Simili)
+  - 2.13. Bảng tổng hợp giới hạn vận hành 12 loại vải phổ biến tại tiệm
+- **Chương 3: Giải mã 8 nhóm hóa chất tẩy trong tiệm giặt là & Thang pH thực chiến**
+  - 3.1. Thang pH (0 đến 14): Chiếc la bàn quan trọng nhất trên bàn tẩy điểm
+  - 3.2–3.9. Phân tích chuyên sâu 8 nhóm hóa chất tẩy (Clo, Oxy, Axit, Kiềm, Enzyme, Dung môi, Chất khử, Chất tạo phức & trung hòa)
+  - 3.10. Bảng tổng hợp so sánh nhanh 8 nhóm hóa chất tẩy
+- **Chương 4: Cơ chế tương tác Vải × Hóa chất tẩy & Ma trận sống còn tại quầy**
+  - 4.1. Năm cơ chế tương tác hỏng vải kinh điển
+  - 4.2. Ma trận tương tác 12 loại vải × 8 nhóm hóa chất tẩy
+  - 4.3. Quy tắc "Thành phần yếu nhất" khi xử lý vải pha & đồ nhiều lớp
+- **Chương 5: Phòng thí nghiệm cảnh báo — 8 phản ứng hóa học nguy hiểm khi pha trộn**
+  - 5.1. Bốn cặp pha trộn sinh khí độc cấp tính (Clo, Cloramin, Clorofom, Peracetic)
+  - 5.2. Bốn phản ứng hỏng đồ & hủy tác dụng hóa chất
+  - 5.3. Quy chuẩn an toàn & Sơ cứu nhanh tại khu tẩy điểm
+  - 5.4. Hai tình huống sự cố thực tế tại tiệm giặt dân sinh
+  - 5.5. Bảng tổng hợp 8 phản ứng CẤM pha trộn (In dán tường)
+- **Chương 6: Sổ tay tẩy điểm thực chiến 20 vết bẩn "ác mộng" tại tiệm giặt**
+  - Nhóm A (Protein) • Nhóm B (Dầu mỡ) • Nhóm C (Sắc tố & Tannin) • Nhóm D (Khoáng & Kim loại) • Nhóm E (Mực, Keo & Loang màu)
+- **Chương 7: Kỹ thuật bàn tẩy điểm chuẩn chuyên nghiệp & Quy trình vận hành chuẩn**
+  - 7.1. Bộ 6 chai hóa chất cốt lõi cho bàn tẩy điểm tiệm dân sinh
+  - 7.2. Năm kỹ thuật tay "sống còn" trên bàn tẩy điểm
+  - 7.3. Quy trình 5 bước Tiếp nhận đồ khó & Bảo vệ tiệm trước rủi ro đền đồ
+  - 7.4. Hai tình huống tiếp nhận đồ khó giúp tiệm tránh đền tiền oan
+- **Chương 8: Kinh tế học tẩy điểm, Chọn mua hóa chất & Bộ 15 tình huống đào tạo thợ**
+  - 8.1. Bài toán kinh tế: Khi nào NÊN nhận và khi nào NÊN TỪ CHỐI khéo?
+  - 8.2. Mười câu hỏi cho nhà cung cấp & Cách đọc SDS trong 1 phút
+  - 8.3. Bộ 15 câu hỏi trắc nghiệm tình huống đào tạo nhân viên mới
+- **Phụ lục tra cứu nhanh (In 1 trang dán tường khu tẩy điểm)**
+  - Phụ lục A: Tóm tắt "4 Không — 4 Phải" tại bàn tẩy điểm
+  - Phụ lục B: Từ điển nhanh thuật ngữ Anh – Việt trên tem mác & vỏ chai hóa chất
 
 ---
 
