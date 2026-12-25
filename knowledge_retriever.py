@@ -22,6 +22,7 @@ DATA_DIR = BASE_DIR / "data"
 GUIDEBOOK_FILES = [
     ("CẨM NANG NƯỚC XẢ VẢI", DATA_DIR / "Cam_nang_nuoc_xa_vai.md"),
     ("CẨM NANG NƯỚC GIẶT", DATA_DIR / "CAM_NANG_NUOC_GIAT_HOAN_CHINH.md"),
+    ("CẨM NANG VẢI & HÓA CHẤT TẨY", DATA_DIR / "CAM_NANG_VAI_VA_HOA_CHAT_TAY.md"),
 ]
 
 # Từ khóa trọng số cao theo nhóm chủ đề ngành giặt sấy dân sinh
@@ -35,6 +36,8 @@ DOMAIN_SYNONYMS = {
     "nuoc": ["nuoc lanh", "nuoc am", "nuoc cung", "gieng khoan", "nuoc may", "nhiem sat", "nhiem phen"],
     "an_toan": ["doc hai", "suc khoe", "kich ung", "di ung", "tre nho", "so sinh", "xoang", "dau dau", "rat hong", "hoa chat"],
     "may": ["cua ngang", "cua tren", "cong nghiep", "10kg", "15kg", "16kg", "20kg", "22kg", "long giat", "ve sinh long"],
+    "vai": ["cotton", "linen", "dui", "poly", "polyester", "nylon", "ao gio", "chong tham", "spandex", "len", "wool", "lua", "silk", "tencel", "rayon", "da lon", "simili", "muc vai", "co rut", "xu long"],
+    "tay_diem": ["javen", "clo", "tay oxy", "tay trang", "tay diem", "tay ri sat", "loang mau", "lem mau", "vet mau", "dau mo", "co ao", "muc but bi", "nghe", "nhua chuoi", "son moi", "o nach", "keo cao su", "pha tron", "ky nhau"],
 }
 
 
