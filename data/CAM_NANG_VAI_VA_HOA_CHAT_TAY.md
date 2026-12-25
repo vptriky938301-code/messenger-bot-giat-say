@@ -645,15 +645,23 @@ Dưới đây là **8 phản ứng hóa học kỵ nhau tuyệt đối** đã đ
 ## 5.1. Bốn cặp pha trộn SINH KHÍ ĐỘC CẤP TÍNH (Nguy hiểm tính mạng)
 
 ### Phản ứng 1: Tẩy Clo (Javen) + Nhóm Axit (Tẩy rỉ sắt / Giấm / Chanh / Tẩy bồn cầu) → KHÍ CLO (Cl₂) CỰC ĐỘC
+
+![Minh họa Phản ứng 1: Javen + Axit sinh khí Clo (Cl₂)](hinh_anh/c5_pu1_clo_axit.jpg)
 Tình huống này rất hay xảy ra khi nhân viên thấy áo trắng vừa có vết mốc vừa có vết rỉ sắt nên chấm tẩy rỉ sắt xong thấy chưa sạch hẳn, liền đổ luôn Javen vào chậu ngâm (hoặc đổ Javen vào xô còn dư nước tẩy rỉ sắt). Ngay khi chạm nhau, axit sẽ đẩy phản ứng phân hủy NaOCl và giải phóng tức thì **khí Clo (Cl₂)** có mùi hắc nồng xộc thẳng lên mũi. Theo cảnh báo y tế và an toàn lao động (AT01, AT02, AT03), ngay ở nồng độ thấp khí Clo đã gây cay mắt, chảy nước mắt, ho sặc sụa và rát cổ họng; còn ở nồng độ cao trong phòng giặt đóng kín cửa mùa đông, khí Clo có thể gây đau tức ngực, khó thở, phù phổi cấp và viêm phổi hóa học, đe dọa trực tiếp tính mạng.
 
 ### Phản ứng 2: Tẩy Clo (Javen) + Amoniac (hoặc đồ dính nhiều nước tiểu chưa xả sơ) → KHÍ CHLORAMINE (NH₂Cl)
+
+![Minh họa Phản ứng 2: Javen + Amoniac / Nước tiểu sinh khí Chloramine](hinh_anh/c5_pu2_clo_amoniac.jpg)
 Nhiều tiệm gặp ca chăn đệm trẻ nhỏ hoặc người già dính nhiều nước tiểu khai nồng liền ngâm thẳng vào chậu pha Javen đậm đặc mà chưa xả sơ qua nước sạch, hoặc tiện tay pha nước lau kính (chứa Amoniac) chung với Javen. Phản ứng giữa Clo và Amoniac sinh ra **khí Chloramine**, gây bỏng rát mắt và đường hô hấp, buồn nôn, thở khò khè, tức ngực và dễ kích phát cơn hen suyễn (AT01, AT02).
 
 ### Phản ứng 3: Tẩy Clo (Javen) + Cồn (Ethanol / Isopropanol tẩy mực) → CHLOROFORM (CHCl₃)
+
+![Minh họa Phản ứng 3: Javen + Cồn tẩy mực sinh hơi Chloroform](hinh_anh/c5_pu3_clo_con.jpg)
 Nếu nhân viên chấm cồn 90° tẩy vết mực bút bi trên áo sơ mi trắng rồi chưa kịp xả sạch cồn đã cho ngay vào chậu Javen để tẩy trắng cả áo, phản ứng giữa Clo và cồn sẽ tạo ra hơi **Chloroform** (AT02). Hít phải Chloroform gây choáng váng, đau đầu, buồn nôn và mất tỉnh táo; tiếp xúc lặp lại nhiều ngày trong nghề giặt có thể gây tổn hại gan và thận.
 
 ### Phản ứng 4: Tẩy Oxy lỏng (H₂O₂) + Giấm trắng (Axit Acetic) → AXIT PERACETIC ĂN MÒN
+
+![Minh họa Phản ứng 4: Tẩy Oxy lỏng + Giấm trắng tạo Axit Peracetic](hinh_anh/c5_pu4_oxy_giam.jpg)
 Trên mạng có nhiều mẹo truyền miệng khuyên trộn chung oxy già với giấm để tẩy ố vàng cổ áo và nách áo. Thực tế, pha trực tiếp hai chất này tạo thành **axit peracetic** có tính ăn mòn cao, gây rát bỏng da tay, kích ứng mạnh mắt và đường hô hấp, đồng thời dễ làm phai loang màu vải nếu không kiểm soát đúng nồng độ công nghiệp (AT01, AT02). Khi cần dùng cả hai chất (như xử lý vết ố nách), bạn bắt buộc phải ngâm Axit trước, xả thật sạch bằng nước lã rồi mới chuyển sang Tẩy Oxy sau.
 
 ---
@@ -661,15 +669,23 @@ Trên mạng có nhiều mẹo truyền miệng khuyên trộn chung oxy già v�
 ## 5.2. Bốn phản ứng HỎNG ĐỒ & HỦY TÁC DỤNG HÓA CHẤT (Mất tiền oan)
 
 ### Phản ứng 5: Tẩy Clo (Javen) + Tẩy Oxy (H₂O₂ / Bột tẩy Oxy) → TRIỆT TIÊU NHAU & TỎA NHIỆT
+
+![Minh họa Phản ứng 5: Tẩy Clo + Tẩy Oxy triệt tiêu nhau](hinh_anh/c5_pu5_clo_oxy.jpg)
 Không ít người nghĩ rằng trộn cả tẩy Clo lẫn tẩy Oxy vào cùng một chậu sẽ cho sức tẩy mạnh gấp đôi. Thực tế hoàn toàn ngược lại: theo phản ứng `NaOCl + H₂O₂ → NaCl + H₂O + O₂↑`, hai chất này **tự phá hủy lẫn nhau** thành nước muối nhạt và sủi bọt khí oxy nóng rực. Kết quả là dung dịch mất sạch tác dụng tẩy, lại tỏa nhiệt dễ làm cháy hoặc loang màu vải.
 
 ### Phản ứng 6: Tẩy Clo (Javen) + Vết Rỉ Sắt / Nước giếng khoan nhiễm phèn sắt → KHÓA VẾT Ố NÂU VĨNH VIỄN
+
+![Minh họa Phản ứng 6: Javen + Vết Rỉ Sắt khóa ố vĩnh viễn](hinh_anh/c5_pu6_clo_ri_sat.jpg)
 Đây là tai nạn phổ biến nhất tại các tiệm giặt Việt Nam: áo trắng có vết vàng cam nhạt do mắc áo sắt rỉ, cúc kim loại hay nước giếng nhiễm phèn, nhân viên tưởng là vết ố vàng thường nên chấm Javen. Clo vốn là chất oxy hóa mạnh sẽ đẩy sắt hòa tan (Fe²⁺) thành oxit/hydroxit sắt hóa trị III (Fe³⁺) không tan màu nâu cam đậm, bám chặt vào lõi sợi cellulose (KH04). Vết rỉ từ chỗ chấm Axit Oxalic 2 phút là sạch tinh bỗng biến thành vết ố cứng đầu gần như không thể cứu.
 
 ### Phản ứng 7: Tẩy Clo (Javen) + Vết Kem chống nắng (Avobenzone) → BIẾN THÀNH VẾT CAM GẠCH RỰC
+
+![Minh họa Phản ứng 7: Javen + Kem chống nắng hóa cam gạch](hinh_anh/c5_pu7_clo_kem_chong_nang.jpg)
 Rất nhiều áo sơ mi trắng mùa hè bị ố vàng ở cổ và tay áo do dính kem chống nắng chứa hoạt chất Avobenzone. Khi gặp sắt trong nước cứng hoặc gặp tẩy Clo, Avobenzone lập tức tạo phức màu cam gạch rực rỡ. Để cứu ca này, tuyệt đối không dùng Javen mà phải xử lý như vết rỉ sắt bằng Axit Oxalic loãng trước, xả thật sạch rồi mới bóc dầu mỡ và giặt bằng Tẩy Oxy.
 
 ### Phản ứng 8: Enzyme sinh học + Nước sôi (> 60°C) hoặc Javen → CHẾT ENZYME TỨC THÌ
+
+![Minh họa Phản ứng 8: Enzyme gặp nước sôi >60°C hoặc Javen bị chết tức thì](hinh_anh/c5_pu8_enzyme_nhiet_clo.jpg)
 Nhiều chủ tiệm đầu tư nước giặt cao cấp giàu Enzyme nhưng lại có thói quen đổ thêm một nắp Javen vào chung ngăn giặt chính, hoặc bật chế độ nước nóng 70–90°C ngay từ đầu. Hậu quả là toàn bộ phân tử Enzyme bị Clo phá hủy hoặc bị nhiệt cao làm chết ngay trong phút đầu tiên — vừa tốn tiền mua nước giặt tốt vừa không sạch hơn nước giặt thường.
 
 ---
@@ -695,6 +711,21 @@ Nhiều chủ tiệm đầu tư nước giặt cao cấp giàu Enzyme nhưng l�
 ### Tình huống 2: Ngâm áo sơ mi trắng mùa hè dính kem chống nắng vào Javen
 - **Diễn biến thực tế:** Khách mang 3 chiếc áo sơ mi trắng đi biển về, cổ áo hơi ố vàng nhẹ. Nhân viên tưởng mồ hôi bình thường nên ngâm chậu Javen pha loãng 10 phút. Khi nhấc lên, toàn bộ cổ áo và nách áo **biến thành màu cam gạch rực rỡ**, khách tưởng tiệm làm lem màu từ áo khác sang.
 - **Nguyên nhân & cách cứu:** Kem chống nắng chứa hoạt chất **Avobenzone** phản ứng với Clo và sắt trong nước. Thay vì cố ngâm thêm Javen (càng ngâm càng cam đậm!), xử lý lại bằng **Axit Oxalic loãng** để phá phức kim loại → xả thật sạch trung hòa → bóc mỡ và ngâm Tẩy Oxy ấm 45°C, vết cam nhạt đi 85–90%.
+
+---
+
+## 5.5. Bảng tổng hợp 8 phản ứng CẤM pha trộn (In dán tường khu tẩy điểm)
+
+| STT | Cặp chất kỵ nhau | Hiện tượng & Mùi nhận biết | Hậu quả sức khỏe / Hỏng đồ | Cách làm đúng |
+| :-: | --- | --- | --- | --- |
+| 1 | **Javen (Clo) + Axit** *(tẩy rỉ sắt, giấm)* | Khí màu vàng lục, **mùi hắc nồng xộc mũi** | Cay mắt, ho sặc, **phù phổi cấp** (AT01, AT02) | Đổi thuốc phải xả nước lã 60 giây ở giữa |
+| 2 | **Javen (Clo) + Amoniac / Nước tiểu** | Hơi cay mắt, **mùi khai hắc nồng** | Bỏng rát họng, khó thở, kích hen (AT01, AT02) | Xả ngập nước lạnh trước → ngâm Enzyme |
+| 3 | **Javen (Clo) + Cồn tẩy mực** | Hơi **mùi ngọt hắc gây choáng** | Đau đầu, buồn nôn, hại gan thận (AT02) | Xả sạch cồn hoàn toàn trước khi tẩy khác |
+| 4 | **Tẩy Oxy lỏng (H₂O₂) + Giấm trắng** | Sương **mùi chua gắt nồng** | Ăn mòn da tay, cay mắt, dễ phai vải (AT01) | Ngâm giấm/axit trước → xả sạch → mới dùng Oxy |
+| 5 | **Javen (Clo) + Tẩy Oxy** | **Sủi bọt trắng nóng rực**, tỏa nhiệt | Tự triệt tiêu thành nước muối nhạt, dễ cháy màu | Chỉ chọn 1 trong 2 loại tẩy cho mỗi mẻ |
+| 6 | **Javen (Clo) + Rỉ sắt / Nước phèn** | Vết vàng nhạt **sậm ngay thành nâu cam** | Khóa cứng vết ố vĩnh viễn không ra được (KH04) | Chấm Axit Oxalic trước → xả trung hòa kỹ |
+| 7 | **Javen (Clo) + Kem chống nắng** | Cổ áo **hóa màu cam gạch rực rỡ** | Càng ngâm Javen vết càng đậm hơn | Tẩy bằng Axit Oxalic loãng → xả → bóc mỡ + Oxy |
+| 8 | **Enzyme + Nước >60°C / Javen** | Không mùi lạ nhưng **mẻ giặt không sạch** | Giết chết 100% Enzyme ngay phút đầu, tốn tiền | Giặt chính ở 30–45°C, không đổ Javen vào chung ngăn |
 
 ---
 
